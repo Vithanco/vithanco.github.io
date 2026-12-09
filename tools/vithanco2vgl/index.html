@@ -86,7 +86,7 @@ Converting Old Vithanco Documents to VGL</div>
                     <p>Estimated reading time: 2 minutes.</p></div>
                 <div class="content"><p>If you have diagrams from the original Vithanco Mac app — files ending in</p>
 <p><code>.vithanco</code>, <code>.ibisVT</code>, <code>.tocVT</code> or <code>.cmapVT</code> — <strong>vithanco2vgl</strong> turns them into <a href="/developers/vgl/">VGL</a>, the text format Vithanco reads today. Your originals are never modified.</p>
-<p><strong><a href="/tools/vithanco2vgl.zip">Download vithanco2vgl</a></strong> — 4.5 MB.</p>
+<p><strong><a href="/tools/vithanco2vgl.zip">Download vithanco2vgl</a></strong> — 5.4 MB.</p>
 <p>Free, signed and notarised by Apple, so it runs without a security warning. It needs macOS 15 or later, and works on both Apple Silicon and Intel Macs.</p>
 <h2 id="installing">Installing</h2>
 <p>Unzip it. You get a folder holding two items:</p>
@@ -104,12 +104,13 @@ Converting Old Vithanco Documents to VGL</div>
 </code></pre>
 <p>Other options: <code>-v</code> lists what each conversion had to change, <code>--force</code> overwrites <code>.vgl</code> files that already exist, and <code>--inspect</code> reports what a document contains — its notation, its node types, and how many nodes use each — without converting anything.</p>
 <h2 id="what-comes-across">What comes across</h2>
-<p>Nodes, edges, labels, links, annotations, groups with their folded state and colour, icons, line widths and document metadata all carry over. Positions do not, and do not need to: neither format stores them, because both lay a diagram out from its structure.</p>
+<p>Nodes, edges, labels, links, annotations, groups with their folded state and colour, line widths and document metadata all carry over. Positions do not, and do not need to: neither format stores them, because both lay a diagram out from its structure.</p>
+<p>Icons are redrawn. A node type of your own gets the current Vithanco icon that means the same as its old one, or none where there is no match.</p>
 <p>The notation is read out of the document itself rather than guessed from the file extension, so IBIS, Concept Maps, Benefit Breakdown Structures, Decision Trees, Causal Loop Diagrams, Impact Maps and the Theory of Constraints notations all arrive as themselves. Documents saved by very early versions of the app, which recorded no notation identifier at all, are recognised by name.</p>
 <h2 id="what-it-tells-you">What it tells you</h2>
 <p>Two notations are never quite the same, and where the conversion had to make a judgement it says so — in the terminal with <code>-v</code>, and as a comment at the top of the <code>.vgl</code> it writes. A node type with no counterpart today keeps its own definition in a <code>vnotation</code> block rather than being dropped. A necessary condition that the old app drew pointing one way and VGL draws the other is turned round, and counted. Nothing is discarded quietly.</p>
 <p>If you defined your own notation in the old app, it comes across as a</p>
-<p><code>vnotation</code> block with its node types, colours and icons intact, so the diagram still reads the way you drew it.</p></div></article>
+<p><code>vnotation</code> block with its node types and colours intact, so the diagram still reads the way you drew it.</p></div></article>
             <aside class="side-content">
                 <div class="relationships-section"></div>
                 <div class="preview__article-details">
