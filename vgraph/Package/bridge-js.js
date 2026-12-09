@@ -1258,6 +1258,12 @@ export async function createInstantiator(options, swift) {
                     tmpRetString = undefined;
                     return ret;
                 },
+                engineVersion: function bjs_engineVersion() {
+                    instance.exports.bjs_engineVersion();
+                    const ret = tmpRetString;
+                    tmpRetString = undefined;
+                    return ret;
+                },
                 debugGraph: function bjs_debugGraph(graph) {
                     const graphBytes = textEncoder.encode(graph);
                     const graphId = swift.memory.retain(graphBytes);

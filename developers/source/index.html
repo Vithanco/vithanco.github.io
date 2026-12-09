@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta property="og:site_name" content="Vithanco"/>
+        <link rel="canonical" href="https://vithanco.com/developers/source"/>
+        <meta name="twitter:url" content="https://vithanco.com/developers/source"/>
+        <meta property="og:url" content="https://vithanco.com/developers/source"/>
+        <title>Vithanco's Source Code and How to Contribute | Vithanco</title>
+        <meta name="twitter:title" content="Vithanco's Source Code and How to Contribute | Vithanco"/>
+        <meta property="og:title" content="Vithanco's Source Code and How to Contribute | Vithanco"/>
+        <meta name="description" content="The repositories behind Vithanco, what each one holds, and where to start a contribution."/>
+        <meta name="twitter:description" content="The repositories behind Vithanco, what each one holds, and where to start a contribution."/>
+        <meta property="og:description" content="The repositories behind Vithanco, what each one holds, and where to start a contribution."/>
+        <meta name="twitter:card" content="summary"/>
+        <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link rel="shortcut icon" href="/images/favicon.png" type="image/png"/>
+        <link rel="alternate" href="/feed.rss" type="application/rss+xml" title="Subscribe to Vithanco"/>
+        <meta name="twitter:image" content="https://vithanco.com/logo.png"/>
+        <meta property="og:image" content="https://vithanco.com/logo.png"/>
+        <style>    #lightbox {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0,0,0,0.9);
+        justify-content: center;
+        align-items: center;
+    }
+    #lightbox img {
+        max-width: 90%;
+        max-height: 90%;
+        border-radius: 5px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }</style>
+        <script>    function openLightbox(img) {
+        var lightbox = document.getElementById('lightbox');
+        if (!lightbox) {
+            lightbox = document.createElement('div');
+            lightbox.id = 'lightbox';
+            lightbox.onclick = function() { lightbox.style.display = 'none'; };
+            document.body.appendChild(lightbox);
+        }
+        lightbox.innerHTML = '';
+        var newImg = document.createElement('img');
+        newImg.src = img.src;
+        lightbox.appendChild(newImg);
+        lightbox.style.display = 'flex';
+    }</script>
+        <script>    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('phc_5Cyj6ACFJq02Ews6GFYzP8ONYXNXoHcmY1k21kacuam',{api_host:'https://eu.posthog.com'})</script>
+    </head>
+    <body class="item-page">
+        <header>
+            <div class="header-wrapper">
+                <a href="/" class="site-name">
+                    <img src="/logo.png" height="20" width="20"/>
+                    <p>Vithanco</p></a>
+                <nav>
+                    <ul>
+                        <li>
+                            <a href="/methods">Methods</a></li>
+                        <li>
+                            <a href="/notations">Notations</a></li>
+                        <li>
+                            <a href="/tools">Use Vithanco</a></li>
+                        <li>
+                            <a href="/developers" class="selected">Developers</a></li>
+                        <li>
+                            <a href="/services">Services</a></li></ul></nav></div></header>
+        <div class="item-wrapper">
+            <article>
+                <div class="breadcrumbs">                    <a href="/" class="breadcrumb-home">                        <img src="/logo.png" class="breadcrumb-icon"/>
+Home</a>
+                    <span class="breadcrumb-separator"> / </span>
+                    <a href="/developers">Build on the Vithanco Engine</a>
+                    <span class="breadcrumb-separator"> / </span>
+Vithanco's Source Code and How to Contribute</div>
+                <h1>Vithanco's Source Code and How to Contribute</h1>
+                <div class="reading-time-container">
+                    <span class="fa fa-clock-o"></span>
+                    <p>Estimated reading time: 1 minutes.</p></div>
+                <div class="content"><p>Vithanco's engine and everything that carries it are open source, under Apache-2.0. Issues and pull requests are welcome in each repository.</p>
+<table>
+ <thead>
+  <tr>
+   <th>Repository</th>
+   <th>What it holds</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td><a href="https://github.com/Vithanco/VGraph">VGraph</a></td>
+   <td>The engine: VGL, the notations, layout and SVG, the web editor and the npm package</td>
+  </tr>
+  <tr>
+   <td><a href="https://github.com/Vithanco/vgraph-mcp">vgraph-mcp</a></td>
+   <td>The MCP server, local and hosted</td>
+  </tr>
+  <tr>
+   <td><a href="https://github.com/Vithanco/mapping-skills">mapping-skills</a></td>
+   <td>The agent plugin: skills that teach assistants the methods</td>
+  </tr>
+  <tr>
+   <td><a href="https://github.com/Vithanco/obsidian-vithanco">obsidian-vithanco</a></td>
+   <td>The Obsidian plugin</td>
+  </tr>
+  <tr>
+   <td><a href="https://github.com/Vithanco/vscode-vithanco">vscode-vithanco</a></td>
+   <td>The VS Code extension</td>
+  </tr>
+ </tbody>
+</table>
+<h2 id="where-to-start">Where to start</h2>
+<p>Most changes to how a diagram looks or what a notation allows belong in VGraph; the others carry its engine. Its <a href="https://github.com/Vithanco/VGraph/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a> says how to build and test it. The <a href="https://github.com/Vithanco/VGraph/blob/main/GLOSSARY.md">glossary</a> names its concepts, and the <a href="https://github.com/Vithanco/VGraph/tree/main/docs/adr">decision records</a> say why things are the way they are.</p>
+<p>A new skill for the agent plugin is mostly a clear description of a method, so it is a good first contribution even if you do not write code: <a href="https://github.com/Vithanco/mapping-skills#contributing">how to write one</a>.</p></div></article>
+            <aside class="side-content">
+                <div class="relationships-section"></div>
+                <div class="preview__article-details">
+                    <p class="tag-list-title">Tagged with:</p>
+                    <ul class="preview__article-tags">
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/developers">Developers</a></div></li>
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/open-source">Open Source</a></div></li></ul></div>
+                <div class="newsletter" height="350" width="250">
+                    <img src="/socialmedia-icons/SubstackWordmarkSmall.svg" alt="Newsletter Wordmark" width="250"/>
+                    <p>See how you can combine your brain power with structured visual and achieve better results.</p>
+                    <a href="https://newsletter.vithanco.com">Subscribe to my newsletter</a></div>
+                <div></div></aside></div>
+        <footer>
+            <div>
+                <p class="footer-title">                    <img src="/logo.png" width="16px" class="content_logo"/>
+Vithanco Home </p>
+                <nav>
+                    <p>Dr. Ing. Klaus Kneupner, MBA</p>
+                    <ul>
+                        <li>
+                            <a href="https://linkedIn.com/in/Kneupner">
+                                <img src="/socialmedia-icons/linkedin.svg" alt="LinkedIn"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://bsky.app/profile/vithanco.bsky.social">
+                                <img src="/socialmedia-icons/bluesky.svg" alt="Bluesky"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://mastodon.social/@vithanco">
+                                <img src="/socialmedia-icons/mastodon.svg" alt="Mastodon"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/feed.rss">
+                                <img src="/socialmedia-icons/rss.svg" alt="RSS"/>
+                            </a>
+                        </li>
+                    </ul>
+                    <p>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a> · 
+                        <a href="/tools/tigrinya-keyboard/">Tigrinya keyboard</a>
+                    </p></nav></div></footer></body>
+</html>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Vithanco</title><description>Use Visual Thinking to Improve Your Decision Making and Problem Solving Skills.</description><link>https://vithanco.com</link><language>en</language><lastBuildDate>Sat, 28 Nov 2026 16:28:44 +0100</lastBuildDate><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><ttl>250</ttl><atom:link href="https://vithanco.com/feed.rss" rel="self" type="application/rss+xml"/><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/grammar</guid><title>VGL Guide — Grammar</title><description>"Simplified BNF:"</description><link>https://vithanco.com/tools/vgl/grammar</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="grammar">Grammar</h1>
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Vithanco</title><description>Use Visual Thinking to Improve Your Decision Making and Problem Solving Skills.</description><link>https://vithanco.com</link><language>en</language><lastBuildDate>Wed, 9 Dec 2026 05:54:30 +0100</lastBuildDate><pubDate>Wed, 9 Dec 2026 05:54:30 +0100</pubDate><ttl>250</ttl><atom:link href="https://vithanco.com/feed.rss" rel="self" type="application/rss+xml"/><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/grammar</guid><title>VGL Guide — Grammar</title><description>"Simplified BNF:"</description><link>https://vithanco.com/developers/vgl/grammar</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="grammar">Grammar</h1>
 <p>Simplified BNF:</p>
 <pre><code>file         ::= vnotation* (document | metagraph) view*
 
@@ -71,12 +71,12 @@ comment      ::= "//" [^\n]*
  <li>Node ids must be unique throughout the document, and an edge may only reference nodes already declared.</li>
  <li>Semicolons are optional after nodes, edges, groups and standalone attributes.</li>
  <li>A node or edge type that is not valid for the notation is not an error: it becomes an <strong>unknown</strong> type, rendered bold red and reported as a quality warning, so a document always opens. Check the spelling.</li>
-</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/metagraph-visualising-a-notation</guid><title>VGL Guide — Metagraph (visualising a notation)</title><description>A notation is a graph — its node types are vertices and its edge types are</description><link>https://vithanco.com/tools/vgl/metagraph-visualising-a-notation</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="metagraph-visualising-a-notation">Metagraph (visualising a notation)</h1>
+</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/metagraph-visualising-a-notation</guid><title>VGL Guide — Metagraph (visualising a notation)</title><description>A notation is a graph — its node types are vertices and its edge types are</description><link>https://vithanco.com/developers/vgl/metagraph-visualising-a-notation</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="metagraph-visualising-a-notation">Metagraph (visualising a notation)</h1>
 <p>A notation <em>is</em> a graph — its node types are vertices and its edge types are edges — so it can be drawn directly. That is useful for documentation, for teaching, and for seeing how a <code>vnotation</code> you just wrote will actually look.</p>
 <pre><code>metagraph &lt;NotationName&gt; ["&lt;optional_label&gt;"]
 </code></pre>
 <p>No id and no body. The label defaults to <code>"&lt;NotationName&gt; Meta Model"</code>. A file contains either one <code>vgraph</code> or one <code>metagraph</code>, never both, and <code>vnotation</code> blocks may precede a <code>metagraph</code> — so you can declare and visualise a custom notation in one file. <code>metadescription &lt;NotationName&gt;</code> takes the same form and adds the notation's self-description in Markdown alongside the diagram.</p>
-<p>Each node is styled <strong>exactly</strong> as it would appear in a real diagram, which is what makes the metagraph self-documenting. A <a href="https://vithanco.com/tools/vgl/user-defined-notations-vnotation/%23detailedby-a-hierarchical-notation">detailing</a> is drawn as a dashed <code>detailed by</code> edge from the type to each of its detail types.</p>
+<p>Each node is styled <strong>exactly</strong> as it would appear in a real diagram, which is what makes the metagraph self-documenting. A <a href="https://vithanco.com/developers/vgl/user-defined-notations-vnotation/%23detailedby-a-hierarchical-notation">detailing</a> is drawn as a dashed <code>detailed by</code> edge from the type to each of its detail types.</p>
 <pre><code class="language-vgl">metagraph Timeline
 </code></pre>
 <pre><code class="language-vgl">vnotation MyNotation extends ConceptMap {
@@ -84,7 +84,7 @@ comment      ::= "//" [^\n]*
     edge type: supports from: Hypothesis to: Concept
 }
 metagraph MyNotation
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/user-defined-notations-vnotation</guid><title>VGL Guide — User-defined notations (`vnotation`)</title><description>vnotation defines a notation schema inline in a VGL file, with no Swift</description><link>https://vithanco.com/tools/vgl/user-defined-notations-vnotation</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="user-defined-notations-vnotation">User-defined notations (<code>vnotation</code>)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/user-defined-notations-vnotation</guid><title>VGL Guide — User-defined notations (`vnotation`)</title><description>vnotation defines a notation schema inline in a VGL file, with no Swift</description><link>https://vithanco.com/developers/vgl/user-defined-notations-vnotation</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="user-defined-notations-vnotation">User-defined notations (<code>vnotation</code>)</h1>
 <p><code>vnotation</code> defines a notation schema inline in a VGL file, with no Swift changes. Everything a built-in notation provides — node types, edge types, layout direction — can be expressed this way.</p>
 <pre><code>vnotation &lt;Name&gt; [extends &lt;BuiltinNotation&gt;] {
     layoutDirection: &lt;topToBottom | leftToRight | rightToLeft | bottomToTop&gt;
@@ -96,11 +96,11 @@ metagraph MyNotation
 }
 </code></pre>
 <p><code>group type:</code> names a kind of plain group, so <code>group g: &lt;GroupTypeName&gt; { … }</code> is accepted and <code>group type:</code> view rules can select it.</p>
-<p><strong>Frame.</strong> <code>node type:</code> and <code>group type:</code> both take four keys for the frame an unfolded group draws: <code>frameDash</code> (an SVG dash pattern, <code>""</code> for a solid line),</p>
+<p><strong>Frame.</strong> <code>node type:</code> and <code>group type:</code> both take four keys for the frame an unfolded group draws: <code>frameDash</code> (dash lengths, <code>""</code> for a solid line),</p>
 <p><code>frameColor</code>, <code>frameFill</code> (hex, <code>#rrggbbaa</code> for transparency) and</p>
 <p><code>frameRadius</code>. On a node type it is the frame of its detailed nodes; on a group type, of its groups. A key left out keeps the look the type already had, so</p>
 <p><code>group type: Organisation [frameColor: "#00aa00"]</code> in a block extending C4 recolours the frame and keeps its dashes. A type with no frame of its own, from the block or the notation it extends, draws the generic cluster. These are the only keys <code>group type:</code> takes; a group type declared in a <code>vnotation</code> folds into the generic folded box.</p>
-<p><strong>Spelling.</strong> A <code>vnotation</code> key is read in any case, <code>framedash</code> as <code>frameDash</code>, and a saved file spells it as this guide does. A key given twice is read as an <a href="https://vithanco.com/tools/vgl/concepts/%23attributes">attribute</a> given twice is.</p>
+<p><strong>Spelling.</strong> A <code>vnotation</code> key is read in any case, <code>framedash</code> as <code>frameDash</code>, and a saved file spells it as this guide does. A key given twice is read as an <a href="https://vithanco.com/developers/vgl/concepts/%23attributes">attribute</a> given twice is.</p>
 <p><strong>What hovering lights.</strong> Hovering a node lights its edges and the nodes at their far ends. <code>addsToNeighborhood:</code> on a node type lets the highlight go further, for a node that is part of how a claim is written rather than a thing:</p>
 <ul>
  <li><code>all</code> passes it to every end, because together they make one claim. The AND and OR junctors work this way, as do an equation's <code>=</code> and its operators.</li>
@@ -109,7 +109,7 @@ metagraph MyNotation
 <p>Without the key, the highlight stops at the node.</p>
 <p>A <code>vgraph</code> then references it by name exactly like a built-in notation. <strong><code>vnotation</code> blocks must appear before any <code>vgraph</code> or <code>metagraph</code> that references them</strong>, which allows single-pass parsing.</p>
 <p><code>backgroundColor:</code> is the fill, under the same name a node takes in a document.</p>
-<p><code>qualityCheck: &lt;name&gt;</code> adds a <a href="https://vithanco.com/tools/vgl/notations/%23quality-checks">quality check</a> by name, such as</p>
+<p><code>qualityCheck: &lt;name&gt;</code> adds a <a href="https://vithanco.com/developers/vgl/notations/%23quality-checks">quality check</a> by name, such as</p>
 <p><code>noParallelEdges</code>. <code>disconnectedNodes</code> and <code>redundantJunctor</code> run for every notation anyway, so naming them changes nothing; an unknown name is a warning in the quality report, with the list of available ones, and the diagram still renders. <code>transform: &lt;name&gt;</code> adds a step that rewrites the graph before layout — <code>mergeRelations</code>, say, which merges Concept Map relations — and an unknown one is refused with the list of available ones.</p>
 <h3 id="nodestyle-required-on-every-node-type"><code>nodeStyle:</code> — required on every node type</h3>
 <p>The parser treats the value as an opaque string; the semantic layer validates it against this table.</p>
@@ -290,7 +290,7 @@ vgraph rm1: RiskMap "Project Risk Map" {
 }
 </code></pre>
 <p>A vnotation can take extensions like any other notation:</p>
-<p><code>vgraph sm1: SimpleMap, Annotation "Annotated Map" { … }</code>.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notation-reference/arithmetic</guid><title>VGL Guide — Arithmetic</title><description>"Simple equations as diagrams, built for a kids' maths game: numbers, the four"</description><link>https://vithanco.com/tools/vgl/notation-reference/arithmetic</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="arithmetic">Arithmetic</h1>
+<p><code>vgraph sm1: SimpleMap, Annotation "Annotated Map" { … }</code>.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/arithmetic</guid><title>VGL Guide — Arithmetic</title><description>"Simple equations as diagrams, built for a kids' maths game: numbers, the four"</description><link>https://vithanco.com/developers/vgl/notation-reference/arithmetic</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="arithmetic">Arithmetic</h1>
 <p>Simple equations as diagrams, built for a kids' maths game: numbers, the four operators, and an <code>Equals</code> node that checks them. Deliberately small — no chaining of operators and no variables.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -325,7 +325,7 @@ vgraph rm1: RiskMap "Project Risk Map" {
     edge timesOp -&gt; eqTimes: times_result;
 }
 </code></pre>
-<p>The editor's <em>Arithmetic — Right and Wrong</em> adds subtraction and division.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notation-reference/c4</guid><title>VGL Guide — C4</title><description>"Software-architecture diagrams in Simon Brown's C4 model: people, software"</description><link>https://vithanco.com/tools/vgl/notation-reference/c4</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="c4">C4</h1>
+<p>The editor's <em>Arithmetic — Right and Wrong</em> adds subtraction and division.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/c4</guid><title>VGL Guide — C4</title><description>"Software-architecture diagrams in Simon Brown's C4 model: people, software"</description><link>https://vithanco.com/developers/vgl/notation-reference/c4</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="c4">C4</h1>
 <p>Software-architecture diagrams in Simon Brown's C4 model: people, software systems, containers, components and code, across four levels of zoom.</p>
 <p><strong>Node types.</strong> <code>Person</code>, <code>SoftwareSystem</code>, <code>Container</code>, <code>Database</code> (a container drawn as a cylinder), <code>Component</code> and <code>CodeElement</code>. A C4 "container" is a separately deployable unit — an app, service or datastore — <strong>not</strong> the box drawn around things.</p>
 <p><strong>Zoom is detailing.</strong> A Software System is detailed by Containers and Databases, a Container by Components, a Component by Code Elements. Write the element as a group of its node type, <code>group ibs: SoftwareSystem "…" { … }</code>: folded it is the element's card, unfolded the dashed boundary around its details. Being external is not a type; colour such a system per node with</p>
@@ -356,7 +356,7 @@ vview context "System Context View: Internet Banking System" {
     folded node type: SoftwareSystem;
 }
 </code></pre>
-<p>The editor's <em>C4 — Internet Banking System</em> is c4model.com's current example, modelled down to the code, with one view per diagram there: System Landscape, System Context, Container, Component (Backend) and Code (Core Banking System Adapter). The same file is <a href="examples/c4-internet-banking-views.vgl"><code>docs/examples/c4-internet-banking-views.vgl</code></a>; <a href="examples/c4-internet-banking.vgl"><code>docs/examples/c4-internet-banking.vgl</code></a> is its Container View on its own.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notation-reference/timeline</guid><title>VGL Guide — Timeline</title><description>Events across multiple tracks on a shared time axis, aligned by column.</description><link>https://vithanco.com/tools/vgl/notation-reference/timeline</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="timeline">Timeline</h1>
+<p>The editor's <em>C4 — Internet Banking System</em> is c4model.com's current example, modelled down to the code, with one view per diagram there: System Landscape, System Context, Container, Component (Backend) and Code (Core Banking System Adapter). The same file is <a href="examples/c4-internet-banking-views.vgl"><code>docs/examples/c4-internet-banking-views.vgl</code></a>; <a href="examples/c4-internet-banking.vgl"><code>docs/examples/c4-internet-banking.vgl</code></a> is its Container View on its own.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/timeline</guid><title>VGL Guide — Timeline</title><description>Events across multiple tracks on a shared time axis, aligned by column.</description><link>https://vithanco.com/developers/vgl/notation-reference/timeline</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="timeline">Timeline</h1>
 <p>Events across multiple tracks on a shared time axis, aligned by column.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -392,7 +392,7 @@ vview context "System Context View: Internet Banking System" {
 </code></pre>
 <p>Timelines flow left to right, and groups become visual tracks. <code>alignGroup</code> is what puts nodes in the same column — TimePoints are optional, and <code>alignGroup</code> alone suffices for alignment.</p>
 <p>Each TimePoint renders as a filled dot on a horizontal baseline with its label centred below, and a dashed vertical guide descends through the diagram so a reader can trace from a year down to every Event in that column. The <code>sequence</code> arrows are suppressed, because the baseline already conveys order. A</p>
-<p><code>vnotation … extends Timeline</code> inherits this rendering.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notation-reference/decision-tree</guid><title>VGL Guide — Decision Tree</title><description>Decision logic as questions, choices and outcomes, read top to bottom.</description><link>https://vithanco.com/tools/vgl/notation-reference/decision-tree</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="decision-tree">Decision Tree</h1>
+<p><code>vnotation … extends Timeline</code> inherits this rendering.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/decision-tree</guid><title>VGL Guide — Decision Tree</title><description>Decision logic as questions, choices and outcomes, read top to bottom.</description><link>https://vithanco.com/developers/vgl/notation-reference/decision-tree</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="decision-tree">Decision Tree</h1>
 <p>Decision logic as questions, choices and outcomes, read top to bottom.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -439,7 +439,7 @@ vview context "System Context View: Internet Banking System" {
     edge c3 -&gt; o1: choice_to_outcome;
     edge c4 -&gt; o3: choice_to_outcome;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notation-reference/causal-loop-diagram-cld</guid><title>VGL Guide — Causal Loop Diagram (CLD)</title><description>"Systems analysis: what reinforces or balances what over time. Every element is a"</description><link>https://vithanco.com/tools/vgl/notation-reference/causal-loop-diagram-cld</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="causal-loop-diagram-cld">Causal Loop Diagram (CLD)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/causal-loop-diagram-cld</guid><title>VGL Guide — Causal Loop Diagram (CLD)</title><description>"Systems analysis: what reinforces or balances what over time. Every element is a"</description><link>https://vithanco.com/developers/vgl/notation-reference/causal-loop-diagram-cld</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="causal-loop-diagram-cld">Causal Loop Diagram (CLD)</h1>
 <p>Systems analysis: what reinforces or balances what over time. Every element is a Stock whose amount changes according to its incoming connections.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -474,7 +474,7 @@ vview context "System Context View: Internet Banking System" {
     edge population -&gt; crowding: same;
     edge crowding -&gt; deaths: same;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notation-reference/attack-defense-tree-adtree</guid><title>VGL Guide — Attack-Defense Tree (ADTree)</title><description>Security modelling after Kordy et al. (2014), extending classical attack trees</description><link>https://vithanco.com/tools/vgl/notation-reference/attack-defense-tree-adtree</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="attack-defense-tree-adtree">Attack-Defense Tree (ADTree)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/attack-defense-tree-adtree</guid><title>VGL Guide — Attack-Defense Tree (ADTree)</title><description>Security modelling after Kordy et al. (2014), extending classical attack trees</description><link>https://vithanco.com/developers/vgl/notation-reference/attack-defense-tree-adtree</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="attack-defense-tree-adtree">Attack-Defense Tree (ADTree)</h1>
 <p>Security modelling after Kordy et al. (2014), extending classical attack trees with defense nodes at any level. Sufficient-cause logic: unjoined children are implicitly OR. The root can be an Attack or a Defense, which decides whether the proponent is the attacker or the defender.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -562,7 +562,7 @@ vview context "System Context View: Internet Banking System" {
     edge andOverpower -&gt; overpower: and_junctor_to_attack;
 }
 </code></pre>
-<p>The editor's <em>ADTree — Data Confidentiality</em> is the full Kordy tree, with firewalls, sensitivity training, a fire-escape break-in route and a strong-password attack subtree — and it leaves every edge type to inference.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notation-reference/goal-tree</guid><title>VGL Guide — Goal Tree</title><description>Strategic planning with Theory of Constraints necessity logic (H. William</description><link>https://vithanco.com/tools/vgl/notation-reference/goal-tree</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="goal-tree">Goal Tree</h1>
+<p>The editor's <em>ADTree — Data Confidentiality</em> is the full Kordy tree, with firewalls, sensitivity training, a fire-escape break-in route and a strong-password attack subtree — and it leaves every edge type to inference.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/goal-tree</guid><title>VGL Guide — Goal Tree</title><description>Strategic planning with Theory of Constraints necessity logic (H. William</description><link>https://vithanco.com/developers/vgl/notation-reference/goal-tree</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="goal-tree">Goal Tree</h1>
 <p>Strategic planning with Theory of Constraints necessity logic (H. William Dettmer's Logical Thinking Process). The Goal Tree defines what an organization must achieve through a hierarchy of a single Goal, Critical Success Factors (CSFs), and Necessary Conditions (NCs). Height says nothing about importance: if the lowest NC fails, nothing above it happens. NCs may cross-connect between branches.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -620,7 +620,7 @@ vview context "System Context View: Internet Banking System" {
     edge nc8 -&gt; nc1: nc_to_nc;
     edge nc9 -&gt; nc3: nc_to_nc;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notation-reference/evaporating-cloud-ec</guid><title>VGL Guide — Evaporating Cloud (EC)</title><description>"A conflict-resolution tool using necessary-condition logic — \"in order to"</description><link>https://vithanco.com/tools/vgl/notation-reference/evaporating-cloud-ec</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="evaporating-cloud-ec">Evaporating Cloud (EC)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/evaporating-cloud-ec</guid><title>VGL Guide — Evaporating Cloud (EC)</title><description>"A conflict-resolution tool using necessary-condition logic — \"in order to"</description><link>https://vithanco.com/developers/vgl/notation-reference/evaporating-cloud-ec</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="evaporating-cloud-ec">Evaporating Cloud (EC)</h1>
 <p>A conflict-resolution tool using necessary-condition logic — "in order to [Common Objective], we must [Need]" — flowing left-to-right from Common Objective to Conflict. Multiple necessary inputs are implicitly AND; OR is explicit.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -684,7 +684,7 @@ vview context "System Context View: Internet Banking System" {
     // Solution resolves by breaking assumption
     edge needB -&gt; sol: need_to_solution;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notation-reference/prerequisite-tree-prt</guid><title>VGL Guide — Prerequisite Tree (PRT)</title><description>Planning with necessary-condition thinking, starting from the objective and</description><link>https://vithanco.com/tools/vgl/notation-reference/prerequisite-tree-prt</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="prerequisite-tree-prt">Prerequisite Tree (PRT)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/prerequisite-tree-prt</guid><title>VGL Guide — Prerequisite Tree (PRT)</title><description>Planning with necessary-condition thinking, starting from the objective and</description><link>https://vithanco.com/developers/vgl/notation-reference/prerequisite-tree-prt</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="prerequisite-tree-prt">Prerequisite Tree (PRT)</h1>
 <p>Planning with necessary-condition thinking, starting from the objective and working back to obstacles.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -749,7 +749,7 @@ vview context "System Context View: Internet Banking System" {
     edge obs4 -&gt; io1: obstacle_blocks_intermediate_objective;
     edge obs5 -&gt; io2: obstacle_blocks_intermediate_objective;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notation-reference/transition-tree-trt</guid><title>VGL Guide — Transition Tree (TRT)</title><description>Step-by-step implementation planning (ToC). Shares CRT/FRT's node types but</description><link>https://vithanco.com/tools/vgl/notation-reference/transition-tree-trt</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="transition-tree-trt">Transition Tree (TRT)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/transition-tree-trt</guid><title>VGL Guide — Transition Tree (TRT)</title><description>Step-by-step implementation planning (ToC). Shares CRT/FRT's node types but</description><link>https://vithanco.com/developers/vgl/notation-reference/transition-tree-trt</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="transition-tree-trt">Transition Tree (TRT)</h1>
 <p>Step-by-step implementation planning (ToC). Shares CRT/FRT's node types but answers "how do we <em>cause</em> the change?", giving the step-by-step action sequence.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -760,7 +760,7 @@ vview context "System Context View: Internet Banking System" {
  <li><code>Changeable</code> — actions we can take to cause change</li>
  <li><code>AndJunctor</code> — as in CRT</li>
 </ul>
-<p><strong>Edge types</strong> — the CRT family, shared by CRT, FRT and TRT; see <a href="https://vithanco.com/tools/vgl/notation-reference/current-reality-tree-crt/">Current Reality Tree</a>.</p>
+<p><strong>Edge types</strong> — the CRT family, shared by CRT, FRT and TRT; see <a href="https://vithanco.com/developers/vgl/notation-reference/current-reality-tree-crt/">Current Reality Tree</a>.</p>
 <p>A step-by-step implementation planning graph showing how actions lead to desired outcomes:</p>
 <pre><code class="language-vgl">vgraph agileTransition: TRT "Agile Transformation Implementation" {
     // Given conditions (the context we're working within)
@@ -818,7 +818,7 @@ vview context "System Context View: Internet Banking System" {
     // Given waterfall context is addressed by iterative process
     edge g2 -&gt; ie4: given_causes_intermediate;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notation-reference/future-reality-tree-frt</guid><title>VGL Guide — Future Reality Tree (FRT)</title><description>Solution validation (ToC), showing how proposed solutions lead to desired</description><link>https://vithanco.com/tools/vgl/notation-reference/future-reality-tree-frt</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="future-reality-tree-frt">Future Reality Tree (FRT)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/future-reality-tree-frt</guid><title>VGL Guide — Future Reality Tree (FRT)</title><description>Solution validation (ToC), showing how proposed solutions lead to desired</description><link>https://vithanco.com/developers/vgl/notation-reference/future-reality-tree-frt</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="future-reality-tree-frt">Future Reality Tree (FRT)</h1>
 <p>Solution validation (ToC), showing how proposed solutions lead to desired outcomes. The same node types as CRT, both being sufficient-cause Theory of Constraints tools. The difference is use: FRT starts from solutions (<code>Changeable</code> injections) and builds upward to desirable effects.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -829,7 +829,7 @@ vview context "System Context View: Internet Banking System" {
  <li><code>UndesirableEffect</code> — potential negative side effects to monitor</li>
  <li><code>AndJunctor</code> — as in CRT</li>
 </ul>
-<p><strong>Edge types</strong> — the CRT family, shared by CRT, FRT and TRT; see <a href="https://vithanco.com/tools/vgl/notation-reference/current-reality-tree-crt/">Current Reality Tree</a>.</p>
+<p><strong>Edge types</strong> — the CRT family, shared by CRT, FRT and TRT; see <a href="https://vithanco.com/developers/vgl/notation-reference/current-reality-tree-crt/">Current Reality Tree</a>.</p>
 <pre><code class="language-vgl">vgraph salesSolution: FRT "Sales Improvement Plan" {
     // Changeable nodes (injections/solutions we will implement)
     node c1: Changeable "Implement agile product development";
@@ -885,7 +885,7 @@ vview context "System Context View: Internet Banking System" {
     // Given competitive market affects outcomes
     edge g1 -&gt; ie2: given_causes_intermediate;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notation-reference/current-reality-tree-crt</guid><title>VGL Guide — Current Reality Tree (CRT)</title><description>Root cause analysis (Theory of Constraints), showing how causes lead to</description><link>https://vithanco.com/tools/vgl/notation-reference/current-reality-tree-crt</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="current-reality-tree-crt">Current Reality Tree (CRT)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/current-reality-tree-crt</guid><title>VGL Guide — Current Reality Tree (CRT)</title><description>Root cause analysis (Theory of Constraints), showing how causes lead to</description><link>https://vithanco.com/developers/vgl/notation-reference/current-reality-tree-crt</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="current-reality-tree-crt">Current Reality Tree (CRT)</h1>
 <p>Root cause analysis (Theory of Constraints), showing how causes lead to undesirable effects. Sufficient-cause logic, so multiple unjoined causes feeding one effect are implicitly OR; only AND is explicit.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -960,7 +960,7 @@ vview context "System Context View: Internet Banking System" {
     // Brand reputation affected but still positive
     edge ie2 -&gt; de1: intermediate_causes_desirable;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notation-reference/concept-map</guid><title>VGL Guide — Concept Map</title><description>Domain vocabulary as falsifiable propositions. The title is a Guiding</description><link>https://vithanco.com/tools/vgl/notation-reference/concept-map</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="concept-map">Concept Map</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/concept-map</guid><title>VGL Guide — Concept Map</title><description>Domain vocabulary as falsifiable propositions. The title is a Guiding</description><link>https://vithanco.com/developers/vgl/notation-reference/concept-map</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="concept-map">Concept Map</h1>
 <p>Domain vocabulary as falsifiable propositions. The title is a <strong>Guiding Question</strong> that decides what belongs on the map, and every</p>
 <p><code>Concept → Relation → Concept</code> chain must read as a falsifiable sentence.</p>
 <p><strong>Node types</strong></p>
@@ -996,7 +996,7 @@ vview context "System Context View: Internet Banking System" {
 }
 </code></pre>
 <p>Relationships are nodes rather than edge labels, which is what makes the propositions readable: "Student learns Subject", "Subject requires Practice". Never leave a concept unconnected. Reuse a single <code>Relation</code> node when several concepts share it ("Dog is a Mammal", "Cat is a Mammal") — but note that a relation with <strong>both</strong> multiple inbound and multiple outbound edges asserts every combination: all n × m propositions must be valid. If any is circular or meaningless, split the relation.</p>
-<p>The editor's <em>ConceptMap — How Learning Works</em> is a variant of this map that names every edge type explicitly, including the <code>EmphasizedConcept</code> pair.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notation-reference/impact-mapping</guid><title>VGL Guide — Impact Mapping</title><description>A strategic planning graph showing goals, actors, impacts, and deliverables.</description><link>https://vithanco.com/tools/vgl/notation-reference/impact-mapping</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="impact-mapping">Impact Mapping</h1>
+<p>The editor's <em>ConceptMap — How Learning Works</em> is a variant of this map that names every edge type explicitly, including the <code>EmphasizedConcept</code> pair.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/impact-mapping</guid><title>VGL Guide — Impact Mapping</title><description>A strategic planning graph showing goals, actors, impacts, and deliverables.</description><link>https://vithanco.com/developers/vgl/notation-reference/impact-mapping</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="impact-mapping">Impact Mapping</h1>
 <p>A strategic planning graph showing goals, actors, impacts, and deliverables.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -1033,7 +1033,7 @@ vview context "System Context View: Internet Banking System" {
     edge i2 -&gt; d3: impact_to_deliverable;
     edge i3 -&gt; d4: impact_to_deliverable;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notation-reference/bbs</guid><title>VGL Guide — BBS</title><description>Benefit breakdown and analysis.</description><link>https://vithanco.com/tools/vgl/notation-reference/bbs</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="bbs">BBS</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/bbs</guid><title>VGL Guide — BBS</title><description>Benefit breakdown and analysis.</description><link>https://vithanco.com/developers/vgl/notation-reference/bbs</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="bbs">BBS</h1>
 <p>Benefit breakdown and analysis.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -1079,7 +1079,7 @@ vview context "System Context View: Internet Banking System" {
     edge chg1 -&gt; chg2: change_requires_change;
     edge enb1 -&gt; enb2: enabler_requires_enabler;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notation-reference/ibis</guid><title>VGL Guide — IBIS</title><description>Decision-making and argumentation.</description><link>https://vithanco.com/tools/vgl/notation-reference/ibis</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="ibis">IBIS</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/ibis</guid><title>VGL Guide — IBIS</title><description>Decision-making and argumentation.</description><link>https://vithanco.com/developers/vgl/notation-reference/ibis</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="ibis">IBIS</h1>
 <p>Decision-making and argumentation.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -1096,7 +1096,7 @@ vview context "System Context View: Internet Banking System" {
  <li><code>pro_questions_question</code> — Pro → Question</li>
  <li><code>con_questions_question</code> — Con → Question</li>
 </ul>
-<p>The example below also serves as the tour of groups, attributes and cross-group edges; for the smallest possible IBIS document see <a href="https://vithanco.com/tools/vgl/concepts/%23type-inference-and-minimal-syntax">Type inference and minimal syntax</a>.</p>
+<p>The example below also serves as the tour of groups, attributes and cross-group edges; for the smallest possible IBIS document see <a href="https://vithanco.com/developers/vgl/concepts/%23type-inference-and-minimal-syntax">Type inference and minimal syntax</a>.</p>
 <pre><code class="language-vgl">vgraph comprehensive: IBIS "Comprehensive Example" {
     layoutDirection: leftToRight;
     fontColor: darkblue;
@@ -1131,28 +1131,28 @@ vview context "System Context View: Internet Banking System" {
     edge root -&gt; ans1: answered_by "Main path";
     edge ans1 -&gt; q_perf: answered_by [style: dashed; weight: 5];
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notation-reference</guid><title>VGL Guide — Notation reference</title><description>"One section per built-in notation: its node types, its edge types, and a"</description><link>https://vithanco.com/tools/vgl/notation-reference</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<p>One section per built-in notation: its node types, its edge types, and a complete worked example. Edge types constrain which connections make sense in the notation's domain, and most are inferred from the node types, so you rarely name one explicitly.</p>
-<p>The editor's <strong>Examples…</strong> picker loads ready-made graphs straight into the text area, and most of the examples below are the same graph. Where the guide's version is the simpler one, the note under the example says so — the editor carries a fuller variant worth opening. Some of the editor's examples have no counterpart here, such as further IBIS graphs and one showing folded groups. The syntax examples in <a href="https://vithanco.com/tools/vgl/concepts/%23type-inference-and-minimal-syntax">Concepts</a> are guide-only.</p>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference</guid><title>VGL Guide — Notation reference</title><description>"One section per built-in notation: its node types, its edge types, and a"</description><link>https://vithanco.com/developers/vgl/notation-reference</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<p>One section per built-in notation: its node types, its edge types, and a complete worked example. Edge types constrain which connections make sense in the notation's domain, and most are inferred from the node types, so you rarely name one explicitly.</p>
+<p>The editor's <strong>Examples…</strong> picker loads ready-made graphs straight into the text area, and most of the examples below are the same graph. Where the guide's version is the simpler one, the note under the example says so — the editor carries a fuller variant worth opening. Some of the editor's examples have no counterpart here, such as further IBIS graphs and one showing folded groups. The syntax examples in <a href="https://vithanco.com/developers/vgl/concepts/%23type-inference-and-minimal-syntax">Concepts</a> are guide-only.</p>
 <h2 id="in-this-section">In this section</h2>
 <ul>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/ibis/">IBIS</a> — Decision-making and argumentation.</li>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/bbs/">BBS</a> — Benefit breakdown and analysis.</li>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/impact-mapping/">Impact Mapping</a> — A strategic planning graph showing goals, actors, impacts, and deliverables.</li>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/concept-map/">Concept Map</a> — Domain vocabulary as falsifiable propositions. The title is a Guiding</li>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/current-reality-tree-crt/">Current Reality Tree (CRT)</a> — Root cause analysis (Theory of Constraints), showing how causes lead to</li>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/future-reality-tree-frt/">Future Reality Tree (FRT)</a> — Solution validation (ToC), showing how proposed solutions lead to desired</li>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/transition-tree-trt/">Transition Tree (TRT)</a> — Step-by-step implementation planning (ToC). Shares CRT/FRT's node types but</li>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/prerequisite-tree-prt/">Prerequisite Tree (PRT)</a> — Planning with necessary-condition thinking, starting from the objective and</li>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/evaporating-cloud-ec/">Evaporating Cloud (EC)</a> — A conflict-resolution tool using necessary-condition logic — "in order to</li>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/goal-tree/">Goal Tree</a> — Strategic planning with Theory of Constraints necessity logic (H. William</li>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/attack-defense-tree-adtree/">Attack-Defense Tree (ADTree)</a> — Security modelling after Kordy et al. (2014), extending classical attack trees</li>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/causal-loop-diagram-cld/">Causal Loop Diagram (CLD)</a> — Systems analysis: what reinforces or balances what over time. Every element is a</li>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/decision-tree/">Decision Tree</a> — Decision logic as questions, choices and outcomes, read top to bottom.</li>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/timeline/">Timeline</a> — Events across multiple tracks on a shared time axis, aligned by column.</li>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/c4/">C4</a> — Software-architecture diagrams in Simon Brown's C4 model: people, software</li>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/arithmetic/">Arithmetic</a> — Simple equations as diagrams, built for a kids' maths game: numbers, the four</li>
-</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/notations</guid><title>VGL Guide — Notations</title><description>These notations are built in. Each has its own section in the</description><link>https://vithanco.com/tools/vgl/notations</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="notations">Notations</h1>
-<p>These notations are built in. Each has its own section in the <a href="https://vithanco.com/tools/vgl/notation-reference/">notation reference</a>, giving its node types, its edge types and a complete worked example.</p>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/ibis/">IBIS</a> — Decision-making and argumentation.</li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/bbs/">BBS</a> — Benefit breakdown and analysis.</li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/impact-mapping/">Impact Mapping</a> — A strategic planning graph showing goals, actors, impacts, and deliverables.</li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/concept-map/">Concept Map</a> — Domain vocabulary as falsifiable propositions. The title is a Guiding</li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/current-reality-tree-crt/">Current Reality Tree (CRT)</a> — Root cause analysis (Theory of Constraints), showing how causes lead to</li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/future-reality-tree-frt/">Future Reality Tree (FRT)</a> — Solution validation (ToC), showing how proposed solutions lead to desired</li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/transition-tree-trt/">Transition Tree (TRT)</a> — Step-by-step implementation planning (ToC). Shares CRT/FRT's node types but</li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/prerequisite-tree-prt/">Prerequisite Tree (PRT)</a> — Planning with necessary-condition thinking, starting from the objective and</li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/evaporating-cloud-ec/">Evaporating Cloud (EC)</a> — A conflict-resolution tool using necessary-condition logic — "in order to</li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/goal-tree/">Goal Tree</a> — Strategic planning with Theory of Constraints necessity logic (H. William</li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/attack-defense-tree-adtree/">Attack-Defense Tree (ADTree)</a> — Security modelling after Kordy et al. (2014), extending classical attack trees</li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/causal-loop-diagram-cld/">Causal Loop Diagram (CLD)</a> — Systems analysis: what reinforces or balances what over time. Every element is a</li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/decision-tree/">Decision Tree</a> — Decision logic as questions, choices and outcomes, read top to bottom.</li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/timeline/">Timeline</a> — Events across multiple tracks on a shared time axis, aligned by column.</li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/c4/">C4</a> — Software-architecture diagrams in Simon Brown's C4 model: people, software</li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/arithmetic/">Arithmetic</a> — Simple equations as diagrams, built for a kids' maths game: numbers, the four</li>
+</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notations</guid><title>VGL Guide — Notations</title><description>These notations are built in. Each has its own section in the</description><link>https://vithanco.com/developers/vgl/notations</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="notations">Notations</h1>
+<p>These notations are built in. Each has its own section in the <a href="https://vithanco.com/developers/vgl/notation-reference/">notation reference</a>, giving its node types, its edge types and a complete worked example.</p>
 <table>
  <thead>
   <tr>
@@ -1162,72 +1162,72 @@ vview context "System Context View: Internet Banking System" {
  </thead>
  <tbody>
   <tr>
-   <td><a href="https://vithanco.com/tools/vgl/notation-reference/ibis/"><strong>IBIS</strong></a></td>
+   <td><a href="https://vithanco.com/developers/vgl/notation-reference/ibis/"><strong>IBIS</strong></a></td>
    <td>decision-making and argumentation</td>
   </tr>
   <tr>
-   <td><a href="https://vithanco.com/tools/vgl/notation-reference/bbs/"><strong>BBS</strong></a></td>
+   <td><a href="https://vithanco.com/developers/vgl/notation-reference/bbs/"><strong>BBS</strong></a></td>
    <td>benefit breakdown and analysis</td>
   </tr>
   <tr>
-   <td><a href="https://vithanco.com/tools/vgl/notation-reference/impact-mapping/"><strong>ImpactMapping</strong></a></td>
+   <td><a href="https://vithanco.com/developers/vgl/notation-reference/impact-mapping/"><strong>ImpactMapping</strong></a></td>
    <td>strategic planning and goal alignment</td>
   </tr>
   <tr>
-   <td><a href="https://vithanco.com/tools/vgl/notation-reference/concept-map/"><strong>ConceptMap</strong></a></td>
+   <td><a href="https://vithanco.com/developers/vgl/notation-reference/concept-map/"><strong>ConceptMap</strong></a></td>
    <td>domain vocabulary as falsifiable propositions</td>
   </tr>
   <tr>
-   <td><a href="https://vithanco.com/tools/vgl/notation-reference/current-reality-tree-crt/"><strong>CRT</strong></a></td>
+   <td><a href="https://vithanco.com/developers/vgl/notation-reference/current-reality-tree-crt/"><strong>CRT</strong></a></td>
    <td>root cause analysis (Theory of Constraints)</td>
   </tr>
   <tr>
-   <td><a href="https://vithanco.com/tools/vgl/notation-reference/future-reality-tree-frt/"><strong>FRT</strong></a></td>
+   <td><a href="https://vithanco.com/developers/vgl/notation-reference/future-reality-tree-frt/"><strong>FRT</strong></a></td>
    <td>solution validation (ToC)</td>
   </tr>
   <tr>
-   <td><a href="https://vithanco.com/tools/vgl/notation-reference/transition-tree-trt/"><strong>TRT</strong></a></td>
+   <td><a href="https://vithanco.com/developers/vgl/notation-reference/transition-tree-trt/"><strong>TRT</strong></a></td>
    <td>step-by-step implementation planning (ToC)</td>
   </tr>
   <tr>
-   <td><a href="https://vithanco.com/tools/vgl/notation-reference/prerequisite-tree-prt/"><strong>PRT</strong></a></td>
+   <td><a href="https://vithanco.com/developers/vgl/notation-reference/prerequisite-tree-prt/"><strong>PRT</strong></a></td>
    <td>planning with necessary-condition thinking (ToC)</td>
   </tr>
   <tr>
-   <td><a href="https://vithanco.com/tools/vgl/notation-reference/evaporating-cloud-ec/"><strong>EC</strong></a></td>
+   <td><a href="https://vithanco.com/developers/vgl/notation-reference/evaporating-cloud-ec/"><strong>EC</strong></a></td>
    <td>conflict resolution (ToC necessary-condition logic)</td>
   </tr>
   <tr>
-   <td><a href="https://vithanco.com/tools/vgl/notation-reference/goal-tree/"><strong>GoalTree</strong></a></td>
+   <td><a href="https://vithanco.com/developers/vgl/notation-reference/goal-tree/"><strong>GoalTree</strong></a></td>
    <td>strategic planning through Goal, CSFs and Necessary Conditions</td>
   </tr>
   <tr>
-   <td><a href="https://vithanco.com/tools/vgl/notation-reference/attack-defense-tree-adtree/"><strong>ADTree</strong></a></td>
+   <td><a href="https://vithanco.com/developers/vgl/notation-reference/attack-defense-tree-adtree/"><strong>ADTree</strong></a></td>
    <td>security modelling of attack and defense interactions</td>
   </tr>
   <tr>
-   <td><a href="https://vithanco.com/tools/vgl/notation-reference/causal-loop-diagram-cld/"><strong>CLD</strong></a></td>
+   <td><a href="https://vithanco.com/developers/vgl/notation-reference/causal-loop-diagram-cld/"><strong>CLD</strong></a></td>
    <td>systems analysis: what reinforces or balances what over time</td>
   </tr>
   <tr>
-   <td><a href="https://vithanco.com/tools/vgl/notation-reference/decision-tree/"><strong>DecisionTree</strong></a></td>
+   <td><a href="https://vithanco.com/developers/vgl/notation-reference/decision-tree/"><strong>DecisionTree</strong></a></td>
    <td>decision logic as questions, choices and outcomes</td>
   </tr>
   <tr>
-   <td><a href="https://vithanco.com/tools/vgl/notation-reference/timeline/"><strong>Timeline</strong></a></td>
+   <td><a href="https://vithanco.com/developers/vgl/notation-reference/timeline/"><strong>Timeline</strong></a></td>
    <td>events across multiple tracks on a shared time axis</td>
   </tr>
   <tr>
-   <td><a href="https://vithanco.com/tools/vgl/notation-reference/c4/"><strong>C4</strong></a></td>
+   <td><a href="https://vithanco.com/developers/vgl/notation-reference/c4/"><strong>C4</strong></a></td>
    <td>software architecture across four levels of zoom</td>
   </tr>
   <tr>
-   <td><a href="https://vithanco.com/tools/vgl/notation-reference/arithmetic/"><strong>Arithmetic</strong></a></td>
+   <td><a href="https://vithanco.com/developers/vgl/notation-reference/arithmetic/"><strong>Arithmetic</strong></a></td>
    <td>simple equations, checked as they are built</td>
   </tr>
  </tbody>
 </table>
-<p>You can also render a notation's own structure as a diagram with a <code>metagraph</code> declaration — see <a href="https://vithanco.com/tools/vgl/metagraph-visualising-a-notation/">Metagraph</a>.</p>
+<p>You can also render a notation's own structure as a diagram with a <code>metagraph</code> declaration — see <a href="https://vithanco.com/developers/vgl/metagraph-visualising-a-notation/">Metagraph</a>.</p>
 <p>The rest of this section covers what applies across notations: how multiple arrows into one node are read, what the quality checks report, and how extensions add cross-cutting types.</p>
 <h3 id="diagram-logic-and-junctors">Diagram logic and junctors</h3>
 <p>Each notation has a <strong>diagram logic</strong> that decides how multiple arrows into one node are read, and therefore which junctor has to be an explicit node.</p>
@@ -1293,7 +1293,7 @@ vview context "System Context View: Internet Banking System" {
 <p><strong>C4</strong></p>
 <ul>
  <li><em>warning</em> — a relationship with no label, except a code-level <code>references</code>.</li>
- <li>Where elements may sit is the containment check every notation with <a href="https://vithanco.com/tools/vgl/user-defined-notations-vnotation/%23detailedby-a-hierarchical-notation">detailings</a> gets (below).</li>
+ <li>Where elements may sit is the containment check every notation with <a href="https://vithanco.com/developers/vgl/user-defined-notations-vnotation/%23detailedby-a-hierarchical-notation">detailings</a> gets (below).</li>
 </ul>
 <p><strong>CLD</strong></p>
 <ul>
@@ -1304,8 +1304,8 @@ vview context "System Context View: Internet Banking System" {
  <li><em>warning</em> — a division by zero, which cannot be evaluated.</li>
  <li><em>error</em> — an operator with more than one first operand, second operand or result.</li>
 </ul>
-<p>More quality warnings come from elsewhere: a node with no relationships at all, a <a href="https://vithanco.com/tools/vgl/notations/%23diagram-logic-and-junctors">redundant junctor</a>, an <a href="https://vithanco.com/tools/vgl/grammar/">unknown node or edge type</a>, and a node placed where its notation's <a href="https://vithanco.com/tools/vgl/user-defined-notations-vnotation/%23detailedby-a-hierarchical-notation">detailings</a> do not allow, and an <a href="https://vithanco.com/tools/vgl/concepts/%23attributes">attribute</a> whose value is not of its type (<code>fontsize: big</code>,</p>
-<p><code>backgroundColor: chartreuse3</code>, <code>isFolded: maybe</code>), which is drawn as if it were not there, and an attribute <a href="https://vithanco.com/tools/vgl/concepts/%23attributes">given twice</a>.</p>
+<p>More quality warnings come from elsewhere: a node with no relationships at all, a <a href="https://vithanco.com/developers/vgl/notations/%23diagram-logic-and-junctors">redundant junctor</a>, an <a href="https://vithanco.com/developers/vgl/grammar/">unknown node or edge type</a>, and a node placed where its notation's <a href="https://vithanco.com/developers/vgl/user-defined-notations-vnotation/%23detailedby-a-hierarchical-notation">detailings</a> do not allow, and an <a href="https://vithanco.com/developers/vgl/concepts/%23attributes">attribute</a> whose value is not of its type (<code>fontsize: big</code>,</p>
+<p><code>backgroundColor: chartreuse3</code>, <code>isFolded: maybe</code>), which is drawn as if it were not there, and an attribute <a href="https://vithanco.com/developers/vgl/concepts/%23attributes">given twice</a>.</p>
 <h3 id="extensions">Extensions</h3>
 <p>Extensions add cross-cutting node types to any notation, listed after it and comma-separated:</p>
 <pre><code class="language-vgl">vgraph myGraph: ConceptMap, Annotation "My Diagram" { ... }
@@ -1322,7 +1322,7 @@ vview context "System Context View: Internet Banking System" {
     edge c1 -&gt; a1
     edge c2 -&gt; w1
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl/concepts</guid><title>VGL Guide — Concepts</title><description>Every VGL document declares a notation, which fixes the node and edge types</description><link>https://vithanco.com/tools/vgl/concepts</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<h1 id="concepts">Concepts</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/concepts</guid><title>VGL Guide — Concepts</title><description>Every VGL document declares a notation, which fixes the node and edge types</description><link>https://vithanco.com/developers/vgl/concepts</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="concepts">Concepts</h1>
 <h3 id="the-document">The document</h3>
 <p>Every VGL document declares a notation, which fixes the node and edge types available:</p>
 <pre><code>vgraph &lt;graph_id&gt;: &lt;NOTATION&gt; "&lt;graph_label&gt;" {
@@ -1361,7 +1361,7 @@ edge q2 -&gt; a2;                              // type inferred
 <pre><code class="language-vgl">folded group methodology "Methods" { … };
 </code></pre>
 <p><strong>Typed groups.</strong> A group can carry a type after its id, mirroring node typing —</p>
-<p><code>group &lt;id&gt;: &lt;GroupType&gt; "&lt;label&gt;" { … }</code>. The type selects its appearance: a C4 <code>Organisation</code> draws a dashed boundary when unfolded and a grey card when folded. See <a href="https://vithanco.com/tools/vgl/notation-reference/c4/">C4</a>.</p>
+<p><code>group &lt;id&gt;: &lt;GroupType&gt; "&lt;label&gt;" { … }</code>. The type selects its appearance: a C4 <code>Organisation</code> draws a dashed boundary when unfolded and a grey card when folded. See <a href="https://vithanco.com/developers/vgl/notation-reference/c4/">C4</a>.</p>
 <p><strong>Detailed nodes.</strong> When the type is a <em>node</em> type rather than a group type, the group is a detailed node: the node itself, with its details inside —</p>
 <p><code>group ibs: SoftwareSystem "Internet Banking System" { … }</code>. It takes the node's attributes (<code>url</code>, <code>tooltip</code>, <code>backgroundColor</code>, …) in its body and in views; a key that a node and a group share means the node's. It starts folded;</p>
 <p><code>isFolded: false</code> in a view (or in its body) opens it, and the boundary it then draws comes from its node type. See ADR-0032.</p>
@@ -1459,30 +1459,300 @@ node ude1: UndesirableEffect "Suppliers display a less uniform front";
     edge a1 -&gt; p1;      // inferred: supports
     edge a1 -&gt; c1;      // inferred: objects_to
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vgl</guid><title>Vithanco Graph Language (VGL) Guide</title><description>Learn the VGL syntax for creating and editing graphs in text format</description><link>https://vithanco.com/tools/vgl</link><pubDate>Sat, 28 Nov 2026 16:28:44 +0100</pubDate><content:encoded><![CDATA[<p>VGL is a human-readable text format for creating and editing graphs — a declarative syntax for nodes, edges, groups and their attributes.</p>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl</guid><title>Vithanco Graph Language (VGL) Guide</title><description>Learn the VGL syntax for creating and editing graphs in text format</description><link>https://vithanco.com/developers/vgl</link><pubDate>Wed, 9 Dec 2026 05:54:31 +0100</pubDate><content:encoded><![CDATA[<p>VGL is a human-readable text format for creating and editing graphs — a declarative syntax for nodes, edges, groups and their attributes.</p>
 <ul>
- <li><a href="https://vithanco.com/tools/vgl/concepts/">Concepts</a></li>
- <li><a href="https://vithanco.com/tools/vgl/notations/">Notations</a></li>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/">Notation reference</a></li>
- <li><a href="https://vithanco.com/tools/vgl/user-defined-notations-vnotation/">User-defined notations (vnotation)</a></li>
- <li><a href="https://vithanco.com/tools/vgl/metagraph-visualising-a-notation/">Metagraph</a></li>
- <li><a href="https://vithanco.com/tools/vgl/grammar/">Grammar</a></li>
- <li><a href="https://vithanco.com/tools/vgl/%23best-practices">Best practices</a></li>
+ <li><a href="https://vithanco.com/developers/vgl/concepts/">Concepts</a></li>
+ <li><a href="https://vithanco.com/developers/vgl/notations/">Notations</a></li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/">Notation reference</a></li>
+ <li><a href="https://vithanco.com/developers/vgl/user-defined-notations-vnotation/">User-defined notations (vnotation)</a></li>
+ <li><a href="https://vithanco.com/developers/vgl/metagraph-visualising-a-notation/">Metagraph</a></li>
+ <li><a href="https://vithanco.com/developers/vgl/grammar/">Grammar</a></li>
+ <li><a href="https://vithanco.com/developers/vgl/%23best-practices">Best practices</a></li>
 </ul>
 <p><strong>VGL</strong> is a small, declarative text format for describing graphs — diagrams made of nodes, edges, groups, and attributes. A VGL document is plain text that any editor can produce, any reviewer can diff, and any version-control tool can track. The Vithanco app reads VGL and renders it in a chosen <em>notation</em> (IBIS, Concept Map, Causal Loop Diagram, Goal Tree, Timeline, and many more), so the same text file can be read as prose by a human and as a typed graph by the tool.</p>
 <p>Use VGL when you want the structure of a diagram in source form — for collaboration over pull requests, for embedding diagrams in documentation, for generating diagrams programmatically, or simply for editing complex graphs faster than you could by clicking. Each notation defines its own node and edge types and the rules that connect them, and VGL enforces those rules so you can't draw an invalid diagram.</p>
-<p>If you're new to VGL, start with <strong><a href="https://vithanco.com/tools/vgl/concepts/">Concepts</a></strong> for the model (nodes, edges, groups, attributes) and <strong><a href="https://vithanco.com/tools/vgl/grammar/">Grammar</a></strong> for the formal syntax. Then jump to the <strong><a href="https://vithanco.com/tools/vgl/notation-reference/">Notation reference</a></strong>, which gives each built-in notation its own page: node types, edge types and a runnable example. If you want to define your own notation rather than use a built-in one, see <strong><a href="https://vithanco.com/tools/vgl/user-defined-notations-vnotation/">User-Defined Notations</a></strong>.</p>
+<p>If you're new to VGL, start with <strong><a href="https://vithanco.com/developers/vgl/concepts/">Concepts</a></strong> for the model (nodes, edges, groups, attributes) and <strong><a href="https://vithanco.com/developers/vgl/grammar/">Grammar</a></strong> for the formal syntax. Then jump to the <strong><a href="https://vithanco.com/developers/vgl/notation-reference/">Notation reference</a></strong>, which gives each built-in notation its own page: node types, edge types and a runnable example. If you want to define your own notation rather than use a built-in one, see <strong><a href="https://vithanco.com/developers/vgl/user-defined-notations-vnotation/">User-Defined Notations</a></strong>.</p>
 <h2 id="contents">Contents</h2>
 <ul>
- <li><a href="https://vithanco.com/tools/vgl/concepts/">Concepts</a></li>
- <li><a href="https://vithanco.com/tools/vgl/notations/">Notations</a></li>
- <li><a href="https://vithanco.com/tools/vgl/notation-reference/">Notation reference</a></li>
- <li><a href="https://vithanco.com/tools/vgl/user-defined-notations-vnotation/">User-defined notations (<code>vnotation</code>)</a></li>
- <li><a href="https://vithanco.com/tools/vgl/metagraph-visualising-a-notation/">Metagraph (visualising a notation)</a></li>
- <li><a href="https://vithanco.com/tools/vgl/grammar/">Grammar</a></li>
+ <li><a href="https://vithanco.com/developers/vgl/concepts/">Concepts</a></li>
+ <li><a href="https://vithanco.com/developers/vgl/notations/">Notations</a></li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/">Notation reference</a></li>
+ <li><a href="https://vithanco.com/developers/vgl/user-defined-notations-vnotation/">User-defined notations (<code>vnotation</code>)</a></li>
+ <li><a href="https://vithanco.com/developers/vgl/metagraph-visualising-a-notation/">Metagraph (visualising a notation)</a></li>
+ <li><a href="https://vithanco.com/developers/vgl/grammar/">Grammar</a></li>
 </ul>
 <h2 id="best-practices">Best practices</h2>
-<p>Choose descriptive ids (<code>security_question</code>, not <code>n1</code>) and name them consistently. Let edge types be inferred. Use groups to reflect the domain's real hierarchy, and comments to explain the relationships that are not obvious. Start minimal and add attributes only where they earn their place.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/timeline</guid><title>Timeline Notation</title><description>Visualise events across parallel tracks aligned to a shared time axis — extensible with custom event types via vnotation</description><link>https://vithanco.com/notations/timeline</link><pubDate>Thu, 26 Nov 2026 21:37:25 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-timelines">Why use Timelines?</h2>
+<p>Choose descriptive ids (<code>security_question</code>, not <code>n1</code>) and name them consistently. Let edge types be inferred. Use groups to reflect the domain's real hierarchy, and comments to explain the relationships that are not obvious. Start minimal and add attributes only where they earn their place.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/integrations</guid><title>Vithanco in Your Editor and Your AI Assistant</title><description>Five ways to use Vithanco diagrams beyond the browser editor — Obsidian, VS Code, and a plugin and two MCP servers for AI assistants.</description><link>https://vithanco.com/tools/integrations</link><pubDate>Wed, 9 Dec 2026 05:51:55 +0100</pubDate><content:encoded><![CDATA[<p>The engine behind the <a href="https://vithanco.com/editor/">editor</a> — the one that reads VGL, enforces each notation's rules, lays the graph out and draws it — is compiled to WebAssembly and also ships in five other places: two editor extensions, a plugin that teaches AI assistants the methods, and two servers that let an assistant draw diagrams for you.</p>
+<p>They all produce identical diagrams, because they are all the same engine. And like the editor, each is free.</p>
+<figure class="vgl-render img-std"> 
+ <img src="https://vithanco.com/vgl-generated/vithanco-integrations.svg" alt="A Concept Map of how the Vithanco engine reaches editors and AI assistants" onclick="openLightbox(this)" /> 
+ <figcaption>
+  One engine, five surfaces
+ </figcaption> 
+</figure> 
+<h2 id="in-your-notes">In your notes</h2>
+<p>A fenced code block tagged <code>vgl</code> becomes a rendered diagram. Your note keeps the text; the reader sees the picture.</p>
+<ul>
+ <li><strong><a href="https://vithanco.com/tools/integrations/obsidian/">Obsidian</a></strong> — rendered in reading view.</li>
+ <li><strong><a href="https://vithanco.com/tools/integrations/vscode/">Visual Studio Code</a></strong> — rendered in the built-in Markdown preview.</li>
+</ul>
+<p>Both work the same way and share three properties worth knowing:</p>
+<p><strong>Every notation.</strong> IBIS, Concept Map, Causal Loop Diagram, Timeline, Decision Tree, Goal Tree, Impact Mapping, Benefit Breakdown Structure, Attack-Defense Tree, and the full Theory of Constraints set — Current Reality Tree, Evaporating Cloud, Future Reality Tree, Prerequisite Tree, Transition Tree.</p>
+<p><strong>The rules, enforced.</strong> Each notation defines which node types may exist and which edges are legal between them. An invalid diagram is reported, not quietly drawn.</p>
+<p><strong>Nothing leaves your machine.</strong> The engine is embedded in the extension as WebAssembly. No server, no CDN, no network call, no "allow content" prompt — and it works on a plane.</p>
+<h2 id="from-your-ai-assistant">From your AI assistant</h2>
+<p><strong><a href="https://vithanco.com/tools/integrations/ai-assistants/">AI assistants</a></strong> — ask Claude, Gemini or another assistant to map a decision, and you get the diagram back, not a description of one.</p>
+<p>Assistants that install plugins — Claude Code, Gemini CLI, Codex, Cursor, Copilot — take the <a href="https://github.com/Vithanco/mapping-skills">mapping-skills</a> plugin: skills that teach the methods, and the engine to draw them as SVG on your machine. Those that only take a server use the MCP server, locally or hosted.</p>
+<p>Either way the assistant learns the notation rather than guessing at it, and every diagram comes back with a critique it can act on.</p>
+<h2 id="where-to-go-next">Where to go next</h2>
+<ul>
+ <li><strong><a href="https://vithanco.com/developers/vgl/">VGL Syntax Guide</a></strong> — the language all of these read.</li>
+ <li><strong><a href="https://vithanco.com/notations/">Notations</a></strong> — what each diagram type is for.</li>
+ <li><strong><a href="https://vithanco.com/editor/">The editor</a></strong> — try VGL in the browser, nothing to install.</li>
+</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/Change/benefit-breakdown-structure</guid><title>The Benefit Breakdown Structure (BBS) Notation</title><description>The Benefit Breakdown Structure (BBS) notation helps you visually plan project execution backwards from strategic intent to enablers.</description><link>https://vithanco.com/notations/Change/benefit-breakdown-structure</link><pubDate>Tue, 8 Dec 2026 22:16:29 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-the-bbs-notation">Why use the BBS Notation?</h2>
+<p>Benefit Breakdown Structure diagrams are useful to plan and execute projects. A BBS diagram follows the <a href="https://www.franklincovey.com/courses/the-7-habits/habit-2/">Start with the end in mind idea:</a> We should start by analysing the intended benefits and then simply plan backwards:</p>
+<ol>
+ <li>What is the strategic intent or investment objective? Why are we looking at planning a project? This should be a linkage to the overall company strategy. I am particularly fond of the idea of calling a project an investment.</li>
+ <li>What are the associated benefits? By looking at the project proposal and matching the investment objective, what benefits can we aim at?</li>
+ <li>Which (business) processes will need to change for realising each benefit? Please note that a benefit is not created during the project. Instead a changed process will create the benefits each time it is executed. So, which process is creating the benefit? It doesn't have to be a formal process, it doesn't even need to be executed twice. But both are often enough the case.</li>
+ <li>What one-off changes are enabling the changed processes? This is ultimately the task of the project.</li>
+</ol>
+<p>Often enough we plan a project the other way around: one starts with an idea of a new technology/system/product idea and then tries to find the benefits for that. I believe that here is one of the root causes of many failed projects. Someone fell in love with an idea, not with a benefit.</p>
+<figure class="vgl-render img-std"> 
+ <img src="https://vithanco.com/vgl-generated/bbs-schema-example.svg" alt="A BBS schema linking Enablers, Business Changes, Benefits and an Investment Objective" onclick="openLightbox(this)" /> 
+ <figcaption>
+  A BBS schema linking Enablers, Business Changes, Benefits and an Investment Objective
+ </figcaption> 
+</figure> 
+<p>An example of a BBS diagram that explains some of the key concepts.</p>
+<p>The diagram above is created with this Notation. It shows how the structure of a (rather small) project could look like. The clusters are used to explain how the diagram translates into a project environment.</p>
+<p>A better understanding of the underlying ideas of benefit realisation through a BBS can be found on the <a href="https://kneupner.de/thoughts/benefit-realisation">author</a>'s website](https://kneupner.de/thoughts/benefit-realisation).</p>
+<h2 id="notation-definition">Notation Definition</h2>
+<p>The Notation contains a Node Type for each of the questions raised earlier.</p>
+<figure class="vgl-render img-std"> 
+ <img src="https://vithanco.com/vgl-generated/meta-BBS.svg" alt="The Benefit Breakdown Structure Notation" onclick="openLightbox(this)" /> 
+ <figcaption>
+  The Benefit Breakdown Structure Notation
+ </figcaption> 
+</figure> 
+<p>The Benefit Breakdown Structure Notation</p>
+<p>There are a few notes to make:</p>
+<ul>
+ <li>You will never define the whole structure from the objective to the enablers. It is absolutely fine to include as well planning in the other direction. You even need to identify dis-benefits which normally always happen.</li>
+ <li>I was considering providing many similar nodes, like "IT Enablers", "HR Enablers", "Financial Benefit", etc. but didn't do so. Simply create a Node Type duplicate and adapt it to your needs.</li>
+ <li>If you follow the planning as suggested will you realise that the shape of the diagram should be a triangle, as there will be more and more entries the further you are away from the investment objectives. If this is not the case for your diagram then you might overlook something.</li>
+ <li>This approach is easily aligned with Agile approaches. You can create a rough Business Case for each benefit and then compare each in-project business case. Focus on the best benefit and change the process. Once you are done you can re-evaluate the BBS and select the next benefit. Looking from this angle, a benefit becomes a feature.</li>
+ <li>Keep the BBS updated throughout the project. It will guide you. E.g. when you learn that a benefit is smaller than expected and you consider the benefit as no longer worth enabling then the BBS will allow you easily to de-scope those enablers that were in the plan only for this benefit.</li>
+</ul>
+<table>
+ <thead>
+  <tr>
+   <th>Type</th>
+   <th>Description</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td>Investment Objective</td>
+   <td>The strategic intent of the initiative, linked to the organisation's strategy — the 'why' of the investment.</td>
+  </tr>
+  <tr>
+   <td>Benefit</td>
+   <td>An advantage gained by a stakeholder. Benefits are realised through changed business processes, not directly by the project. Ask: which benefits support the Investment Objective?</td>
+  </tr>
+  <tr>
+   <td>Business Change</td>
+   <td>A changed process that creates the expected benefit each time it is executed. The mechanism through which benefits are delivered. Ask: which processes create the benefit? They need not be formal, nor run more than once.</td>
+  </tr>
+  <tr>
+   <td>Enabler</td>
+   <td>A one-off project deliverable that enables the business process to change. The tangible output of the project.</td>
+  </tr>
+ </tbody>
+</table>
+<p>BBS uses <a href="https://vithanco.com/tools/Help/Expert_Concepts/diagram-logic/index.html">Necessary Condition Logic</a>.</p>
+<h2 id="what-vithanco-checks">What Vithanco checks</h2>
+<ul>
+ <li>Two nodes are joined at most once in each direction. <a class="see-it-flagged" href="https://vithanco.com/editor/%23vgl=vgraph%2520support%253A%2520BBS%2520%2522Support%2522%2520%257B%250A%2520%2520%2520%2520node%2520goal%253A%2520InvestmentObjective%2520%2522Answer%2520every%2520customer%2520within%2520a%2520day%2522%253B%250A%2520%2520%2520%2520node%2520faster%253A%2520Benefit%2520%2522Faster%2520replies%2522%253B%250A%2520%2520%2520%2520edge%2520faster%2520-%253E%2520goal%253A%2520requires_benefit%253B%250A%2520%2520%2520%2520edge%2520faster%2520-%253E%2520goal%253A%2520requires_benefit%253B%250A%257D" target="_blank" rel="noopener">See it flagged</a></li>
+</ul>
+<p>The checks every notation runs are listed on <a href="https://vithanco.com/notations/%23checks-every-notation-runs">the notations overview</a>.</p>
+<h2 id="try-bbs-yourself">Try BBS Yourself</h2>
+<p>Create and visualize your own Benefit Breakdown Structure diagram right here in your browser. Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see your diagram:</p>
+<iframe src="https://vithanco.com/vgraph/index.html%3Fsrc=/notations/Change/benefit-breakdown-structure/project.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive BBS Editor"></iframe>
+<p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
+<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
+<h2 id="further-information">Further Information</h2>
+<ul>
+ <li>You can read more about benefit realisation in this <a href="https://www.researchgate.net/publication/42795451_Managing_the_realization_of_business_benefits_from_IT_investments">article</a>.</li>
+ <li>For more information on Benefits, please see <a href="https://vithanco.com/methods/typesOfBenefits">Types of Benefits</a></li>
+ <li>Benefits are discussed in my <a href="https://newsletter.vithanco.com/t/benefit-realisation">newsletter</a></li>
+</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vithanco2vgl</guid><title>Converting Old Vithanco Documents to VGL</title><description>A free command line tool that converts documents from the original Vithanco Mac app into VGL text files.</description><link>https://vithanco.com/tools/vithanco2vgl</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<p>If you have diagrams from the original Vithanco Mac app — files ending in</p>
+<p><code>.vithanco</code>, <code>.ibisVT</code>, <code>.tocVT</code> or <code>.cmapVT</code> — <strong>vithanco2vgl</strong> turns them into <a href="https://vithanco.com/developers/vgl/">VGL</a>, the text format Vithanco reads today. Your originals are never modified.</p>
+<p><strong><a href="https://vithanco.com/tools/vithanco2vgl.zip">Download vithanco2vgl</a></strong> — 4.5 MB.</p>
+<p>Free, signed and notarised by Apple, so it runs without a security warning. It needs macOS 15 or later, and works on both Apple Silicon and Intel Macs.</p>
+<h2 id="installing">Installing</h2>
+<p>Unzip it. You get a folder holding two items:</p>
+<pre><code>vithanco2vgl/
+    vithanco2vgl                              the tool
+    VithancoDataModel_VithancoDataModel.bundle  the old document format
+</code></pre>
+<p><strong>Keep them together.</strong> The tool reads the old file format out of that bundle and will not start without it. Move the whole folder somewhere sensible and call the tool by its path, or put both items on your <code>PATH</code>.</p>
+<h2 id="converting">Converting</h2>
+<p>Point it at a document to see the VGL:</p>
+<pre><code>vithanco2vgl "Why Vithanco.vithanco"
+</code></pre>
+<p>Point it at a folder to convert everything in it, writing each <code>.vgl</code> next to its original. Add <code>-r</code> to include subfolders:</p>
+<pre><code>vithanco2vgl -r ~/Documents/Diagrams
+</code></pre>
+<p>Other options: <code>-v</code> lists what each conversion had to change, <code>--force</code> overwrites <code>.vgl</code> files that already exist, and <code>--inspect</code> reports what a document contains — its notation, its node types, and how many nodes use each — without converting anything.</p>
+<h2 id="what-comes-across">What comes across</h2>
+<p>Nodes, edges, labels, links, annotations, groups with their folded state and colour, icons, line widths and document metadata all carry over. Positions do not, and do not need to: neither format stores them, because both lay a diagram out from its structure.</p>
+<p>The notation is read out of the document itself rather than guessed from the file extension, so IBIS, Concept Maps, Benefit Breakdown Structures, Decision Trees, Causal Loop Diagrams, Impact Maps and the Theory of Constraints notations all arrive as themselves. Documents saved by very early versions of the app, which recorded no notation identifier at all, are recognised by name.</p>
+<h2 id="what-it-tells-you">What it tells you</h2>
+<p>Two notations are never quite the same, and where the conversion had to make a judgement it says so — in the terminal with <code>-v</code>, and as a comment at the top of the <code>.vgl</code> it writes. A node type with no counterpart today keeps its own definition in a <code>vnotation</code> block rather than being dropped. A necessary condition that the old app drew pointing one way and VGL draws the other is turned round, and counted. Nothing is discarded quietly.</p>
+<p>If you defined your own notation in the old app, it comes across as a</p>
+<p><code>vnotation</code> block with its node types, colours and icons intact, so the diagram still reads the way you drew it.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/integrations/vscode</guid><title>Vithanco for Visual Studio Code</title><description>Render VGL diagrams inside VS Code's built-in Markdown preview, with no CDN and no content prompts.</description><link>https://vithanco.com/tools/integrations/vscode</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<p>Any fenced block tagged <code>vgl</code> is replaced with the rendered diagram when you open VS Code's Markdown preview. There is no custom viewer to learn and no separate panel to arrange.</p>
+<pre><code class="language-markdown">```vgl
+vgraph decision: IBIS "Should we ship?" {
+  node q1: Question "Should we ship?";
+  node a1: Answer "Yes, soon";
+  node p1: Pro "Users have asked for it";
+  node c1: Con "Docs are still thin";
+  edge q1 -&gt; a1;
+  edge a1 -&gt; p1;
+  edge a1 -&gt; c1;
+}
+```
+</code></pre>
+<h2 id="install">Install</h2>
+<p>From the <a href="https://marketplace.visualstudio.com/items?itemName=vithanco.vithanco">Visual Studio Marketplace</a>, or search for <strong>Vithanco</strong> in the Extensions view.</p>
+<h2 id="vgl-files">VGL files</h2>
+<p>Files ending <code>.vgl</code> are recognised as their own language, so a diagram can live beside the code it documents rather than inside a Markdown file.</p>
+<h2 id="self-contained">Self-contained</h2>
+<p>The engine and the layout engine are both bundled into the extension — no CDN, no downloads at render time, and <strong>no per-document "allow content" prompt</strong>, which is the usual friction with diagram extensions in VS Code.</p>
+<p>That also means it works with no network at all, and that your diagrams are never sent anywhere to be rendered.</p>
+<h2 id="diagrams-in-code-review">Diagrams in code review</h2>
+<p>Because the source is a text block, a diagram changes in a pull request the way code does: a readable diff, reviewable line by line, with the rendered result one preview away.</p>
+<h2 id="see-also">See also</h2>
+<ul>
+ <li><a href="https://vithanco.com/developers/vgl/">VGL Syntax Guide</a> — the language</li>
+ <li><a href="https://vithanco.com/notations/">Notations</a> — what each diagram type is for</li>
+ <li><a href="https://vithanco.com/tools/integrations/">All integrations</a></li>
+</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/integrations/obsidian</guid><title>Vithanco for Obsidian</title><description>Render IBIS, Concept Maps, Causal Loop Diagrams and more directly inside your Obsidian notes.</description><link>https://vithanco.com/tools/integrations/obsidian</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<p>Write a diagram as text in your note; read it as a picture. A fenced block tagged <code>vgl</code> is replaced with the rendered diagram in reading view.</p>
+<pre><code class="language-markdown">```vgl
+vgraph decision: IBIS "Should we ship the plugin?" {
+  node q1: Question "Should we ship?";
+  node a1: Answer "Yes, soon";
+  node p1: Pro "Users have asked for it";
+  node c1: Con "Docs are still thin";
+  edge q1 -&gt; a1;
+  edge a1 -&gt; p1;
+  edge a1 -&gt; c1;
+}
+```
+</code></pre>
+<h2 id="install">Install</h2>
+<p><strong>Settings → Community Plugins → Browse → Vithanco</strong>, then install and enable.</p>
+<h2 id="getting-started">Getting started</h2>
+<p>The command palette has two entries to save you a trip to the documentation:</p>
+<ul>
+ <li><em>Vithanco: Open VGL syntax guide</em></li>
+ <li><em>Vithanco: Insert IBIS example</em></li>
+</ul>
+<p>The same links live in the plugin's settings tab, under <strong>Settings → Community Plugins → Vithanco</strong>.</p>
+<h2 id="why-text">Why text</h2>
+<p>The diagram stays plain text inside your note. It diffs, it reviews, it syncs, and it survives every tool you will use after this one — including Vithanco itself. Nothing is stored in a format only one application can read.</p>
+<p>The engine runs inside the plugin as WebAssembly, so nothing is sent anywhere and it works offline. Obsidian's desktop app is required.</p>
+<h2 id="see-also">See also</h2>
+<ul>
+ <li><a href="https://vithanco.com/developers/vgl/">VGL Syntax Guide</a> — the language</li>
+ <li><a href="https://vithanco.com/notations/">Notations</a> — what each diagram type is for</li>
+ <li><a href="https://vithanco.com/tools/integrations/">All integrations</a></li>
+</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/integrations/ai-assistants</guid><title>Vithanco for AI Assistants</title><description>A plugin and an MCP server that let Claude and other assistants draw and review IBIS maps, Concept Maps, Timelines and Causal Loop Diagrams.</description><link>https://vithanco.com/tools/integrations/ai-assistants</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<p>Ask your assistant to map a decision, and get the diagram back — not a description of one, and not a wall of Mermaid that renders into something nobody would call a Concept Map.</p>
+<p>There are two ways to give an assistant Vithanco. A <strong>plugin</strong>, for assistants that install plugins, teaches it the methods and brings the engine along. An <strong>MCP server</strong>, for assistants that only take a server, offers the same engine as tools.</p>
+<h2 id="the-plugin">The plugin</h2>
+<p><a href="https://github.com/Vithanco/mapping-skills">mapping-skills</a> is a set of skills: each one teaches the assistant a method — how to build an IBIS map, review a Concept Map, extend a Timeline — and one more carries the engine itself, which runs on your machine in Node. No server, no network, nothing to configure.</p>
+<p><strong>Claude Code</strong></p>
+<pre><code class="language-text">/plugin marketplace add Vithanco/mapping-skills
+/plugin install vithanco@vithanco
+</code></pre>
+<p><strong>Gemini CLI</strong></p>
+<pre><code class="language-bash">gemini extensions install https://github.com/Vithanco/mapping-skills
+</code></pre>
+<p><strong>Codex, Cursor, GitHub Copilot</strong> and other agents that read <a href="https://agent-plugins.org">Agent Plugins</a>: install</p>
+<p><code>https://github.com/Vithanco/mapping-skills</code> with the agent's plugin command. Any other agent that reads <a href="https://agentskills.io">Agent Skills</a> can use the skills copied into <code>~/.agents/skills</code>. All of them need Node 20 or newer.</p>
+<p>Then just ask. The assistant picks the skill that fits, writes the diagram in <a href="https://vithanco.com/developers/vgl/">VGL</a>, draws it as SVG, and fixes what the notation's checks find before it shows you the result. The SVG carries its VGL, so it opens again, editable, in the <a href="https://vithanco.com/editor/">editor</a>.</p>
+<table>
+ <thead>
+  <tr>
+   <th>Skill</th>
+   <th>Does</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td><code>ibis</code>, <code>change-ibis</code>, <code>ibis-review</code></td>
+   <td>Create, change and review IBIS maps</td>
+  </tr>
+  <tr>
+   <td><code>concept-map</code>, <code>add-to-concept-map</code>, <code>concept-map-review</code></td>
+   <td>The same for Concept Maps</td>
+  </tr>
+  <tr>
+   <td><code>timeline</code>, <code>add-to-timeline</code>, <code>timeline-review</code></td>
+   <td>The same for Timelines</td>
+  </tr>
+  <tr>
+   <td><code>vgraph</code></td>
+   <td>Draws any notation and runs its checks; the others use it</td>
+  </tr>
+ </tbody>
+</table>
+<p>Most notations have no skill yet. A skill is mostly a clear description of how a method works, so if you know one well, you can <a href="https://github.com/Vithanco/mapping-skills#contributing">write one</a>.</p>
+<h2 id="the-mcp-server">The MCP server</h2>
+<p>For assistants that cannot install plugins: Claude in the browser, ChatGPT connectors, and anything else that takes a server and nothing more. Its tools return each diagram as an image.</p>
+<ul>
+ <li><strong><code>create_concept_map</code></strong> — define a domain's vocabulary as falsifiable propositions.</li>
+ <li><strong><code>create_ibis</code></strong> — map a decision as questions, answers, pros and cons.</li>
+ <li><strong><code>create_cld</code></strong> — Causal Loop Diagrams, with reinforcing and balancing feedback.</li>
+ <li><strong><code>create_timeline</code></strong> — events over time, optionally across several tracks.</li>
+ <li><strong><code>describe_notation</code></strong> — hands the assistant a notation's own documentation.</li>
+</ul>
+<p>It comes in two forms with the same tools; they differ only in where the work happens.</p>
+<h3 id="local">Local</h3>
+<p><code>@vithanco/vgraph-mcp</code> runs the engine on your own machine as WebAssembly. Nothing is sent anywhere, there is no service to be down, and a diagram renders in milliseconds rather than a network round trip.</p>
+<pre><code class="language-json">{
+  "mcpServers": {
+    "vgraph": { "command": "npx", "args": ["-y", "@vithanco/vgraph-mcp"] }
+  }
+}
+</code></pre>
+<h3 id="hosted">Hosted</h3>
+<p>The same tools behind a URL, for clients that cannot run a local command.</p>
+<pre><code class="language-json">{
+  "mcpServers": {
+    "vgraph": { "url": "https://mcp.vithanco.com/mcp" }
+  }
+}
+</code></pre>
+<p>Both are listed in the <a href="https://registry.modelcontextprotocol.io">MCP Registry</a> as</p>
+<p><code>com.vithanco/vgraph-mcp</code>.</p>
+<h2 id="what-makes-it-more-than-a-renderer">What makes it more than a renderer</h2>
+<p><strong>The assistant learns the notation.</strong> Rather than hoping a model already knows what separates a good Concept Map from a box-and-arrow sketch, it gets the notation's own definition: the node types, the legal edges, and the conventions that make a diagram readable. The plugin's skills add the method: which question comes first, when an argument deserves its own sub-question, what a review looks for.</p>
+<p><strong>Every diagram comes back with a critique.</strong> Each render returns a quality report — concepts left unconnected, a relation-to-concept ratio that suggests a thin map, propositions that do not read as sentences, edges the notation does not allow. A capable assistant reads that and improves the diagram before showing it to you.</p>
+<p>That feedback loop is the point. You are not asking a model to draw; you are asking it to think in a notation, and giving it the means to check its work.</p>
+<h2 id="which-one">Which one</h2>
+<ul>
+ <li><strong>Your assistant installs plugins</strong> — Claude Code, Gemini CLI, Codex, Cursor, Copilot: take the plugin. You get an SVG you can edit, and skills that know the method.</li>
+ <li><strong>It runs commands, but has no plugins:</strong> the local MCP server.</li>
+ <li><strong>It only takes a URL:</strong> the hosted MCP server.</li>
+</ul>
+<h2 id="see-also">See also</h2>
+<ul>
+ <li><a href="https://vithanco.com/developers/vgl/">VGL Syntax Guide</a> — the language the assistant writes</li>
+ <li><a href="https://vithanco.com/notations/">Notations</a> — what each diagram type is for</li>
+ <li><a href="https://vithanco.com/tools/integrations/">All integrations</a></li>
+</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/timeline</guid><title>Timeline Notation</title><description>Visualise events across parallel tracks aligned to a shared time axis — extensible with custom event types via vnotation</description><link>https://vithanco.com/notations/timeline</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-timelines">Why use Timelines?</h2>
 <p>Timelines visualise how events across different domains relate to each other chronologically and causally. Unlike a simple list of dates, a Timeline diagram lets you lay out parallel tracks — countries, teams, systems — and see at a glance what happened at the same time and what influenced what.</p>
 <p>Common use cases include:</p>
 <ul>
@@ -1628,60 +1898,7 @@ vgraph napoleonicWars: WarTimeline "Napoleonic Wars" {
 <p>Edit the VGL below and click "Render" to see your diagram. Try changing the layout, adding new event types, or creating groups for tracks:</p>
 <iframe src="https://vithanco.com/vgraph/index.html%3Fsrc=/notations/timeline/napoleonic-wars.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive Timeline Editor"></iframe>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/tools/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/decision-tree</guid><title>Decision Tree (DT) Notation</title><description></description><link>https://vithanco.com/notations/decision-tree</link><pubDate>Thu, 26 Nov 2026 21:37:25 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-decision-trees-dts">Why use Decision Trees (DTs)?</h2>
-<p>A Decision Tree in Vithanco allows you to store the set of questions that you need to ask to come to a decision. Decision Trees are very useful to write down the decision points of a business process.</p>
-<p>Vithanco allows to execute the DTs. If you hover over a question Choice Node a "Play" symbol is shown in the middle of the node which will run through the DT from the node used for start.</p>
-<h2 id="dt-notation-description">DT Notation Description</h2>
-<p>The diagram below shows the simple structure of DTs. The starting point is always a question. Each question can have 2 or more choices, each with either questions or an outcome.</p>
-<figure class="vgl-render img-std"> 
- <img src="https://vithanco.com/vgl-generated/meta-DecisionTree.svg" alt="The DT Notation" onclick="openLightbox(this)" /> 
- <figcaption>
-  The DT Notation
- </figcaption> 
-</figure> 
-<p>The Node Types in detail.</p>
-<table>
- <thead>
-  <tr>
-   <th>Type</th>
-   <th>Description</th>
-  </tr>
- </thead>
- <tbody>
-  <tr>
-   <td>Decision Point</td>
-   <td>A question describing a decision point. Each question branches into two or more choices.</td>
-  </tr>
-  <tr>
-   <td>Choice</td>
-   <td>A potential path from a Decision Point. Leads either to another Decision Point or to a final Outcome.</td>
-  </tr>
-  <tr>
-   <td>Outcome</td>
-   <td>A terminal result of the decision process. No further branching occurs.</td>
-  </tr>
- </tbody>
-</table>
-<h2 id="evaluating-the-decision-tree">Evaluating the Decision Tree</h2>
-<p>Decision Trees come with an extra feature. They can be executed. As an example here is a DT.</p>
-<figure class="vgl-render img-std"> 
- <img src="https://vithanco.com/vgl-generated/dt-which-vithanco-notation.svg" alt="A Decision Tree to decide on your next Vithanco Diagram" onclick="openLightbox(this)" /> 
- <figcaption>
-  A Decision Tree to decide on your next Vithanco Diagram
- </figcaption> 
-</figure> 
-<p>Hoover the mouse over the top node will reveal in the middle of the node a little "play" icon. Pressing that icon will Vithanco present this dialogue.</p>
-<img src="https://vithanco.com/notations/decision-tree/2019-03-23_15-35-06.png" alt="2019 03 23 15 35 06" onclick="openLightbox(this)" />
-<p>Please note that the Choice in the middle has an annotation which is added as an explanation.</p>
-<p>Pressing the "Start and plan a project" Choice will lead to the second dialogue.</p>
-<img src="https://vithanco.com/notations/decision-tree/2019-03-23_15-39-37.png" alt="2019 03 23 15 39 37" onclick="openLightbox(this)" />
-<p>Pressing "Clarify Terminology" will then present the Decision Outcome.</p>
-<img src="https://vithanco.com/notations/decision-tree/2019-03-23_15-42-16.png" alt="2019 03 23 15 42 16" onclick="openLightbox(this)" />
-<h2 id="what-vithanco-checks">What Vithanco checks</h2>
-<ul>
- <li>Two nodes are joined at most once in each direction. <a class="see-it-flagged" href="https://vithanco.com/editor/%23vgl=vgraph%2520umbrella%253A%2520DecisionTree%2520%2522Umbrella%2522%2520%257B%250A%2520%2520%2520%2520node%2520rain%253A%2520DecisionPoint%2520%2522Is%2520rain%2520forecast%253F%2522%253B%250A%2520%2520%2520%2520node%2520yes%253A%2520Choice%2520%2522Yes%2522%253B%250A%2520%2520%2520%2520node%2520no%253A%2520Choice%2520%2522No%2522%253B%250A%2520%2520%2520%2520node%2520take%253A%2520Outcome%2520%2522Take%2520the%2520umbrella%2522%253B%250A%2520%2520%2520%2520node%2520leave%253A%2520Outcome%2520%2522Leave%2520it%2520at%2520home%2522%253B%250A%2520%2520%2520%2520edge%2520rain%2520-%253E%2520yes%253A%2520decision_to_choice%253B%250A%2520%2520%2520%2520edge%2520rain%2520-%253E%2520no%253A%2520decision_to_choice%253B%250A%2520%2520%2520%2520edge%2520yes%2520-%253E%2520take%253A%2520choice_to_outcome%253B%250A%2520%2520%2520%2520edge%2520yes%2520-%253E%2520take%253A%2520choice_to_outcome%253B%250A%2520%2520%2520%2520edge%2520no%2520-%253E%2520leave%253A%2520choice_to_outcome%253B%250A%257D" target="_blank" rel="noopener">See it flagged</a></li>
-</ul>
-<p>The checks every notation runs are listed on <a href="https://vithanco.com/notations/%23checks-every-notation-runs">the notations overview</a>.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/concept-maps</guid><title>The Concept Map Notation</title><description>Use the Concept Map Notation to define terminology, align your team, and visually structure knowledge using simple concepts and relations.</description><link>https://vithanco.com/notations/concept-maps</link><pubDate>Thu, 26 Nov 2026 21:37:25 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-concept-maps">Why use Concept Maps?</h2>
+<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/concept-maps</guid><title>The Concept Map Notation</title><description>Use the Concept Map Notation to define terminology, align your team, and visually structure knowledge using simple concepts and relations.</description><link>https://vithanco.com/notations/concept-maps</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-concept-maps">Why use Concept Maps?</h2>
 <p>Concept Maps are one of my standard artefacts of projects or whenever I need to understand a new area. They help to define the vocabulary by setting all relevant terms in relation to each other. NotebookLM helped me to create this infographic to explain Concept Maps:</p>
 <figure class="img-std"> 
  <img src="https://vithanco.com/notations/concept-maps/conceptMapsByNLM.png" alt="Concept Maps By Nlm" onclick="openLightbox(this)" /> 
@@ -1756,9 +1973,9 @@ vgraph napoleonicWars: WarTimeline "Napoleonic Wars" {
 <p>Create and visualize your own Concept Map right here in your browser. Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see your diagram:</p>
 <iframe src="https://vithanco.com/vgraph/index.html%3Fsrc=/notations/concept-maps/learning-cm.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive Concept Map Editor"></iframe>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/tools/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
+<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
 <h2 id="history">History</h2>
-<p>Concept Maps were developed by Joseph D. Novak. See for example <a href="https://www.academia.edu/688215/The_theory_underlying_concept_maps_and_how_to_construct_and_use_them">this article</a></p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/causal-loop-diagram</guid><title>Causal Loop Diagram Notation</title><description>Understanding complex systems through Feedback Loops and Causal Loop Diagrams</description><link>https://vithanco.com/notations/causal-loop-diagram</link><pubDate>Thu, 26 Nov 2026 21:37:25 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-causal-loop-diagrams-clds">Why use Causal Loop Diagrams (CLDs)?</h2>
+<p>Concept Maps were developed by Joseph D. Novak. See for example <a href="https://www.academia.edu/688215/The_theory_underlying_concept_maps_and_how_to_construct_and_use_them">this article</a></p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/causal-loop-diagram</guid><title>Causal Loop Diagram Notation</title><description>Understanding complex systems through Feedback Loops and Causal Loop Diagrams</description><link>https://vithanco.com/notations/causal-loop-diagram</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-causal-loop-diagrams-clds">Why use Causal Loop Diagrams (CLDs)?</h2>
 <p>Causal Loop Diagrams (CLDs) are a way to capture systems, analyse them and plan to influence them. CLDs explain the long-term behaviour of systems which is otherwise difficult to understand based on if you only look at the current as-is snapshot.</p>
 <p>CLDs describe systems via "stocks" (nodes) and (edges). Much of the day-to-day world can be accurately described as such a system. Let's look at a simple example: A bank account and the interest earned.</p>
 <figure class="vgl-render img-std"> 
@@ -1859,9 +2076,9 @@ vgraph napoleonicWars: WarTimeline "Napoleonic Wars" {
 <p>Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see the loops appear. The example is a population with reinforcing and balancing loops:</p>
 <iframe src="https://vithanco.com/vgraph/index.html%3Fsrc=/notations/causal-loop-diagram/population-cld.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive Causal Loop Diagram Editor"></iframe>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/tools/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
+<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
 <h2 id="background-on-clds"><strong>Background on CLDs</strong></h2>
-<p>Extensive research was done regarding systems (see as a starting point: <a href="https://www.goodreads.com/book/show/3828902-thinking-in-systems">Donella Meadows' Thinking in Systems</a>) as part of a body of knowledge called <a href="https://thesystemsthinker.com/making-the-jump-to-systems-thinking/">systems thinking</a>. One interesting way of accessing systems thinking knowledge is by learning about the so-called <a href="https://en.wikipedia.org/wiki/System_archetype">archetypes</a>.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/c4-model</guid><title>The C4 Model Notation</title><description>Draw software architecture with Simon Brown's C4 model — and move between System Context, Container and Component views by folding a group, not by drawing four diagrams.</description><link>https://vithanco.com/notations/c4-model</link><pubDate>Thu, 26 Nov 2026 21:37:25 +0100</pubDate><content:encoded><![CDATA[<p>The <strong>C4 model</strong> describes a software system at four levels of zoom, so that every audience — executives, architects, developers — sees the same architecture at the level of detail it needs. It is the most widely used way to draw software architecture that isn't UML, and Vithanco supports it as a built-in Notation.</p>
+<p>Extensive research was done regarding systems (see as a starting point: <a href="https://www.goodreads.com/book/show/3828902-thinking-in-systems">Donella Meadows' Thinking in Systems</a>) as part of a body of knowledge called <a href="https://thesystemsthinker.com/making-the-jump-to-systems-thinking/">systems thinking</a>. One interesting way of accessing systems thinking knowledge is by learning about the so-called <a href="https://en.wikipedia.org/wiki/System_archetype">archetypes</a>.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/c4-model</guid><title>The C4 Model Notation</title><description>Draw software architecture with Simon Brown's C4 model — and move between System Context, Container and Component views by folding a group, not by drawing four diagrams.</description><link>https://vithanco.com/notations/c4-model</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<p>The <strong>C4 model</strong> describes a software system at four levels of zoom, so that every audience — executives, architects, developers — sees the same architecture at the level of detail it needs. It is the most widely used way to draw software architecture that isn't UML, and Vithanco supports it as a built-in Notation.</p>
 <p>What Vithanco adds is this: the four levels are not four diagrams. They are <strong>one graph, drawn at different fold states</strong>. Collapse the group around a system and you are looking at the System Context view; open it and you are looking at the Container view. Nothing is duplicated, so nothing can drift out of step.</p>
 <h2 id="why-use-the-c4-model">Why use the C4 Model?</h2>
 <p>C4 answers the question every new joiner, reviewing architect and nervous stakeholder asks — <em>what is this thing, and how does it hang together?</em> — without demanding that they learn a modelling language first. It works because it fixes just two things: a small vocabulary of elements, and four levels of zoom.</p>
@@ -1914,7 +2131,7 @@ vgraph napoleonicWars: WarTimeline "Napoleonic Wars" {
 </code></pre>
 <p>That is the right home for a passing remark. When the remark grows into an argument, move it to IBIS.</p>
 <h2 id="the-c4-notation-in-vithanco">The C4 Notation in Vithanco</h2>
-<p>The diagram below shows every element type at once, with the name you type in <a href="https://vithanco.com/tools/vgl">VGL</a> as its label. The visual language does most of the work: blue gets lighter as you zoom in, a cylinder means datastore, and a notch on top means person. An element you do not own is just a colour on the node — grey here.</p>
+<p>The diagram below shows every element type at once, with the name you type in <a href="https://vithanco.com/developers/vgl">VGL</a> as its label. The visual language does most of the work: blue gets lighter as you zoom in, a cylinder means datastore, and a notch on top means person. An element you do not own is just a colour on the node — grey here.</p>
 <figure class="vgl-render img-std"> 
  <img src="https://vithanco.com/vgl-generated/c4-element-key.svg" alt="The element types of the C4 Notation" onclick="openLightbox(this)" /> 
  <figcaption>
@@ -2059,14 +2276,14 @@ vgraph napoleonicWars: WarTimeline "Napoleonic Wars" {
 <p>The editor below is seeded with the full Internet Banking model and its views. Fold and unfold a group in place, or change what a view folds: in the <code>containers</code> view, replace <code>folded node type: Container;</code> with <code>folded node type: SoftwareSystem;</code> and you are looking at the System Context.</p>
 <iframe src="https://vithanco.com/vgraph/index.html%3Fsrc=/notations/c4-model/banking.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive C4 Editor"></iframe>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/tools/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported Notations.</p>
+<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported Notations.</p>
 <h2 id="background">Background</h2>
 <p>The C4 model was created by <strong>Simon Brown</strong> in the 2010s as a lightweight, notation-independent way to describe software architecture, distilling ideas from UML and Philippe Kruchten's "4+1" architectural view model into four simple levels. The name comes from those levels: <strong>C</strong>ontext, <strong>C</strong>ontainers, <strong>C</strong>omponents, <strong>C</strong>ode.</p>
 <p>The Internet Banking System used throughout this page is Brown's own teaching example, adapted here to VGL.</p>
 <ul>
  <li><a href="https://c4model.com">The C4 model for visualising software architecture</a> — the official site</li>
  <li><a href="https://en.wikipedia.org/wiki/C4_model">C4 model</a> on Wikipedia</li>
-</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/attack-defense-tree</guid><title>The Attack-Defense Tree (ADTree) Notation</title><description>Attack-Defense Trees model security scenarios as a two-player game between attacker and defender.</description><link>https://vithanco.com/notations/attack-defense-tree</link><pubDate>Thu, 26 Nov 2026 21:37:25 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-attack-defense-trees-adtrees">Why Use Attack-Defense Trees (ADTrees)?</h2>
+</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/attack-defense-tree</guid><title>The Attack-Defense Tree (ADTree) Notation</title><description>Attack-Defense Trees model security scenarios as a two-player game between attacker and defender.</description><link>https://vithanco.com/notations/attack-defense-tree</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-attack-defense-trees-adtrees">Why Use Attack-Defense Trees (ADTrees)?</h2>
 <p>Attack-Defence Trees (ADTrees) model security scenarios as a two-player game: an attacker trying to compromise a system and a defender trying to protect it, with their strategies and countermeasures interacting at every level of the tree.</p>
 <p>Classic attack trees, popularised by Bruce Schneier in 1999, model attack scenarios as tree-like structures where the root represents an attacker's goal and the leaves are the individual actions to achieve it. However, attack trees cannot capture the interplay between attacks and defenses. ADTrees overcome this limitation by introducing defense nodes as countermeasures to attacks, allowing you to model the arms race between attacker and defender in a single diagram.</p>
 <p>ADTrees have two key structural features:</p>
@@ -2136,7 +2353,7 @@ vgraph napoleonicWars: WarTimeline "Napoleonic Wars" {
 <h2 id="try-adtree-yourself">Try ADTree Yourself</h2>
 <p>Create and visualise your own Attack-Defense Tree diagram right here in your browser. Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see your diagram:</p>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/tools/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
+<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
 <h2 id="example">Example</h2>
 <p>This example models data confidentiality in a hosting centre, based on the paper by Kordy et al. The root is a Defense node ("Data Confidentiality"), so the diagram tells the story from the defender's perspective.</p>
 <figure class="vgl-render img-std"> 
@@ -2146,7 +2363,7 @@ vgraph napoleonicWars: WarTimeline "Napoleonic Wars" {
  </figcaption> 
 </figure> 
 <iframe src="https://vithanco.com/vgraph/index.html%3Fsrc=/notations/attack-defense-tree/adtree-data-confidentiality.vgl" height="600" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph editor: An ADTree for protecting data confidentiality" loading="lazy"></iframe>
-<p>Reading from the top: Data Confidentiality requires both Network Security and Physical Security (linked through an And Junctor). Each defense is then challenged by attacks — for example, Passwords can be attacked via Dictionary Attack, which is countered by the defense Strong Passwords, which in turn faces its own attacks (Find Note, Same Password Different Account). Follow any branch downward and you'll see this recurring pattern of defense, counter-attack, and counter-defense — exactly the layered arms race that ADTrees are designed to capture.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/arithmetic</guid><title>The Arithmetic Notation</title><description>Draw a simple equation as a graph — numbers, the four operators, and an Equals node that checks the answer and turns green or red</description><link>https://vithanco.com/notations/arithmetic</link><pubDate>Thu, 26 Nov 2026 21:37:25 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-arithmetic">Why use Arithmetic?</h2>
+<p>Reading from the top: Data Confidentiality requires both Network Security and Physical Security (linked through an And Junctor). Each defense is then challenged by attacks — for example, Passwords can be attacked via Dictionary Attack, which is countered by the defense Strong Passwords, which in turn faces its own attacks (Find Note, Same Password Different Account). Follow any branch downward and you'll see this recurring pattern of defense, counter-attack, and counter-defense — exactly the layered arms race that ADTrees are designed to capture.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/arithmetic</guid><title>The Arithmetic Notation</title><description>Draw a simple equation as a graph — numbers, the four operators, and an Equals node that checks the answer and turns green or red</description><link>https://vithanco.com/notations/arithmetic</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-arithmetic">Why use Arithmetic?</h2>
 <p>Most Vithanco Notations help you structure an argument, a plan or a system. Arithmetic is different: it is a <strong>small, complete notation for a single equation</strong>, built for a kids' maths game. Numbers are nodes, the four operators are nodes, and an <code>=</code> node asserts that everything meeting there has the same value — and tells you whether it does.</p>
 <p>It is deliberately tiny. There is no chaining of operators, no brackets and no algebraic variables. Just numbers, one operator at a time, and equality.</p>
 <p>Use it for:</p>
@@ -2275,7 +2492,7 @@ vgraph napoleonicWars: WarTimeline "Napoleonic Wars" {
 </table>
 <p>An operator accepts <strong>at most one</strong> first operand and one second operand, and produces <strong>at most one</strong> result. Nothing bounds what arrives at an Equals node, and nothing is required: an incomplete puzzle is the normal mid-play state, and several results meeting at one Equals is precisely what the node is for.</p>
 <h3 id="naming-the-operand-edges">Naming the Operand Edges</h3>
-<p>Everywhere else in <a href="https://vithanco.com/tools/vgl">VGL</a> you can usually leave the edge type out and let it be inferred from the node types at each end. Arithmetic is the exception on the operand side: <code>Number → Plus</code> matches <em>two</em> edge types, so VGL cannot tell a first operand from a second one.</p>
+<p>Everywhere else in <a href="https://vithanco.com/developers/vgl">VGL</a> you can usually leave the edge type out and let it be inferred from the node types at each end. Arithmetic is the exception on the operand side: <code>Number → Plus</code> matches <em>two</em> edge types, so VGL cannot tell a first operand from a second one.</p>
 <pre><code>edge two -&gt; plusOp;                       // ambiguous — rejected
 edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
 </code></pre>
@@ -2337,7 +2554,7 @@ edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
 <h2 id="try-it-yourself">Try it Yourself</h2>
 <p>Edit the VGL below and click "Render". Try changing an expected answer to see a green node turn red, or delete an operand edge to watch the node go neutral:</p>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/tools/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/TOC/transition-tree</guid><title>The Transition Tree (TRT) Notation</title><description>A Transition Tree (TRT) is a cause-and-effect logical tool that bridges strategy and execution by translating plans into actionable steps</description><link>https://vithanco.com/notations/TOC/transition-tree</link><pubDate>Thu, 26 Nov 2026 21:37:25 +0100</pubDate><content:encoded><![CDATA[<h2 id="what-is-a-transition-tree-trt">What is a Transition Tree (TRT)?</h2>
+<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/TOC/transition-tree</guid><title>The Transition Tree (TRT) Notation</title><description>A Transition Tree (TRT) is a cause-and-effect logical tool that bridges strategy and execution by translating plans into actionable steps</description><link>https://vithanco.com/notations/TOC/transition-tree</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<h2 id="what-is-a-transition-tree-trt">What is a Transition Tree (TRT)?</h2>
 <p>A Transition Tree (TRT) is a cause-and-effect logical tool that answers the question: <strong>"How to cause the change?"</strong> It translates the desired future state (as specified in the <a href="https://vithanco.com/notations/TOC/future-reality-tree">FRT</a>) into actionable steps and expands elements from the <a href="https://vithanco.com/notations/TOC/prerequisite-tree">PRT</a> to overcome anticipated obstacles.</p>
 <p>The TRT is essentially a detailed roadmap that connects: 1. <strong>Actions</strong> - What we must do 2. <strong>Intermediate Effects (IEs)</strong> - What result each action produces 3. <strong>Necessary Conditions (NCs)</strong> - Why the action is needed for the next step 4. <strong>Final Objective</strong> - The desired outcome</p>
 <h2 id="how-to-use-a-trt">How to Use a TRT</h2>
@@ -2437,7 +2654,7 @@ edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
 <p>Create and visualize your own Transition Tree diagram right here in your browser. Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see your diagram:</p>
 <iframe src="https://vithanco.com/vgraph/index.html%3Fsrc=/notations/TOC/transition-tree/agile-transition.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive TRT Editor"></iframe>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/tools/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/TOC/prerequisite-tree</guid><title>The Prerequisite Tree (PRT) Notation</title><description></description><link>https://vithanco.com/notations/TOC/prerequisite-tree</link><pubDate>Thu, 26 Nov 2026 21:37:25 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-prerequisite-trees-prts">Why use Prerequisite Trees (PRTs)?</h2>
+<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/TOC/prerequisite-tree</guid><title>The Prerequisite Tree (PRT) Notation</title><description></description><link>https://vithanco.com/notations/TOC/prerequisite-tree</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-prerequisite-trees-prts">Why use Prerequisite Trees (PRTs)?</h2>
 <p>PRTs are a planning tool to achieve a known goal/objective. It is a breakdown of the steps to get you where you want to be. Each step is based on an identified "Obstacle" that you will overcome by a "state" which is again nothing else as an (intermediate) objective.</p>
 <p>PRTs are useful because of their simplicity and because they embody a simple principle from Stephen Cowley: "<a href="https://discovery-adr.com/begin-end-mind-7-habits-highly-effective-people-explained/">Start with the End in Mind</a>".</p>
 <h2 id="prt-notation-description">PRT Notation Description</h2>
@@ -2486,7 +2703,7 @@ edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
 <p>Create and visualize your own Prerequisite Tree diagram right here in your browser. Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see your diagram:</p>
 <iframe src="https://vithanco.com/vgraph/index.html%3Fsrc=/notations/TOC/prerequisite-tree/launch.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive PRT Editor"></iframe>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/tools/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/TOC/goal-tree</guid><title>The Goal Tree (GT) Notation</title><description>The Goal Tree defines what a system must achieve by articulating a single Goal, a handful of Critical Success Factors, and the network of Necessary Conditions that support them.</description><link>https://vithanco.com/notations/TOC/goal-tree</link><pubDate>Thu, 26 Nov 2026 21:37:25 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-goal-trees-gts">Why Use Goal Trees (GTs)?</h2>
+<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/TOC/goal-tree</guid><title>The Goal Tree (GT) Notation</title><description>The Goal Tree defines what a system must achieve by articulating a single Goal, a handful of Critical Success Factors, and the network of Necessary Conditions that support them.</description><link>https://vithanco.com/notations/TOC/goal-tree</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-goal-trees-gts">Why Use Goal Trees (GTs)?</h2>
 <p>The Goal Tree is a strategic planning tool that defines what a system (typically an organization) must achieve in order to fulfill its purpose. It answers the fundamental question: <strong>"What must we achieve to reach our Goal?"</strong></p>
 <p>Unlike the other TOC Thinking Process tools which diagnose problems or plan changes, the Goal Tree establishes the aspirational foundation. It captures what "good" looks like for the system by articulating a single overarching Goal, the handful of Critical Success Factors required to achieve it, and the network of Necessary Conditions that support those factors. Once defined, the Goal Tree serves as a constant reference point — a strategic beacon — keeping day-to-day decisions aligned with long-term purpose.</p>
 <p>The Goal Tree is the core of the Logical Thinking Process. It informs every other logic tree: the <a href="https://vithanco.com/notations/TOC/current-reality-tree">Current Reality Tree (CRT)</a> identifies where the organization is falling short of its Goal Tree, the <a href="https://vithanco.com/notations/TOC/evaporating-cloud">Evaporating Cloud (EC)</a> resolves conflicts between competing Necessary Conditions, the <a href="https://vithanco.com/notations/TOC/future-reality-tree">Future Reality Tree (FRT)</a> validates proposed changes against the Goal Tree, and the <a href="https://vithanco.com/notations/TOC/prerequisite-tree">Prerequisite Tree (PRT)</a> plans the implementation path.</p>
@@ -2585,11 +2802,11 @@ edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
 <p>Create and visualize your own Goal Tree diagram right here in your browser. Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see your diagram:</p>
 <iframe src="https://vithanco.com/vgraph/index.html%3Fsrc=/notations/TOC/goal-tree/company-strategy.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive GT Editor"></iframe>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/tools/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
+<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
 <h2 id="example">Example</h2>
 <a name="Example"></a>
 <p>The interactive widget above shows the generic Goal Tree for a commercial, for-profit company — adapted from Dettmer's work. The three CSFs (Maximize Throughput, Control Operating Expense, Minimize Inventory) recur with only minor wording variations across virtually all for-profit organizations, from automobile manufacturers to bakeries. The differences between companies emerge at the NC level, where the specific functional tasks reflect each organization's unique operations.</p>
-<p>This archetype is a practical starting point: identify your organization's type, adopt the corresponding generic Goal + CSFs, then build out the NCs that describe your specific reality. Verbalizing each connection ("In order to maximize throughput, we must maximize sales volume") quickly exposes gaps or incorrect assumptions, making the Goal Tree both a communication tool and a diagnostic instrument.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/TOC/future-reality-tree</guid><title>The Future Reality Tree (FRT) Notation</title><description></description><link>https://vithanco.com/notations/TOC/future-reality-tree</link><pubDate>Thu, 26 Nov 2026 21:37:25 +0100</pubDate><content:encoded><![CDATA[<p><strong>Why use Future Reality Trees (FRTs)?</strong></p>
+<p>This archetype is a practical starting point: identify your organization's type, adopt the corresponding generic Goal + CSFs, then build out the NCs that describe your specific reality. Verbalizing each connection ("In order to maximize throughput, we must maximize sales volume") quickly exposes gaps or incorrect assumptions, making the Goal Tree both a communication tool and a diagnostic instrument.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/TOC/future-reality-tree</guid><title>The Future Reality Tree (FRT) Notation</title><description></description><link>https://vithanco.com/notations/TOC/future-reality-tree</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<p><strong>Why use Future Reality Trees (FRTs)?</strong></p>
 <p>FRTs lay out a sequence of cause-and-effect relationships that connect proposed solutions to desired effects (DEs). FRTs use 'If... Then...' logic to answer the question, 'TO WHAT should we change?'</p>
 <p>In contrast with a Current Reality Tree (CRT):</p>
 <ul>
@@ -2659,7 +2876,7 @@ edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
 <p>Create and visualize your own Future Reality Tree diagram right here in your browser. Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see your diagram:</p>
 <iframe src="https://vithanco.com/vgraph/index.html%3Fsrc=/notations/TOC/future-reality-tree/solution.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive FRT Editor"></iframe>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/tools/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/TOC/evaporating-cloud</guid><title>The Evaporating Cloud (EC) Notation</title><description>Evaporating Clouds resolve conflicts by exposing and challenging the underlying assumptions that create them.</description><link>https://vithanco.com/notations/TOC/evaporating-cloud</link><pubDate>Thu, 26 Nov 2026 21:37:25 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-evaporating-clouds-ecs">Why Use Evaporating Clouds (ECs)?</h2>
+<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/TOC/evaporating-cloud</guid><title>The Evaporating Cloud (EC) Notation</title><description>Evaporating Clouds resolve conflicts by exposing and challenging the underlying assumptions that create them.</description><link>https://vithanco.com/notations/TOC/evaporating-cloud</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-evaporating-clouds-ecs">Why Use Evaporating Clouds (ECs)?</h2>
 <p>ECs resolve a conflict by stating both sides of the problem and reviewing the underlying assumptions that create the conflict. The one requirement is that both sides share the same goal. If needed, refer to the goals behind the current plan.</p>
 <p>ECs allow a precise problem description. They define a problem as a 'Common Objective', two separate 'Needs' and two different 'Wants' that conflict.</p>
 <figure class="vgl-render img-std"> 
@@ -2748,7 +2965,7 @@ edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
 <p>Create and visualise your own Evaporating Cloud diagram right here in your browser. Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see your diagram:</p>
 <iframe src="https://vithanco.com/vgraph/index.html%3Fsrc=/notations/TOC/evaporating-cloud/project-conflict.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive EC Editor"></iframe>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/tools/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
+<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
 <h2 id="example">Example</h2>
 <a name="Example"></a>
 <p>Goldratt developed TOC based on production inefficiencies. One of his most often used examples is batch sizes and the perceived conflict between cost-saving large batch sizes and throughput-improving small batch sizes. The resulting EC with some false assumptions is shown below.</p>
@@ -2758,7 +2975,7 @@ edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
   Goldratt's EC example
  </figcaption> 
 </figure> 
-<p>These assumptions are easier to find when the diagram is verbalised by stating each connection even aloud by constructing "In order to... we must ...". So, the assumptions here violate the phrase "In order to reduce setup cost per unit, we must run <em>large</em> batches." Notice the wording "we must". It invites critics.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/TOC/current-reality-tree</guid><title>The Current Reality Tree (CRT) Notation</title><description>The Current Reality Tree (CRT) notation from the Theory of Constraints helps you perform root cause analysis and identify the single most impactful leverage point.</description><link>https://vithanco.com/notations/TOC/current-reality-tree</link><pubDate>Thu, 26 Nov 2026 21:37:25 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-current-reality-trees-crts">Why Use Current Reality Trees (CRTs)?</h2>
+<p>These assumptions are easier to find when the diagram is verbalised by stating each connection even aloud by constructing "In order to... we must ...". So, the assumptions here violate the phrase "In order to reduce setup cost per unit, we must run <em>large</em> batches." Notice the wording "we must". It invites critics.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/TOC/current-reality-tree</guid><title>The Current Reality Tree (CRT) Notation</title><description>The Current Reality Tree (CRT) notation from the Theory of Constraints helps you perform root cause analysis and identify the single most impactful leverage point.</description><link>https://vithanco.com/notations/TOC/current-reality-tree</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-current-reality-trees-crts">Why Use Current Reality Trees (CRTs)?</h2>
 <p>CRTs employ 'If... Then...' statements to address 'WHAT to change?' They serve as the initial step in applying the TOC thinking processes, leading to the discovery of the root cause – the single item to change for the most significant impact.</p>
 <p>Essentially, CRTs are a form of root cause analysis. They assume that even if numerous problems exist in a specific area, they all stem from one or a few root causes. CRTs model the cause-and-effect relationship between these problems (known as "Undesirable Effects" or UDEs) and their causes.</p>
 <p>What sets CRTs apart from other root cause analysis methods is the underlying <a href="https://vithanco.com/tools/Help/Expert_Concepts/diagram-logic/index.html">sufficient cause</a> or <a href="https://vithanco.com/tools/Help/Expert_Concepts/diagram-logic/index.html">diagram logic</a>. In the diagram, each edge A -&gt; B must be verifiable as "if A, then B."</p>
@@ -2821,13 +3038,14 @@ edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
 <h2 id="what-vithanco-checks">What Vithanco checks</h2>
 <ul>
  <li>Two nodes are joined at most once in each direction. <a class="see-it-flagged" href="https://vithanco.com/editor/%23vgl=vgraph%2520support%253A%2520CRT%2520%2522Slow%2520support%2522%2520%257B%250A%2520%2520%2520%2520node%2520understaffed%253A%2520Changeable%2520%2522Support%2520team%2520is%2520understaffed%2522%253B%250A%2520%2520%2520%2520node%2520backlog%253A%2520IntermediateEffect%2520%2522Tickets%2520pile%2520up%2522%253B%250A%2520%2520%2520%2520node%2520waiting%253A%2520UndesirableEffect%2520%2522Customers%2520wait%2520days%2520for%2520an%2520answer%2522%253B%250A%2520%2520%2520%2520edge%2520understaffed%2520-%253E%2520backlog%253A%2520changeable_causes_intermediate%253B%250A%2520%2520%2520%2520edge%2520backlog%2520-%253E%2520waiting%253A%2520intermediate_causes_undesirable%253B%250A%2520%2520%2520%2520edge%2520backlog%2520-%253E%2520waiting%253A%2520intermediate_causes_undesirable%253B%250A%257D" target="_blank" rel="noopener">See it flagged</a></li>
+ <li>A single root cause accounts for at least 70% of the undesirable effects. <a class="see-it-flagged" href="https://vithanco.com/editor/%23vgl=vgraph%2520rework%253A%2520CRT%2520%2522Rework%2522%2520%257B%250A%2520%2520%2520%2520node%2520vague%253A%2520Changeable%2520%2522Requirements%2520are%2520vague%2522%253B%250A%2520%2520%2520%2520node%2520rushed%253A%2520Changeable%2520%2522Testing%2520is%2520rushed%2522%253B%250A%2520%2520%2520%2520node%2520rework%253A%2520UndesirableEffect%2520%2522Features%2520are%2520reworked%2522%253B%250A%2520%2520%2520%2520node%2520escapes%253A%2520UndesirableEffect%2520%2522Bugs%2520reach%2520customers%2522%253B%250A%2520%2520%2520%2520edge%2520vague%2520-%253E%2520rework%253A%2520changeable_causes_undesirable%253B%250A%2520%2520%2520%2520edge%2520rushed%2520-%253E%2520escapes%253A%2520changeable_causes_undesirable%253B%250A%257D" target="_blank" rel="noopener">See it flagged</a></li>
 </ul>
 <p>The checks every notation runs are listed on <a href="https://vithanco.com/notations/%23checks-every-notation-runs">the notations overview</a>.</p>
 <h2 id="try-crt-yourself">Try CRT Yourself</h2>
 <p>Create and visualize your own Current Reality Tree diagram right here in your browser. Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see your diagram:</p>
 <iframe src="https://vithanco.com/vgraph/index.html%3Fsrc=/notations/TOC/current-reality-tree/analysis.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive CRT Editor"></iframe>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/tools/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
+<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
 <h2 id="example">Example</h2>
 <a name="Example"></a>
 <p>In the book <a href="https://www.goodreads.com/book/show/157385.It_s_Not_Luck">It's not Luck</a> Goldratt's hero Alex Rogo is creating a medium-sized Current Reality Tree.</p>
@@ -2836,7 +3054,7 @@ edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
  <figcaption>
   The CRT from It's not Luck
  </figcaption> 
-</figure>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/IBIS/index</guid><title>The IBIS Notation</title><description>The IBIS notation allows to drill down on any problem and answer all relevant questions by only four Note Types: Questions, Answers, Pros and Cons.</description><link>https://vithanco.com/notations/IBIS/index</link><pubDate>Thu, 26 Nov 2026 21:37:25 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-ibis">Why use IBIS?</h2>
+</figure>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/IBIS/index</guid><title>The IBIS Notation</title><description>The IBIS notation allows to drill down on any problem and answer all relevant questions by only four Note Types: Questions, Answers, Pros and Cons.</description><link>https://vithanco.com/notations/IBIS/index</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-ibis">Why use IBIS?</h2>
 <p>I use the IBIS to describe itself.</p>
 <figure class="vgl-render img-std"> 
  <img src="https://vithanco.com/vgl-generated/why-and-when-ibis.svg" alt="Why use IBIS Notation?" onclick="openLightbox(this)" /> 
@@ -2911,13 +3129,13 @@ edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
 <p>Create and visualize your own IBIS diagram right here in your browser. Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see your diagram:</p>
 <iframe src="https://vithanco.com/vgraph/index.html" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive IBIS Editor"></iframe>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/tools/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
+<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
 <h2 id="further-information">Further Information</h2>
 <ul>
  <li>Wikipedia: <a href="https://en.wikipedia.org/wiki/Issue-based_information_system">https://en.wikipedia.org/wiki/Issue-based_information_system</a></li>
  <li>Working Paper (1970): <a href="https://www.researchgate.net/publication/246907404_Issues_as_Elements_of_Information_Systems">Issues as Elements of Information Systems</a> by Werner Kunz &amp; Horst Rittel</li>
  <li><a href="https://www.goodreads.com/book/show/19093260-dialogue-mapping?from_search=true">Dialogue Mapping</a> by Jeff Conklin</li>
-</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/Change/impact-mapping</guid><title>Impact Mapping Notation</title><description></description><link>https://vithanco.com/notations/Change/impact-mapping</link><pubDate>Thu, 26 Nov 2026 21:37:25 +0100</pubDate><content:encoded><![CDATA[<p>Impact Mapping is a nice quick way to identify the best approach to achieve a goal.</p>
+</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/Change/impact-mapping</guid><title>Impact Mapping Notation</title><description></description><link>https://vithanco.com/notations/Change/impact-mapping</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<p>Impact Mapping is a nice quick way to identify the best approach to achieve a goal.</p>
 <p>The basic structure of impact mapping is very simple. You start with a goal, identify all the potential actors, analyse how they can help or hinder you, and then identify the solutions that might help or prevent your actors to achieve the goal.</p>
 <p>The very short version is that you alone or in a team look for the most effective way to achieve your goal. The approach is that you first brainstorm potential actors (who), analyse how they can impact your goal and then think about what you can do to help the actors with your goal.</p>
 <figure class="vgl-render img-std"> 
@@ -2973,44 +3191,130 @@ edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
 <p>Create and visualize your own Impact Map right here in your browser. Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see your diagram:</p>
 <iframe src="https://vithanco.com/vgraph/index.html%3Fsrc=/notations/Change/impact-mapping/mobile-app.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive Impact Mapping Editor"></iframe>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/tools/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
+<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
 <h2 id="background-on-impact-mapping">Background on Impact Mapping</h2>
 <p>Impact Mapping was developed by is described <a href="https://www.impactmapping.org">here</a>. But the key resource will most likely be this <a href="https://www.goodreads.com/book/show/16084015-impact-mapping">book</a>. The book is a fantastic read full of nice visualisations.</p>
-<p>Another quick overview can be found <a href="https://medium.com/@MagnusDahlgren/determining-value-using-impact-mapping-e5c3216f66c2">here</a></p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/Change/benefit-breakdown-structure</guid><title>The Benefit Breakdown Structure (BBS) Notation</title><description>The Benefit Breakdown Structure (BBS) notation helps you visually plan project execution backwards from strategic intent to enablers.</description><link>https://vithanco.com/notations/Change/benefit-breakdown-structure</link><pubDate>Thu, 26 Nov 2026 21:37:25 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-the-bbs-notation">Why use the BBS Notation?</h2>
-<p>Benefit Breakdown Structure diagrams are useful to plan and execute projects. A BBS diagram follows the <a href="https://www.franklincovey.com/courses/the-7-habits/habit-2/">Start with the end in mind idea:</a> We should start by analysing the intended benefits and then simply plan backwards:</p>
-<ol>
- <li>What is the strategic intent or investment objective? Why are we looking at planning a project? This should be a linkage to the overall company strategy. I am particularly fond of the idea of calling a project an investment.</li>
- <li>What are the associated benefits? By looking at the project proposal and matching the investment objective, what benefits can we aim at?</li>
- <li>Which (business) processes will need to change for realising each benefit? Please note that a benefit is not created during the project. Instead a changed process will create the benefits each time it is executed. So, which process is creating the benefit? It doesn't have to be a formal process, it doesn't even need to be executed twice. But both are often enough the case.</li>
- <li>What one-off changes are enabling the changed processes? This is ultimately the task of the project.</li>
-</ol>
-<p>Often enough we plan a project the other way around: one starts with an idea of a new technology/system/product idea and then tries to find the benefits for that. I believe that here is one of the root causes of many failed projects. Someone fell in love with an idea, not with a benefit.</p>
+<p>Another quick overview can be found <a href="https://medium.com/@MagnusDahlgren/determining-value-using-impact-mapping-e5c3216f66c2">here</a></p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/swift-package</guid><title>Use the Vithanco Engine as a Swift Package</title><description>Parse VGL and render diagrams natively in Swift on macOS and iOS, or use the vgraph command line.</description><link>https://vithanco.com/developers/swift-package</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<p>VGraph is a Swift package. Natively it is the same engine the web page runs, with Graphviz built in, so it needs no system libraries.</p>
+<pre><code class="language-swift">dependencies: [
+    .package(url: "https://github.com/Vithanco/VGraph.git", from: "1.3.0"),
+],
+</code></pre>
+<p>It needs macOS 15 or iOS 18. The libraries you are most likely to want:</p>
+<table>
+ <thead>
+  <tr>
+   <th>Product</th>
+   <th>What it is</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td><code>VGraph</code></td>
+   <td>The domain: graphs, notations, node and edge types</td>
+  </tr>
+  <tr>
+   <td><code>VGLanguage</code></td>
+   <td>The VGL parser and exporter</td>
+  </tr>
+  <tr>
+   <td><code>VGraphSVG</code></td>
+   <td>The SVG renderer</td>
+  </tr>
+  <tr>
+   <td><code>App</code></td>
+   <td>Parsing, layout and rendering wired together</td>
+  </tr>
+ </tbody>
+</table>
+<h2 id="the-command-line">The command line</h2>
+<p>The package also builds <code>vgraph-cli</code>:</p>
+<pre><code class="language-bash">swift build -c release --product vgraph-cli
+.build/release/vgraph-cli svg --input decision.vgl --output decision.svg
+</code></pre>
+<p>The commands <code>svg</code>, <code>dot</code> and <code>vgl</code> convert a document; <code>describe --notation IBIS</code> prints a notation's own documentation; <code>--version</code> names the engine. This site draws its static diagrams this way, from the same release as the editor it serves.</p>
+<p>How the package is put together, and why, is in the repository's <a href="https://github.com/Vithanco/VGraph/tree/main/docs">docs</a>.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/source</guid><title>Vithanco's Source Code and How to Contribute</title><description>The repositories behind Vithanco, what each one holds, and where to start a contribution.</description><link>https://vithanco.com/developers/source</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<p>Vithanco's engine and everything that carries it are open source, under Apache-2.0. Issues and pull requests are welcome in each repository.</p>
+<table>
+ <thead>
+  <tr>
+   <th>Repository</th>
+   <th>What it holds</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td><a href="https://github.com/Vithanco/VGraph">VGraph</a></td>
+   <td>The engine: VGL, the notations, layout and SVG, the web editor and the npm package</td>
+  </tr>
+  <tr>
+   <td><a href="https://github.com/Vithanco/vgraph-mcp">vgraph-mcp</a></td>
+   <td>The MCP server, local and hosted</td>
+  </tr>
+  <tr>
+   <td><a href="https://github.com/Vithanco/mapping-skills">mapping-skills</a></td>
+   <td>The agent plugin: skills that teach assistants the methods</td>
+  </tr>
+  <tr>
+   <td><a href="https://github.com/Vithanco/obsidian-vithanco">obsidian-vithanco</a></td>
+   <td>The Obsidian plugin</td>
+  </tr>
+  <tr>
+   <td><a href="https://github.com/Vithanco/vscode-vithanco">vscode-vithanco</a></td>
+   <td>The VS Code extension</td>
+  </tr>
+ </tbody>
+</table>
+<h2 id="where-to-start">Where to start</h2>
+<p>Most changes to how a diagram looks or what a notation allows belong in VGraph; the others carry its engine. Its <a href="https://github.com/Vithanco/VGraph/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a> says how to build and test it. The <a href="https://github.com/Vithanco/VGraph/blob/main/GLOSSARY.md">glossary</a> names its concepts, and the <a href="https://github.com/Vithanco/VGraph/tree/main/docs/adr">decision records</a> say why things are the way they are.</p>
+<p>A new skill for the agent plugin is mostly a clear description of a method, so it is a good first contribution even if you do not write code: <a href="https://github.com/Vithanco/mapping-skills#contributing">how to write one</a>.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/mcp-server</guid><title>The Vithanco MCP Server</title><description>Give an AI assistant the Vithanco engine as MCP tools, locally with npx or hosted behind a URL.</description><link>https://vithanco.com/developers/mcp-server</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<p><a href="https://github.com/Vithanco/vgraph-mcp">vgraph-mcp</a> offers the engine as MCP tools: <code>create_concept_map</code>, <code>create_ibis</code>, <code>create_cld</code>, <code>create_timeline</code> and <code>describe_notation</code>. Each render returns the diagram and a quality report the assistant can act on.</p><p><strong>Local</strong>: the engine runs on your machine as WebAssembly.</p><pre><code class="language-json">{ "mcpServers": { "vgraph": { "command": "npx", "args": ["-y", "@vithanco/vgraph-mcp"] } } }
+</code></pre><p><strong>Hosted</strong>: the same tools behind a URL, for clients that cannot run a command.</p><pre><code class="language-json">{ "mcpServers": { "vgraph": { "url": "https://mcp.vithanco.com/mcp" } } }
+</code></pre><p>Both are in the <a href="https://registry.modelcontextprotocol.io">MCP Registry</a> as <code>com.vithanco/vgraph-mcp</code>. For assistants that install plugins, the <a href="https://vithanco.com/tools/integrations/ai-assistants/">agent plugin</a> does more: it teaches the methods as well as drawing the diagrams.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/embed</guid><title>Embed Vithanco Diagrams in a Web Page</title><description>Render VGL in any web page with one script tag, or call the engine from JavaScript with the @vithanco/vgraph package.</description><link>https://vithanco.com/developers/embed</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<p>The engine is published to npm as <a href="https://www.npmjs.com/package/@vithanco/vgraph"><code>@vithanco/vgraph</code></a>. It runs entirely in the browser as WebAssembly, Graphviz layout included, so nothing is sent to a server.</p>
+<h2 id="one-script-tag">One script tag</h2>
+<p>Load <code>embed.js</code> once, and every <code>&lt;pre class="vgl"&gt;</code> on the page becomes a diagram:</p>
+<pre><code class="language-html">&lt;script type="module" src="https://cdn.jsdelivr.net/npm/@vithanco/vgraph@1/Package/embed.js"&gt;&lt;/script&gt;
+
+&lt;pre class="vgl"&gt;vgraph decision: IBIS "Should we ship?" {
+  node q1: Question "Should we ship?";
+  node a1: Answer "Yes, soon";
+  node p1: Pro "Users have asked for it";
+  edge q1 -&gt; a1;
+  edge a1 -&gt; p1;
+}&lt;/pre&gt;
+</code></pre>
+<p>This is that snippet, running on this page:</p>
+<pre class="vgl">vgraph decision: IBIS "Should we ship?" {
+  node q1: Question "Should we ship?";
+  node a1: Answer "Yes, soon";
+  node p1: Pro "Users have asked for it";
+  edge q1 -&gt; a1;
+  edge a1 -&gt; p1;
+}</pre>
+<script type="module" src="https://vithanco.com/vgraph/Package/embed.js"></script>
+<p>It also renders <code>&lt;code class="language-vgl"&gt;</code> blocks, which is what most Markdown renderers make of a code fence marked <code>vgl</code>, and the element <code>&lt;vgl-diagram&gt;</code>. The attribute <code>data-theme="light"</code> or <code>"dark"</code> pins a diagram's theme; otherwise it follows the reader's. Loading <code>embed.js?fonts=none</code> skips the Google Fonts request.</p>
+<h2 id="from-javascript">From JavaScript</h2>
+<pre><code class="language-bash">npm install @vithanco/vgraph @bjorn3/browser_wasi_shim
+</code></pre>
+<pre><code class="language-js">import VGraphLib from '@vithanco/vgraph';
+
+const vgraph = await new VGraphLib().init();
+const svg = vgraph.render(vglText);   // throws on a parse or render error
+vgraph.engineVersion();               // "1.3.0"
+</code></pre>
+<p>The WASI shim is a peer dependency: the engine's glue imports it, so a page without a bundler needs an import map for it, as the README shows. <code>render</code> returns SVG; <code>toDot</code> and <code>exportVGL</code> give Graphviz DOT and canonical VGL. The package's <a href="https://www.npmjs.com/package/@vithanco/vgraph">README</a> has the whole API, and <code>vgraph.d.ts</code> its types.</p>
+<h2 id="the-editor">The editor</h2>
+<p>The package also holds the editor this site runs at <a href="https://vithanco.com/editor/">/editor/</a>: <code>index.html</code> beside the engine. Serve the package's folder and you have the editor on your own site, <code>?src=</code> and <code>?vgl=</code> included.</p>
+<h2 id="versions">Versions</h2>
+<p>In a CDN address, <code>@1</code> follows the newest 1.x release. Pin an exact version, such as <code>@1.3.0</code>, if a diagram must never change under you. Calling <code>engineVersion()</code> tells you which engine a page loaded, which is the first thing to know when a diagram looks wrong.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/decision-tree</guid><title>Decision Tree (DT) Notation</title><description></description><link>https://vithanco.com/notations/decision-tree</link><pubDate>Thu, 26 Nov 2026 21:37:25 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-decision-trees-dts">Why use Decision Trees (DTs)?</h2>
+<p>A Decision Tree in Vithanco allows you to store the set of questions that you need to ask to come to a decision. Decision Trees are very useful to write down the decision points of a business process.</p>
+<p>Vithanco allows to execute the DTs. If you hover over a question Choice Node a "Play" symbol is shown in the middle of the node which will run through the DT from the node used for start.</p>
+<h2 id="dt-notation-description">DT Notation Description</h2>
+<p>The diagram below shows the simple structure of DTs. The starting point is always a question. Each question can have 2 or more choices, each with either questions or an outcome.</p>
 <figure class="vgl-render img-std"> 
- <img src="https://vithanco.com/vgl-generated/bbs-schema-example.svg" alt="A BBS schema linking Enablers, Business Changes, Benefits and an Investment Objective" onclick="openLightbox(this)" /> 
+ <img src="https://vithanco.com/vgl-generated/meta-DecisionTree.svg" alt="The DT Notation" onclick="openLightbox(this)" /> 
  <figcaption>
-  A BBS schema linking Enablers, Business Changes, Benefits and an Investment Objective
+  The DT Notation
  </figcaption> 
 </figure> 
-<p>An example of a BBS diagram that explains some of the key concepts.</p>
-<p>The diagram above is created with this Notation. It shows how the structure of a (rather small) project could look like. The clusters are used to explain how the diagram translates into a project environment.</p>
-<p>A better understanding of the underlying ideas of benefit realisation through a BBS can be found on the <a href="https://kneupner.de/thoughts/benefit-realisation">author</a>'s website](https://kneupner.de/thoughts/benefit-realisation).</p>
-<h2 id="notation-definition">Notation Definition</h2>
-<p>The Notation contains a Node Type for each of the questions raised earlier.</p>
-<figure class="vgl-render img-std"> 
- <img src="https://vithanco.com/vgl-generated/meta-BBS.svg" alt="The Benefit Breakdown Structure Notation" onclick="openLightbox(this)" /> 
- <figcaption>
-  The Benefit Breakdown Structure Notation
- </figcaption> 
-</figure> 
-<p>The Benefit Breakdown Structure Notation</p>
-<p>There are a few notes to make:</p>
-<ul>
- <li>You will never define the whole structure from the objective to the enablers. It is absolutely fine to include as well planning in the other direction. You even need to identify dis-benefits which normally always happen.</li>
- <li>I was considering providing many similar nodes, like "IT Enablers", "HR Enablers", "Financial Benefit", etc. but didn't do so. Simply create a Node Type duplicate and adapt it to your needs.</li>
- <li>If you follow the planning as suggested will you realise that the shape of the diagram should be a triangle, as there will be more and more entries the further you are away from the investment objectives. If this is not the case for your diagram then you might overlook something.</li>
- <li>This approach is easily aligned with Agile approaches. You can create a rough Business Case for each benefit and then compare each in-project business case. Focus on the best benefit and change the process. Once you are done you can re-evaluate the BBS and select the next benefit. Looking from this angle, a benefit becomes a feature.</li>
- <li>Keep the BBS updated throughout the project. It will guide you. E.g. when you learn that a benefit is smaller than expected and you consider the benefit as no longer worth enabling then the BBS will allow you easily to de-scope those enablers that were in the plan only for this benefit.</li>
-</ul>
+<p>The Node Types in detail.</p>
 <table>
  <thead>
   <tr>
@@ -3020,40 +3324,39 @@ edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
  </thead>
  <tbody>
   <tr>
-   <td>Investment Objective</td>
-   <td>The strategic intent of the initiative, linked to the organisation's strategy — the 'why' of the investment.</td>
+   <td>Decision Point</td>
+   <td>A question describing a decision point. Each question branches into two or more choices.</td>
   </tr>
   <tr>
-   <td>Benefit</td>
-   <td>An advantage gained by a stakeholder. Benefits are realised through changed business processes, not directly by the project. Ask: which benefits support the Investment Objective?</td>
+   <td>Choice</td>
+   <td>A potential path from a Decision Point. Leads either to another Decision Point or to a final Outcome.</td>
   </tr>
   <tr>
-   <td>Business Change</td>
-   <td>A changed process that creates the expected benefit each time it is executed. The mechanism through which benefits are delivered. Ask: which processes create the benefit? They need not be formal, nor run more than once.</td>
-  </tr>
-  <tr>
-   <td>Enabler</td>
-   <td>A one-off project deliverable that enables the business process to change. The tangible output of the project.</td>
+   <td>Outcome</td>
+   <td>A terminal result of the decision process. No further branching occurs.</td>
   </tr>
  </tbody>
 </table>
-<p>BBS uses <a href="https://vithanco.com/tools/Help/Expert_Concepts/diagram-logic/index.html">Necessary Condition Logic</a>.</p>
+<h2 id="evaluating-the-decision-tree">Evaluating the Decision Tree</h2>
+<p>Decision Trees come with an extra feature. They can be executed. As an example here is a DT.</p>
+<figure class="vgl-render img-std"> 
+ <img src="https://vithanco.com/vgl-generated/dt-which-vithanco-notation.svg" alt="A Decision Tree to decide on your next Vithanco Diagram" onclick="openLightbox(this)" /> 
+ <figcaption>
+  A Decision Tree to decide on your next Vithanco Diagram
+ </figcaption> 
+</figure> 
+<p>Hoover the mouse over the top node will reveal in the middle of the node a little "play" icon. Pressing that icon will Vithanco present this dialogue.</p>
+<img src="https://vithanco.com/notations/decision-tree/2019-03-23_15-35-06.png" alt="2019 03 23 15 35 06" onclick="openLightbox(this)" />
+<p>Please note that the Choice in the middle has an annotation which is added as an explanation.</p>
+<p>Pressing the "Start and plan a project" Choice will lead to the second dialogue.</p>
+<img src="https://vithanco.com/notations/decision-tree/2019-03-23_15-39-37.png" alt="2019 03 23 15 39 37" onclick="openLightbox(this)" />
+<p>Pressing "Clarify Terminology" will then present the Decision Outcome.</p>
+<img src="https://vithanco.com/notations/decision-tree/2019-03-23_15-42-16.png" alt="2019 03 23 15 42 16" onclick="openLightbox(this)" />
 <h2 id="what-vithanco-checks">What Vithanco checks</h2>
 <ul>
- <li>Two nodes are joined at most once in each direction. <a class="see-it-flagged" href="https://vithanco.com/editor/%23vgl=vgraph%2520support%253A%2520BBS%2520%2522Support%2522%2520%257B%250A%2520%2520%2520%2520node%2520goal%253A%2520InvestmentObjective%2520%2522Answer%2520every%2520customer%2520within%2520a%2520day%2522%253B%250A%2520%2520%2520%2520node%2520faster%253A%2520Benefit%2520%2522Faster%2520replies%2522%253B%250A%2520%2520%2520%2520edge%2520faster%2520-%253E%2520goal%253A%2520requires_benefit%253B%250A%2520%2520%2520%2520edge%2520faster%2520-%253E%2520goal%253A%2520requires_benefit%253B%250A%257D" target="_blank" rel="noopener">See it flagged</a></li>
+ <li>Two nodes are joined at most once in each direction. <a class="see-it-flagged" href="https://vithanco.com/editor/%23vgl=vgraph%2520umbrella%253A%2520DecisionTree%2520%2522Umbrella%2522%2520%257B%250A%2520%2520%2520%2520node%2520rain%253A%2520DecisionPoint%2520%2522Is%2520rain%2520forecast%253F%2522%253B%250A%2520%2520%2520%2520node%2520yes%253A%2520Choice%2520%2522Yes%2522%253B%250A%2520%2520%2520%2520node%2520no%253A%2520Choice%2520%2522No%2522%253B%250A%2520%2520%2520%2520node%2520take%253A%2520Outcome%2520%2522Take%2520the%2520umbrella%2522%253B%250A%2520%2520%2520%2520node%2520leave%253A%2520Outcome%2520%2522Leave%2520it%2520at%2520home%2522%253B%250A%2520%2520%2520%2520edge%2520rain%2520-%253E%2520yes%253A%2520decision_to_choice%253B%250A%2520%2520%2520%2520edge%2520rain%2520-%253E%2520no%253A%2520decision_to_choice%253B%250A%2520%2520%2520%2520edge%2520yes%2520-%253E%2520take%253A%2520choice_to_outcome%253B%250A%2520%2520%2520%2520edge%2520yes%2520-%253E%2520take%253A%2520choice_to_outcome%253B%250A%2520%2520%2520%2520edge%2520no%2520-%253E%2520leave%253A%2520choice_to_outcome%253B%250A%257D" target="_blank" rel="noopener">See it flagged</a></li>
 </ul>
-<p>The checks every notation runs are listed on <a href="https://vithanco.com/notations/%23checks-every-notation-runs">the notations overview</a>.</p>
-<h2 id="try-bbs-yourself">Try BBS Yourself</h2>
-<p>Create and visualize your own Benefit Breakdown Structure diagram right here in your browser. Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see your diagram:</p>
-<iframe src="https://vithanco.com/vgraph/index.html%3Fsrc=/notations/Change/benefit-breakdown-structure/project.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive BBS Editor"></iframe>
-<p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/tools/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
-<h2 id="further-information">Further Information</h2>
-<ul>
- <li>You can read more about benefit realisation in this <a href="https://www.researchgate.net/publication/42795451_Managing_the_realization_of_business_benefits_from_IT_investments">article</a>.</li>
- <li>For more information on Benefits, please see <a href="https://vithanco.com/methods/typesOfBenefits">Types of Benefits</a></li>
- <li>Benefits are discussed in my <a href="https://newsletter.vithanco.com/t/benefit-realisation">newsletter</a></li>
-</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/IBIS/Cheat%20Cheat</guid><title>IBIS Cheat Cheats</title><description></description><link>https://vithanco.com/notations/IBIS/Cheat%20Cheat</link><pubDate>Thu, 15 Oct 2026 22:29:06 +0200</pubDate><content:encoded><![CDATA[<p>Some Cheat Cheats to support you on your journey towards IBIS mapping.</p><figure class="vgl-render img-std">
+<p>The checks every notation runs are listed on <a href="https://vithanco.com/notations/%23checks-every-notation-runs">the notations overview</a>.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/IBIS/Cheat%20Cheat</guid><title>IBIS Cheat Cheats</title><description></description><link>https://vithanco.com/notations/IBIS/Cheat%20Cheat</link><pubDate>Thu, 15 Oct 2026 22:29:06 +0200</pubDate><content:encoded><![CDATA[<p>Some Cheat Cheats to support you on your journey towards IBIS mapping.</p><figure class="vgl-render img-std">
     <img src="https://vithanco.com/vgl-generated/ibis-root-question-types.svg" alt="The 7 Root Question Types" onclick="openLightbox(this)" />
     <figcaption>The 7 Root Question Types</figcaption>
 </figure>
@@ -3065,156 +3368,7 @@ edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
     <img src="https://vithanco.com/vgl-generated/ibis-meta-map.svg" alt="Generic IBIS Diagram" onclick="openLightbox(this)" />
     <figcaption>Generic IBIS Diagram</figcaption>
 </figure>
-]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/integrations</guid><title>Vithanco in Your Editor and Your AI Assistant</title><description>Four ways to use Vithanco diagrams outside the app — Obsidian, VS Code, and two MCP servers for AI assistants.</description><link>https://vithanco.com/tools/integrations</link><pubDate>Tue, 22 Sep 2026 06:15:59 +0200</pubDate><content:encoded><![CDATA[<p>The Vithanco diagram engine no longer only lives in the Mac app. The same engine — the one that reads VGL, enforces each notation's rules, lays the graph out and draws it — is compiled to WebAssembly and shipped in four other places: two editor extensions, and two servers that let an AI assistant draw diagrams for you.</p>
-<p>They all produce identical diagrams, because they are all the same engine.</p>
-<figure class="vgl-render img-std"> 
- <img src="https://vithanco.com/vgl-generated/vithanco-integrations.svg" alt="A Concept Map of how the Vithanco engine reaches editors and AI assistants" onclick="openLightbox(this)" /> 
- <figcaption>
-  One engine, four surfaces
- </figcaption> 
-</figure> 
-<h2 id="in-your-notes">In your notes</h2>
-<p>A fenced code block tagged <code>vgl</code> becomes a rendered diagram. Your note keeps the text; the reader sees the picture.</p>
-<ul>
- <li><strong><a href="https://vithanco.com/tools/integrations/obsidian/">Obsidian</a></strong> — rendered in reading view.</li>
- <li><strong><a href="https://vithanco.com/tools/integrations/vscode/">Visual Studio Code</a></strong> — rendered in the built-in Markdown preview.</li>
-</ul>
-<p>Both work the same way and share three properties worth knowing:</p>
-<p><strong>Every notation.</strong> IBIS, Concept Map, Causal Loop Diagram, Timeline, Decision Tree, Goal Tree, Impact Mapping, Benefit Breakdown Structure, Attack-Defense Tree, and the full Theory of Constraints set — Current Reality Tree, Evaporating Cloud, Future Reality Tree, Prerequisite Tree, Transition Tree.</p>
-<p><strong>The rules, enforced.</strong> Each notation defines which node types may exist and which edges are legal between them. An invalid diagram is reported, not quietly drawn.</p>
-<p><strong>Nothing leaves your machine.</strong> The engine is embedded in the extension as WebAssembly. No server, no CDN, no network call, no "allow content" prompt — and it works on a plane.</p>
-<h2 id="from-your-ai-assistant">From your AI assistant</h2>
-<p><strong><a href="https://vithanco.com/tools/integrations/ai-assistants/">AI assistants</a></strong> — an MCP server lets an assistant like Claude draw Vithanco diagrams as part of a conversation. Ask it to map a decision and you get the diagram back as an image, not a description of one.</p>
-<p>It also learns the notation rather than guessing at it, and every diagram comes back with a critique it can act on.</p>
-<h2 id="where-to-go-next">Where to go next</h2>
-<ul>
- <li><strong><a href="https://vithanco.com/tools/vgl/">VGL Syntax Guide</a></strong> — the language all of these read.</li>
- <li><strong><a href="https://vithanco.com/notations/">Notations</a></strong> — what each diagram type is for.</li>
- <li><strong><a href="https://vithanco.com/editor/">The editor</a></strong> — try VGL in the browser, nothing to install.</li>
-</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/integrations/ai-assistants</guid><title>Vithanco for AI Assistants</title><description>An MCP server that lets Claude and other assistants draw Concept Maps, IBIS diagrams, Causal Loop Diagrams and Timelines.</description><link>https://vithanco.com/tools/integrations/ai-assistants</link><pubDate>Mon, 21 Sep 2026 06:52:13 +0200</pubDate><content:encoded><![CDATA[<p>Ask your assistant to map a decision, and get the diagram back as an image — not a description of one, and not a wall of Mermaid that renders into something nobody would call a Concept Map.</p>
-<p>Vithanco ships an <a href="https://modelcontextprotocol.io">MCP</a> server in two forms. Both offer the same tools; they differ only in where the work happens.</p>
-<h2 id="the-tools">The tools</h2>
-<ul>
- <li><strong><code>create_concept_map</code></strong> — define a domain's vocabulary as falsifiable propositions.</li>
- <li><strong><code>create_ibis</code></strong> — map a decision as questions, answers, pros and cons.</li>
- <li><strong><code>create_cld</code></strong> — Causal Loop Diagrams, with reinforcing and balancing feedback.</li>
- <li><strong><code>create_timeline</code></strong> — events over time, optionally across several tracks.</li>
- <li><strong><code>describe_notation</code></strong> — hands the assistant a notation's own documentation.</li>
-</ul>
-<h2 id="what-makes-it-more-than-a-renderer">What makes it more than a renderer</h2>
-<p><strong>The assistant learns the notation.</strong> Rather than hoping a model already knows what separates a good Concept Map from a box-and-arrow sketch,</p>
-<p><code>describe_notation</code> gives it the notation's own definition: the node types, the legal edges, and the conventions that make a diagram readable.</p>
-<p><strong>Every diagram comes back with a critique.</strong> Alongside the image, each render returns a quality report — concepts left unconnected, a relation-to-concept ratio that suggests a thin map, propositions that do not read as sentences, edges the notation does not allow. A capable assistant reads that and improves the diagram before showing it to you.</p>
-<p>That feedback loop is the point. You are not asking a model to draw; you are asking it to think in a notation, and giving it the means to check its work.</p>
-<h2 id="local">Local</h2>
-<p><code>@vithanco/vgraph-mcp</code> runs the engine on your own machine as WebAssembly. Nothing is sent anywhere, there is no service to be down, and a diagram renders in milliseconds rather than a network round trip.</p>
-<pre><code class="language-json">{
-  "mcpServers": {
-    "vgraph": { "command": "npx", "args": ["-y", "@vithanco/vgraph-mcp"] }
-  }
-}
-</code></pre>
-<p>Use this wherever your assistant can run a command — Claude Code, Claude Desktop, Cursor, and most editor-based assistants.</p>
-<h2 id="hosted">Hosted</h2>
-<p>The same tools behind a URL, for clients that cannot run a local command: Claude in the browser, ChatGPT connectors, and anything else that takes a server address and nothing more.</p>
-<pre><code class="language-json">{
-  "mcpServers": {
-    "vgraph": { "url": "https://mcp.vithanco.com/mcp" }
-  }
-}
-</code></pre>
-<h2 id="which-one">Which one</h2>
-<p>If you have a terminal, take the local one — it is faster, private, and depends on nothing but your own machine. If you are configuring an assistant that only accepts a URL, take the hosted one.</p>
-<p>Both are listed in the <a href="https://registry.modelcontextprotocol.io">MCP Registry</a> as</p>
-<p><code>com.vithanco/vgraph-mcp</code>.</p>
-<h2 id="see-also">See also</h2>
-<ul>
- <li><a href="https://vithanco.com/tools/vgl/">VGL Syntax Guide</a> — the language the assistant writes</li>
- <li><a href="https://vithanco.com/notations/">Notations</a> — what each diagram type is for</li>
- <li><a href="https://vithanco.com/tools/integrations/">All integrations</a></li>
-</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/integrations/vscode</guid><title>Vithanco for Visual Studio Code</title><description>Render VGL diagrams inside VS Code's built-in Markdown preview, with no CDN and no content prompts.</description><link>https://vithanco.com/tools/integrations/vscode</link><pubDate>Mon, 21 Sep 2026 06:52:13 +0200</pubDate><content:encoded><![CDATA[<p>Any fenced block tagged <code>vgl</code> is replaced with the rendered diagram when you open VS Code's Markdown preview. There is no custom viewer to learn and no separate panel to arrange.</p>
-<pre><code class="language-markdown">```vgl
-vgraph decision: IBIS "Should we ship?" {
-  node q1: Question "Should we ship?";
-  node a1: Answer "Yes, soon";
-  node p1: Pro "Users have asked for it";
-  node c1: Con "Docs are still thin";
-  edge q1 -&gt; a1;
-  edge a1 -&gt; p1;
-  edge a1 -&gt; c1;
-}
-```
-</code></pre>
-<h2 id="install">Install</h2>
-<p>From the <a href="https://marketplace.visualstudio.com/items?itemName=vithanco.vithanco">Visual Studio Marketplace</a>, or search for <strong>Vithanco</strong> in the Extensions view.</p>
-<h2 id="vgl-files">VGL files</h2>
-<p>Files ending <code>.vgl</code> are recognised as their own language, so a diagram can live beside the code it documents rather than inside a Markdown file.</p>
-<h2 id="self-contained">Self-contained</h2>
-<p>The engine and the layout engine are both bundled into the extension — no CDN, no downloads at render time, and <strong>no per-document "allow content" prompt</strong>, which is the usual friction with diagram extensions in VS Code.</p>
-<p>That also means it works with no network at all, and that your diagrams are never sent anywhere to be rendered.</p>
-<h2 id="diagrams-in-code-review">Diagrams in code review</h2>
-<p>Because the source is a text block, a diagram changes in a pull request the way code does: a readable diff, reviewable line by line, with the rendered result one preview away.</p>
-<h2 id="see-also">See also</h2>
-<ul>
- <li><a href="https://vithanco.com/tools/vgl/">VGL Syntax Guide</a> — the language</li>
- <li><a href="https://vithanco.com/notations/">Notations</a> — what each diagram type is for</li>
- <li><a href="https://vithanco.com/tools/integrations/">All integrations</a></li>
-</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/integrations/obsidian</guid><title>Vithanco for Obsidian</title><description>Render IBIS, Concept Maps, Causal Loop Diagrams and more directly inside your Obsidian notes.</description><link>https://vithanco.com/tools/integrations/obsidian</link><pubDate>Mon, 21 Sep 2026 06:52:13 +0200</pubDate><content:encoded><![CDATA[<p>Write a diagram as text in your note; read it as a picture. A fenced block tagged <code>vgl</code> is replaced with the rendered diagram in reading view.</p>
-<pre><code class="language-markdown">```vgl
-vgraph decision: IBIS "Should we ship the plugin?" {
-  node q1: Question "Should we ship?";
-  node a1: Answer "Yes, soon";
-  node p1: Pro "Users have asked for it";
-  node c1: Con "Docs are still thin";
-  edge q1 -&gt; a1;
-  edge a1 -&gt; p1;
-  edge a1 -&gt; c1;
-}
-```
-</code></pre>
-<h2 id="install">Install</h2>
-<p><strong>Settings → Community Plugins → Browse → Vithanco</strong>, then install and enable.</p>
-<h2 id="getting-started">Getting started</h2>
-<p>The command palette has two entries to save you a trip to the documentation:</p>
-<ul>
- <li><em>Vithanco: Open VGL syntax guide</em></li>
- <li><em>Vithanco: Insert IBIS example</em></li>
-</ul>
-<p>The same links live in the plugin's settings tab, under <strong>Settings → Community Plugins → Vithanco</strong>.</p>
-<h2 id="why-text">Why text</h2>
-<p>The diagram stays plain text inside your note. It diffs, it reviews, it syncs, and it survives every tool you will use after this one — including Vithanco itself. Nothing is stored in a format only one application can read.</p>
-<p>The engine runs inside the plugin as WebAssembly, so nothing is sent anywhere and it works offline. Obsidian's desktop app is required.</p>
-<h2 id="see-also">See also</h2>
-<ul>
- <li><a href="https://vithanco.com/tools/vgl/">VGL Syntax Guide</a> — the language</li>
- <li><a href="https://vithanco.com/notations/">Notations</a> — what each diagram type is for</li>
- <li><a href="https://vithanco.com/tools/integrations/">All integrations</a></li>
-</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vithanco2vgl</guid><title>Converting Old Vithanco Documents to VGL</title><description>A free command line tool that converts documents from the original Vithanco Mac app into VGL text files.</description><link>https://vithanco.com/tools/vithanco2vgl</link><pubDate>Fri, 28 Aug 2026 18:09:19 +0200</pubDate><content:encoded><![CDATA[<p>If you have diagrams from the original Vithanco Mac app — files ending in</p>
-<p><code>.vithanco</code>, <code>.ibisVT</code>, <code>.tocVT</code> or <code>.cmapVT</code> — <strong>vithanco2vgl</strong> turns them into <a href="https://vithanco.com/tools/vgl/">VGL</a>, the text format Vithanco reads today. Your originals are never modified.</p>
-<p><strong><a href="https://vithanco.com/tools/vithanco2vgl.zip">Download vithanco2vgl</a></strong> — 4.5 MB.</p>
-<p>Free, signed and notarised by Apple, so it runs without a security warning. It needs macOS 15 or later, and works on both Apple Silicon and Intel Macs.</p>
-<h2 id="installing">Installing</h2>
-<p>Unzip it. You get a folder holding two items:</p>
-<pre><code>vithanco2vgl/
-    vithanco2vgl                              the tool
-    VithancoDataModel_VithancoDataModel.bundle  the old document format
-</code></pre>
-<p><strong>Keep them together.</strong> The tool reads the old file format out of that bundle and will not start without it. Move the whole folder somewhere sensible and call the tool by its path, or put both items on your <code>PATH</code>.</p>
-<h2 id="converting">Converting</h2>
-<p>Point it at a document to see the VGL:</p>
-<pre><code>vithanco2vgl "Why Vithanco.vithanco"
-</code></pre>
-<p>Point it at a folder to convert everything in it, writing each <code>.vgl</code> next to its original. Add <code>-r</code> to include subfolders:</p>
-<pre><code>vithanco2vgl -r ~/Documents/Diagrams
-</code></pre>
-<p>Other options: <code>-v</code> lists what each conversion had to change, <code>--force</code> overwrites <code>.vgl</code> files that already exist, and <code>--inspect</code> reports what a document contains — its notation, its node types, and how many nodes use each — without converting anything.</p>
-<h2 id="what-comes-across">What comes across</h2>
-<p>Nodes, edges, labels, links, annotations, groups with their folded state and colour, icons, line widths and document metadata all carry over. Positions do not, and do not need to: neither format stores them, because both lay a diagram out from its structure.</p>
-<p>The notation is read out of the document itself rather than guessed from the file extension, so IBIS, Concept Maps, Benefit Breakdown Structures, Decision Trees, Causal Loop Diagrams, Impact Maps and the Theory of Constraints notations all arrive as themselves. Documents saved by very early versions of the app, which recorded no notation identifier at all, are recognised by name.</p>
-<h2 id="what-it-tells-you">What it tells you</h2>
-<p>Two notations are never quite the same, and where the conversion had to make a judgement it says so — in the terminal with <code>-v</code>, and as a comment at the top of the <code>.vgl</code> it writes. A node type with no counterpart today keeps its own definition in a <code>vnotation</code> block rather than being dropped. A necessary condition that the old app drew pointing one way and VGL draws the other is turned round, and counted. Nothing is discarded quietly.</p>
-<p>If you defined your own notation in the old app, it comes across as a</p>
-<p><code>vnotation</code> block with its node types, colours and icons intact, so the diagram still reads the way you drew it.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/Help/index</guid><title>Help and Explanations</title><description></description><link>https://vithanco.com/tools/Help/index</link><pubDate>Fri, 14 Aug 2026 21:11:41 +0200</pubDate><content:encoded><![CDATA[<p>In case of questions please contact <a href="mailto:support@vithanco.com">support@vithanco.com</a></p><p>Furthermore, please look at this site. Many of the concepts are explained here.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/Help/dictionary</guid><title>Dictionary</title><description></description><link>https://vithanco.com/tools/Help/dictionary</link><pubDate>Fri, 14 Aug 2026 21:11:41 +0200</pubDate><content:encoded><![CDATA[<ul><li><strong>Dark Mode:</strong> "Dark Mode" or "Dark Appearance" is a feature introduced with macOS 10.14 Mojave, a bright dark appearance for the whole of macOS. As a result, you can export any diagram in dark or bright mode (except PDF - which only knows bright mode) <figure class="img-std">
+]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/Help/index</guid><title>Help and Explanations</title><description></description><link>https://vithanco.com/tools/Help/index</link><pubDate>Fri, 14 Aug 2026 21:11:41 +0200</pubDate><content:encoded><![CDATA[<p>In case of questions please contact <a href="mailto:support@vithanco.com">support@vithanco.com</a></p><p>Furthermore, please look at this site. Many of the concepts are explained here.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/Help/dictionary</guid><title>Dictionary</title><description></description><link>https://vithanco.com/tools/Help/dictionary</link><pubDate>Fri, 14 Aug 2026 21:11:41 +0200</pubDate><content:encoded><![CDATA[<ul><li><strong>Dark Mode:</strong> "Dark Mode" or "Dark Appearance" is a feature introduced with macOS 10.14 Mojave, a bright dark appearance for the whole of macOS. As a result, you can export any diagram in dark or bright mode (except PDF - which only knows bright mode) <figure class="img-std">
     <img src="https://vithanco.com/tools/Help/dictionary/Project-Model-Current-Reality-Tree-CRT-bright.jpg" alt="A small Current Reality Tree. Left side with normal appearance, and the right side with a dark appearance" onclick="openLightbox(this)" />
     <figcaption>A small Current Reality Tree. Left side with normal appearance, and the right side with a dark appearance</figcaption>
 </figure></li></ul><ul><li><strong>Notation Structure View:</strong> <a id="NotationStructureView"></a>Notation structure views are showing schematically the <a href="https://vithanco.com/notations">Notation</a>. Each node represents a Node Type. The On/Off symbol represents the starting point. Edges going from their point to the Starting Node Types. From there the Edges show suggested predecessors and successors. So if a Concept Node Type has an edge pointing at the Relation Node Type then Concept is a suggested predecessor for a Relation. If the Edge has arrows at both sides is each Node Type a suggested predecessor (and successor) of the other? If there is an Edge that points with both sides to the same Node Type, then the Node Type can be its own predecessor (and successor). <figure class="img-std">

@@ -9,9 +9,9 @@
         <title>Vithanco in Your Editor and Your AI Assistant | Vithanco</title>
         <meta name="twitter:title" content="Vithanco in Your Editor and Your AI Assistant | Vithanco"/>
         <meta property="og:title" content="Vithanco in Your Editor and Your AI Assistant | Vithanco"/>
-        <meta name="description" content="Four ways to use Vithanco diagrams outside the app — Obsidian, VS Code, and two MCP servers for AI assistants."/>
-        <meta name="twitter:description" content="Four ways to use Vithanco diagrams outside the app — Obsidian, VS Code, and two MCP servers for AI assistants."/>
-        <meta property="og:description" content="Four ways to use Vithanco diagrams outside the app — Obsidian, VS Code, and two MCP servers for AI assistants."/>
+        <meta name="description" content="Five ways to use Vithanco diagrams beyond the browser editor — Obsidian, VS Code, and a plugin and two MCP servers for AI assistants."/>
+        <meta name="twitter:description" content="Five ways to use Vithanco diagrams beyond the browser editor — Obsidian, VS Code, and a plugin and two MCP servers for AI assistants."/>
+        <meta property="og:description" content="Five ways to use Vithanco diagrams beyond the browser editor — Obsidian, VS Code, and a plugin and two MCP servers for AI assistants."/>
         <meta name="twitter:card" content="summary"/>
         <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -63,35 +63,33 @@
                 <nav>
                     <ul>
                         <li>
-                            <a href="/services">Services</a></li>
-                        <li>
                             <a href="/methods">Methods</a></li>
                         <li>
                             <a href="/notations">Notations</a></li>
                         <li>
-                            <a href="/editor">Editor</a></li>
+                            <a href="/tools" class="selected">Use Vithanco</a></li>
                         <li>
-                            <a href="/tools" class="selected">Tools</a></li>
+                            <a href="/developers">Developers</a></li>
                         <li>
-                            <a href="/newsletter">Newsletter</a></li></ul></nav></div></header>
+                            <a href="/services">Services</a></li></ul></nav></div></header>
         <div class="item-wrapper">
             <article>
                 <div class="breadcrumbs">                    <a href="/" class="breadcrumb-home">                        <img src="/logo.png" class="breadcrumb-icon"/>
 Home</a>
                     <span class="breadcrumb-separator"> / </span>
-                    <a href="/tools">The best Tools for Structured Visual Thinking</a>
+                    <a href="/tools">Tools for structured visual thinking</a>
                     <span class="breadcrumb-separator"> / </span>
 Vithanco in Your Editor and Your AI Assistant</div>
                 <h1>Vithanco in Your Editor and Your AI Assistant</h1>
                 <div class="reading-time-container">
                     <span class="fa fa-clock-o"></span>
                     <p>Estimated reading time: 2 minutes.</p></div>
-                <div class="content"><p>The Vithanco diagram engine no longer only lives in the Mac app. The same engine — the one that reads VGL, enforces each notation's rules, lays the graph out and draws it — is compiled to WebAssembly and shipped in four other places: two editor extensions, and two servers that let an AI assistant draw diagrams for you.</p>
-<p>They all produce identical diagrams, because they are all the same engine.</p>
+                <div class="content"><p>The engine behind the <a href="/editor/">editor</a> — the one that reads VGL, enforces each notation's rules, lays the graph out and draws it — is compiled to WebAssembly and also ships in five other places: two editor extensions, a plugin that teaches AI assistants the methods, and two servers that let an assistant draw diagrams for you.</p>
+<p>They all produce identical diagrams, because they are all the same engine. And like the editor, each is free.</p>
 <figure class="vgl-render img-std"> 
  <img src="/vgl-generated/vithanco-integrations.svg" alt="A Concept Map of how the Vithanco engine reaches editors and AI assistants" onclick="openLightbox(this)" /> 
  <figcaption>
-  One engine, four surfaces
+  One engine, five surfaces
  </figcaption> 
 </figure> 
 <h2 id="in-your-notes">In your notes</h2>
@@ -105,11 +103,12 @@ Vithanco in Your Editor and Your AI Assistant</div>
 <p><strong>The rules, enforced.</strong> Each notation defines which node types may exist and which edges are legal between them. An invalid diagram is reported, not quietly drawn.</p>
 <p><strong>Nothing leaves your machine.</strong> The engine is embedded in the extension as WebAssembly. No server, no CDN, no network call, no "allow content" prompt — and it works on a plane.</p>
 <h2 id="from-your-ai-assistant">From your AI assistant</h2>
-<p><strong><a href="/tools/integrations/ai-assistants/">AI assistants</a></strong> — an MCP server lets an assistant like Claude draw Vithanco diagrams as part of a conversation. Ask it to map a decision and you get the diagram back as an image, not a description of one.</p>
-<p>It also learns the notation rather than guessing at it, and every diagram comes back with a critique it can act on.</p>
+<p><strong><a href="/tools/integrations/ai-assistants/">AI assistants</a></strong> — ask Claude, Gemini or another assistant to map a decision, and you get the diagram back, not a description of one.</p>
+<p>Assistants that install plugins — Claude Code, Gemini CLI, Codex, Cursor, Copilot — take the <a href="https://github.com/Vithanco/mapping-skills">mapping-skills</a> plugin: skills that teach the methods, and the engine to draw them as SVG on your machine. Those that only take a server use the MCP server, locally or hosted.</p>
+<p>Either way the assistant learns the notation rather than guessing at it, and every diagram comes back with a critique it can act on.</p>
 <h2 id="where-to-go-next">Where to go next</h2>
 <ul>
- <li><strong><a href="/tools/vgl/">VGL Syntax Guide</a></strong> — the language all of these read.</li>
+ <li><strong><a href="/developers/vgl/">VGL Syntax Guide</a></strong> — the language all of these read.</li>
  <li><strong><a href="/notations/">Notations</a></strong> — what each diagram type is for.</li>
  <li><strong><a href="/editor/">The editor</a></strong> — try VGL in the browser, nothing to install.</li>
 </ul></div></article>
@@ -154,7 +153,13 @@ Vithanco in Your Editor and Your AI Assistant</div>
                                 <a href="/tags/mcp">MCP</a></div></li>
                         <li>
                             <div class="tag-preview">
-                                <a href="/tags/ai">AI</a></div></li></ul></div>
+                                <a href="/tags/ai">AI</a></div></li>
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/claude">Claude</a></div></li>
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/gemini">Gemini</a></div></li></ul></div>
                 <div class="newsletter" height="350" width="250">
                     <img src="/socialmedia-icons/SubstackWordmarkSmall.svg" alt="Newsletter Wordmark" width="250"/>
                     <p>See how you can combine your brain power with structured visual and achieve better results.</p>
@@ -187,5 +192,9 @@ Vithanco Home </p>
                                 <img src="/socialmedia-icons/rss.svg" alt="RSS"/>
                             </a>
                         </li>
-                    </ul></nav></div></footer></body>
+                    </ul>
+                    <p>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a> · 
+                        <a href="/tools/tigrinya-keyboard/">Tigrinya keyboard</a>
+                    </p></nav></div></footer></body>
 </html>

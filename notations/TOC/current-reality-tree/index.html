@@ -63,17 +63,15 @@
                 <nav>
                     <ul>
                         <li>
-                            <a href="/services">Services</a></li>
-                        <li>
                             <a href="/methods">Methods</a></li>
                         <li>
                             <a href="/notations" class="selected">Notations</a></li>
                         <li>
-                            <a href="/editor">Editor</a></li>
+                            <a href="/tools">Use Vithanco</a></li>
                         <li>
-                            <a href="/tools">Tools</a></li>
+                            <a href="/developers">Developers</a></li>
                         <li>
-                            <a href="/newsletter">Newsletter</a></li></ul></nav></div></header>
+                            <a href="/services">Services</a></li></ul></nav></div></header>
         <div class="item-wrapper">
             <article>
                 <div class="breadcrumbs">                    <a href="/" class="breadcrumb-home">                        <img src="/logo.png" class="breadcrumb-icon"/>
@@ -149,13 +147,14 @@ The Current Reality Tree (CRT) Notation</div>
 <h2 id="what-vithanco-checks">What Vithanco checks</h2>
 <ul>
  <li>Two nodes are joined at most once in each direction. <a class="see-it-flagged" href="/editor/#vgl=vgraph%20support%3A%20CRT%20%22Slow%20support%22%20%7B%0A%20%20%20%20node%20understaffed%3A%20Changeable%20%22Support%20team%20is%20understaffed%22%3B%0A%20%20%20%20node%20backlog%3A%20IntermediateEffect%20%22Tickets%20pile%20up%22%3B%0A%20%20%20%20node%20waiting%3A%20UndesirableEffect%20%22Customers%20wait%20days%20for%20an%20answer%22%3B%0A%20%20%20%20edge%20understaffed%20-%3E%20backlog%3A%20changeable_causes_intermediate%3B%0A%20%20%20%20edge%20backlog%20-%3E%20waiting%3A%20intermediate_causes_undesirable%3B%0A%20%20%20%20edge%20backlog%20-%3E%20waiting%3A%20intermediate_causes_undesirable%3B%0A%7D" target="_blank" rel="noopener">See it flagged</a></li>
+ <li>A single root cause accounts for at least 70% of the undesirable effects. <a class="see-it-flagged" href="/editor/#vgl=vgraph%20rework%3A%20CRT%20%22Rework%22%20%7B%0A%20%20%20%20node%20vague%3A%20Changeable%20%22Requirements%20are%20vague%22%3B%0A%20%20%20%20node%20rushed%3A%20Changeable%20%22Testing%20is%20rushed%22%3B%0A%20%20%20%20node%20rework%3A%20UndesirableEffect%20%22Features%20are%20reworked%22%3B%0A%20%20%20%20node%20escapes%3A%20UndesirableEffect%20%22Bugs%20reach%20customers%22%3B%0A%20%20%20%20edge%20vague%20-%3E%20rework%3A%20changeable_causes_undesirable%3B%0A%20%20%20%20edge%20rushed%20-%3E%20escapes%3A%20changeable_causes_undesirable%3B%0A%7D" target="_blank" rel="noopener">See it flagged</a></li>
 </ul>
 <p>The checks every notation runs are listed on <a href="/notations/#checks-every-notation-runs">the notations overview</a>.</p>
 <h2 id="try-crt-yourself">Try CRT Yourself</h2>
 <p>Create and visualize your own Current Reality Tree diagram right here in your browser. Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see your diagram:</p>
 <iframe src="/vgraph/index.html?src=/notations/TOC/current-reality-tree/analysis.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive CRT Editor"></iframe>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="/tools/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
+<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
 <h2 id="example">Example</h2>
 <a name="Example"></a>
 <p>In the book <a href="https://www.goodreads.com/book/show/157385.It_s_Not_Luck">It's not Luck</a> Goldratt's hero Alex Rogo is creating a medium-sized Current Reality Tree.</p>
@@ -219,5 +218,9 @@ Vithanco Home </p>
                                 <img src="/socialmedia-icons/rss.svg" alt="RSS"/>
                             </a>
                         </li>
-                    </ul></nav></div></footer></body>
+                    </ul>
+                    <p>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a> · 
+                        <a href="/tools/tigrinya-keyboard/">Tigrinya keyboard</a>
+                    </p></nav></div></footer></body>
 </html>

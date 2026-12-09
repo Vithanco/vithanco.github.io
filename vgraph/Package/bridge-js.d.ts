@@ -65,6 +65,7 @@ export type Exports = {
      * needs first.
      */
     describeNotation(notation: string): string;
+    engineVersion(): string;
     debugGraph(graph: string): string;
     /**
      * Lay out a graph (in-process Graphviz) and return position information as

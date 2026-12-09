@@ -9,9 +9,9 @@
         <title>Vithanco for AI Assistants | Vithanco</title>
         <meta name="twitter:title" content="Vithanco for AI Assistants | Vithanco"/>
         <meta property="og:title" content="Vithanco for AI Assistants | Vithanco"/>
-        <meta name="description" content="An MCP server that lets Claude and other assistants draw Concept Maps, IBIS diagrams, Causal Loop Diagrams and Timelines."/>
-        <meta name="twitter:description" content="An MCP server that lets Claude and other assistants draw Concept Maps, IBIS diagrams, Causal Loop Diagrams and Timelines."/>
-        <meta property="og:description" content="An MCP server that lets Claude and other assistants draw Concept Maps, IBIS diagrams, Causal Loop Diagrams and Timelines."/>
+        <meta name="description" content="A plugin and an MCP server that let Claude and other assistants draw and review IBIS maps, Concept Maps, Timelines and Causal Loop Diagrams."/>
+        <meta name="twitter:description" content="A plugin and an MCP server that let Claude and other assistants draw and review IBIS maps, Concept Maps, Timelines and Causal Loop Diagrams."/>
+        <meta property="og:description" content="A plugin and an MCP server that let Claude and other assistants draw and review IBIS maps, Concept Maps, Timelines and Causal Loop Diagrams."/>
         <meta name="twitter:card" content="summary"/>
         <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -63,32 +63,70 @@
                 <nav>
                     <ul>
                         <li>
-                            <a href="/services">Services</a></li>
-                        <li>
                             <a href="/methods">Methods</a></li>
                         <li>
                             <a href="/notations">Notations</a></li>
                         <li>
-                            <a href="/editor">Editor</a></li>
+                            <a href="/tools" class="selected">Use Vithanco</a></li>
                         <li>
-                            <a href="/tools" class="selected">Tools</a></li>
+                            <a href="/developers">Developers</a></li>
                         <li>
-                            <a href="/newsletter">Newsletter</a></li></ul></nav></div></header>
+                            <a href="/services">Services</a></li></ul></nav></div></header>
         <div class="item-wrapper">
             <article>
                 <div class="breadcrumbs">                    <a href="/" class="breadcrumb-home">                        <img src="/logo.png" class="breadcrumb-icon"/>
 Home</a>
                     <span class="breadcrumb-separator"> / </span>
-                    <a href="/tools">The best Tools for Structured Visual Thinking</a>
+                    <a href="/tools">Tools for structured visual thinking</a>
                     <span class="breadcrumb-separator"> / </span>
 Vithanco for AI Assistants</div>
                 <h1>Vithanco for AI Assistants</h1>
                 <div class="reading-time-container">
                     <span class="fa fa-clock-o"></span>
-                    <p>Estimated reading time: 2 minutes.</p></div>
-                <div class="content"><p>Ask your assistant to map a decision, and get the diagram back as an image — not a description of one, and not a wall of Mermaid that renders into something nobody would call a Concept Map.</p>
-<p>Vithanco ships an <a href="https://modelcontextprotocol.io">MCP</a> server in two forms. Both offer the same tools; they differ only in where the work happens.</p>
-<h2 id="the-tools">The tools</h2>
+                    <p>Estimated reading time: 4 minutes.</p></div>
+                <div class="content"><p>Ask your assistant to map a decision, and get the diagram back — not a description of one, and not a wall of Mermaid that renders into something nobody would call a Concept Map.</p>
+<p>There are two ways to give an assistant Vithanco. A <strong>plugin</strong>, for assistants that install plugins, teaches it the methods and brings the engine along. An <strong>MCP server</strong>, for assistants that only take a server, offers the same engine as tools.</p>
+<h2 id="the-plugin">The plugin</h2>
+<p><a href="https://github.com/Vithanco/mapping-skills">mapping-skills</a> is a set of skills: each one teaches the assistant a method — how to build an IBIS map, review a Concept Map, extend a Timeline — and one more carries the engine itself, which runs on your machine in Node. No server, no network, nothing to configure.</p>
+<p><strong>Claude Code</strong></p>
+<pre><code class="language-text">/plugin marketplace add Vithanco/mapping-skills
+/plugin install vithanco@vithanco
+</code></pre>
+<p><strong>Gemini CLI</strong></p>
+<pre><code class="language-bash">gemini extensions install https://github.com/Vithanco/mapping-skills
+</code></pre>
+<p><strong>Codex, Cursor, GitHub Copilot</strong> and other agents that read <a href="https://agent-plugins.org">Agent Plugins</a>: install</p>
+<p><code>https://github.com/Vithanco/mapping-skills</code> with the agent's plugin command. Any other agent that reads <a href="https://agentskills.io">Agent Skills</a> can use the skills copied into <code>~/.agents/skills</code>. All of them need Node 20 or newer.</p>
+<p>Then just ask. The assistant picks the skill that fits, writes the diagram in <a href="/developers/vgl/">VGL</a>, draws it as SVG, and fixes what the notation's checks find before it shows you the result. The SVG carries its VGL, so it opens again, editable, in the <a href="/editor/">editor</a>.</p>
+<table>
+ <thead>
+  <tr>
+   <th>Skill</th>
+   <th>Does</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td><code>ibis</code>, <code>change-ibis</code>, <code>ibis-review</code></td>
+   <td>Create, change and review IBIS maps</td>
+  </tr>
+  <tr>
+   <td><code>concept-map</code>, <code>add-to-concept-map</code>, <code>concept-map-review</code></td>
+   <td>The same for Concept Maps</td>
+  </tr>
+  <tr>
+   <td><code>timeline</code>, <code>add-to-timeline</code>, <code>timeline-review</code></td>
+   <td>The same for Timelines</td>
+  </tr>
+  <tr>
+   <td><code>vgraph</code></td>
+   <td>Draws any notation and runs its checks; the others use it</td>
+  </tr>
+ </tbody>
+</table>
+<p>Most notations have no skill yet. A skill is mostly a clear description of how a method works, so if you know one well, you can <a href="https://github.com/Vithanco/mapping-skills#contributing">write one</a>.</p>
+<h2 id="the-mcp-server">The MCP server</h2>
+<p>For assistants that cannot install plugins: Claude in the browser, ChatGPT connectors, and anything else that takes a server and nothing more. Its tools return each diagram as an image.</p>
 <ul>
  <li><strong><code>create_concept_map</code></strong> — define a domain's vocabulary as falsifiable propositions.</li>
  <li><strong><code>create_ibis</code></strong> — map a decision as questions, answers, pros and cons.</li>
@@ -96,12 +134,8 @@ Vithanco for AI Assistants</div>
  <li><strong><code>create_timeline</code></strong> — events over time, optionally across several tracks.</li>
  <li><strong><code>describe_notation</code></strong> — hands the assistant a notation's own documentation.</li>
 </ul>
-<h2 id="what-makes-it-more-than-a-renderer">What makes it more than a renderer</h2>
-<p><strong>The assistant learns the notation.</strong> Rather than hoping a model already knows what separates a good Concept Map from a box-and-arrow sketch,</p>
-<p><code>describe_notation</code> gives it the notation's own definition: the node types, the legal edges, and the conventions that make a diagram readable.</p>
-<p><strong>Every diagram comes back with a critique.</strong> Alongside the image, each render returns a quality report — concepts left unconnected, a relation-to-concept ratio that suggests a thin map, propositions that do not read as sentences, edges the notation does not allow. A capable assistant reads that and improves the diagram before showing it to you.</p>
-<p>That feedback loop is the point. You are not asking a model to draw; you are asking it to think in a notation, and giving it the means to check its work.</p>
-<h2 id="local">Local</h2>
+<p>It comes in two forms with the same tools; they differ only in where the work happens.</p>
+<h3 id="local">Local</h3>
 <p><code>@vithanco/vgraph-mcp</code> runs the engine on your own machine as WebAssembly. Nothing is sent anywhere, there is no service to be down, and a diagram renders in milliseconds rather than a network round trip.</p>
 <pre><code class="language-json">{
   "mcpServers": {
@@ -109,22 +143,29 @@ Vithanco for AI Assistants</div>
   }
 }
 </code></pre>
-<p>Use this wherever your assistant can run a command — Claude Code, Claude Desktop, Cursor, and most editor-based assistants.</p>
-<h2 id="hosted">Hosted</h2>
-<p>The same tools behind a URL, for clients that cannot run a local command: Claude in the browser, ChatGPT connectors, and anything else that takes a server address and nothing more.</p>
+<h3 id="hosted">Hosted</h3>
+<p>The same tools behind a URL, for clients that cannot run a local command.</p>
 <pre><code class="language-json">{
   "mcpServers": {
     "vgraph": { "url": "https://mcp.vithanco.com/mcp" }
   }
 }
 </code></pre>
-<h2 id="which-one">Which one</h2>
-<p>If you have a terminal, take the local one — it is faster, private, and depends on nothing but your own machine. If you are configuring an assistant that only accepts a URL, take the hosted one.</p>
 <p>Both are listed in the <a href="https://registry.modelcontextprotocol.io">MCP Registry</a> as</p>
 <p><code>com.vithanco/vgraph-mcp</code>.</p>
+<h2 id="what-makes-it-more-than-a-renderer">What makes it more than a renderer</h2>
+<p><strong>The assistant learns the notation.</strong> Rather than hoping a model already knows what separates a good Concept Map from a box-and-arrow sketch, it gets the notation's own definition: the node types, the legal edges, and the conventions that make a diagram readable. The plugin's skills add the method: which question comes first, when an argument deserves its own sub-question, what a review looks for.</p>
+<p><strong>Every diagram comes back with a critique.</strong> Each render returns a quality report — concepts left unconnected, a relation-to-concept ratio that suggests a thin map, propositions that do not read as sentences, edges the notation does not allow. A capable assistant reads that and improves the diagram before showing it to you.</p>
+<p>That feedback loop is the point. You are not asking a model to draw; you are asking it to think in a notation, and giving it the means to check its work.</p>
+<h2 id="which-one">Which one</h2>
+<ul>
+ <li><strong>Your assistant installs plugins</strong> — Claude Code, Gemini CLI, Codex, Cursor, Copilot: take the plugin. You get an SVG you can edit, and skills that know the method.</li>
+ <li><strong>It runs commands, but has no plugins:</strong> the local MCP server.</li>
+ <li><strong>It only takes a URL:</strong> the hosted MCP server.</li>
+</ul>
 <h2 id="see-also">See also</h2>
 <ul>
- <li><a href="/tools/vgl/">VGL Syntax Guide</a> — the language the assistant writes</li>
+ <li><a href="/developers/vgl/">VGL Syntax Guide</a> — the language the assistant writes</li>
  <li><a href="/notations/">Notations</a> — what each diagram type is for</li>
  <li><a href="/tools/integrations/">All integrations</a></li>
 </ul></div></article>
@@ -147,7 +188,10 @@ Vithanco for AI Assistants</div>
                                 <a href="/tags/ai">AI</a></div></li>
                         <li>
                             <div class="tag-preview">
-                                <a href="/tags/claude">Claude</a></div></li></ul></div>
+                                <a href="/tags/claude">Claude</a></div></li>
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/gemini">Gemini</a></div></li></ul></div>
                 <div class="newsletter" height="350" width="250">
                     <img src="/socialmedia-icons/SubstackWordmarkSmall.svg" alt="Newsletter Wordmark" width="250"/>
                     <p>See how you can combine your brain power with structured visual and achieve better results.</p>
@@ -180,5 +224,9 @@ Vithanco Home </p>
                                 <img src="/socialmedia-icons/rss.svg" alt="RSS"/>
                             </a>
                         </li>
-                    </ul></nav></div></footer></body>
+                    </ul>
+                    <p>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a> · 
+                        <a href="/tools/tigrinya-keyboard/">Tigrinya keyboard</a>
+                    </p></nav></div></footer></body>
 </html>

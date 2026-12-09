@@ -63,17 +63,15 @@
                 <nav>
                     <ul>
                         <li>
-                            <a href="/services">Services</a></li>
-                        <li>
                             <a href="/methods">Methods</a></li>
                         <li>
                             <a href="/notations" class="selected">Notations</a></li>
                         <li>
-                            <a href="/editor">Editor</a></li>
+                            <a href="/tools">Use Vithanco</a></li>
                         <li>
-                            <a href="/tools">Tools</a></li>
+                            <a href="/developers">Developers</a></li>
                         <li>
-                            <a href="/newsletter">Newsletter</a></li></ul></nav></div></header>
+                            <a href="/services">Services</a></li></ul></nav></div></header>
         <div class="item-wrapper">
             <article>
                 <div class="breadcrumbs">                    <a href="/" class="breadcrumb-home">                        <img src="/logo.png" class="breadcrumb-icon"/>
@@ -215,7 +213,7 @@ The Arithmetic Notation</div>
 </table>
 <p>An operator accepts <strong>at most one</strong> first operand and one second operand, and produces <strong>at most one</strong> result. Nothing bounds what arrives at an Equals node, and nothing is required: an incomplete puzzle is the normal mid-play state, and several results meeting at one Equals is precisely what the node is for.</p>
 <h3 id="naming-the-operand-edges">Naming the Operand Edges</h3>
-<p>Everywhere else in <a href="/tools/vgl">VGL</a> you can usually leave the edge type out and let it be inferred from the node types at each end. Arithmetic is the exception on the operand side: <code>Number → Plus</code> matches <em>two</em> edge types, so VGL cannot tell a first operand from a second one.</p>
+<p>Everywhere else in <a href="/developers/vgl">VGL</a> you can usually leave the edge type out and let it be inferred from the node types at each end. Arithmetic is the exception on the operand side: <code>Number → Plus</code> matches <em>two</em> edge types, so VGL cannot tell a first operand from a second one.</p>
 <pre><code>edge two -&gt; plusOp;                       // ambiguous — rejected
 edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
 </code></pre>
@@ -277,7 +275,7 @@ edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
 <h2 id="try-it-yourself">Try it Yourself</h2>
 <p>Edit the VGL below and click "Render". Try changing an expected answer to see a green node turn red, or delete an operand edge to watch the node go neutral:</p>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="/tools/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p></div></article>
+<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p></div></article>
             <aside class="side-content">
                 <div class="relationships-section"></div>
                 <div class="preview__article-details">
@@ -321,5 +319,9 @@ Vithanco Home </p>
                                 <img src="/socialmedia-icons/rss.svg" alt="RSS"/>
                             </a>
                         </li>
-                    </ul></nav></div></footer></body>
+                    </ul>
+                    <p>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a> · 
+                        <a href="/tools/tigrinya-keyboard/">Tigrinya keyboard</a>
+                    </p></nav></div></footer></body>
 </html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta property="og:site_name" content="Vithanco"/>
+        <link rel="canonical" href="https://vithanco.com/developers/embed"/>
+        <meta name="twitter:url" content="https://vithanco.com/developers/embed"/>
+        <meta property="og:url" content="https://vithanco.com/developers/embed"/>
+        <title>Embed Vithanco Diagrams in a Web Page | Vithanco</title>
+        <meta name="twitter:title" content="Embed Vithanco Diagrams in a Web Page | Vithanco"/>
+        <meta property="og:title" content="Embed Vithanco Diagrams in a Web Page | Vithanco"/>
+        <meta name="description" content="Render VGL in any web page with one script tag, or call the engine from JavaScript with the @vithanco/vgraph package."/>
+        <meta name="twitter:description" content="Render VGL in any web page with one script tag, or call the engine from JavaScript with the @vithanco/vgraph package."/>
+        <meta property="og:description" content="Render VGL in any web page with one script tag, or call the engine from JavaScript with the @vithanco/vgraph package."/>
+        <meta name="twitter:card" content="summary"/>
+        <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link rel="shortcut icon" href="/images/favicon.png" type="image/png"/>
+        <link rel="alternate" href="/feed.rss" type="application/rss+xml" title="Subscribe to Vithanco"/>
+        <meta name="twitter:image" content="https://vithanco.com/logo.png"/>
+        <meta property="og:image" content="https://vithanco.com/logo.png"/>
+        <style>    #lightbox {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0,0,0,0.9);
+        justify-content: center;
+        align-items: center;
+    }
+    #lightbox img {
+        max-width: 90%;
+        max-height: 90%;
+        border-radius: 5px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }</style>
+        <script>    function openLightbox(img) {
+        var lightbox = document.getElementById('lightbox');
+        if (!lightbox) {
+            lightbox = document.createElement('div');
+            lightbox.id = 'lightbox';
+            lightbox.onclick = function() { lightbox.style.display = 'none'; };
+            document.body.appendChild(lightbox);
+        }
+        lightbox.innerHTML = '';
+        var newImg = document.createElement('img');
+        newImg.src = img.src;
+        lightbox.appendChild(newImg);
+        lightbox.style.display = 'flex';
+    }</script>
+        <script>    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('phc_5Cyj6ACFJq02Ews6GFYzP8ONYXNXoHcmY1k21kacuam',{api_host:'https://eu.posthog.com'})</script>
+    </head>
+    <body class="item-page">
+        <header>
+            <div class="header-wrapper">
+                <a href="/" class="site-name">
+                    <img src="/logo.png" height="20" width="20"/>
+                    <p>Vithanco</p></a>
+                <nav>
+                    <ul>
+                        <li>
+                            <a href="/methods">Methods</a></li>
+                        <li>
+                            <a href="/notations">Notations</a></li>
+                        <li>
+                            <a href="/tools">Use Vithanco</a></li>
+                        <li>
+                            <a href="/developers" class="selected">Developers</a></li>
+                        <li>
+                            <a href="/services">Services</a></li></ul></nav></div></header>
+        <div class="item-wrapper">
+            <article>
+                <div class="breadcrumbs">                    <a href="/" class="breadcrumb-home">                        <img src="/logo.png" class="breadcrumb-icon"/>
+Home</a>
+                    <span class="breadcrumb-separator"> / </span>
+                    <a href="/developers">Build on the Vithanco Engine</a>
+                    <span class="breadcrumb-separator"> / </span>
+Embed Vithanco Diagrams in a Web Page</div>
+                <h1>Embed Vithanco Diagrams in a Web Page</h1>
+                <div class="reading-time-container">
+                    <span class="fa fa-clock-o"></span>
+                    <p>Estimated reading time: 2 minutes.</p></div>
+                <div class="content"><p>The engine is published to npm as <a href="https://www.npmjs.com/package/@vithanco/vgraph"><code>@vithanco/vgraph</code></a>. It runs entirely in the browser as WebAssembly, Graphviz layout included, so nothing is sent to a server.</p>
+<h2 id="one-script-tag">One script tag</h2>
+<p>Load <code>embed.js</code> once, and every <code>&lt;pre class="vgl"&gt;</code> on the page becomes a diagram:</p>
+<pre><code class="language-html">&lt;script type="module" src="https://cdn.jsdelivr.net/npm/@vithanco/vgraph@1/Package/embed.js"&gt;&lt;/script&gt;
+
+&lt;pre class="vgl"&gt;vgraph decision: IBIS "Should we ship?" {
+  node q1: Question "Should we ship?";
+  node a1: Answer "Yes, soon";
+  node p1: Pro "Users have asked for it";
+  edge q1 -&gt; a1;
+  edge a1 -&gt; p1;
+}&lt;/pre&gt;
+</code></pre>
+<p>This is that snippet, running on this page:</p>
+<pre class="vgl">vgraph decision: IBIS "Should we ship?" {
+  node q1: Question "Should we ship?";
+  node a1: Answer "Yes, soon";
+  node p1: Pro "Users have asked for it";
+  edge q1 -&gt; a1;
+  edge a1 -&gt; p1;
+}</pre>
+<script type="module" src="/vgraph/Package/embed.js"></script>
+<p>It also renders <code>&lt;code class="language-vgl"&gt;</code> blocks, which is what most Markdown renderers make of a code fence marked <code>vgl</code>, and the element <code>&lt;vgl-diagram&gt;</code>. The attribute <code>data-theme="light"</code> or <code>"dark"</code> pins a diagram's theme; otherwise it follows the reader's. Loading <code>embed.js?fonts=none</code> skips the Google Fonts request.</p>
+<h2 id="from-javascript">From JavaScript</h2>
+<pre><code class="language-bash">npm install @vithanco/vgraph @bjorn3/browser_wasi_shim
+</code></pre>
+<pre><code class="language-js">import VGraphLib from '@vithanco/vgraph';
+
+const vgraph = await new VGraphLib().init();
+const svg = vgraph.render(vglText);   // throws on a parse or render error
+vgraph.engineVersion();               // "1.3.0"
+</code></pre>
+<p>The WASI shim is a peer dependency: the engine's glue imports it, so a page without a bundler needs an import map for it, as the README shows. <code>render</code> returns SVG; <code>toDot</code> and <code>exportVGL</code> give Graphviz DOT and canonical VGL. The package's <a href="https://www.npmjs.com/package/@vithanco/vgraph">README</a> has the whole API, and <code>vgraph.d.ts</code> its types.</p>
+<h2 id="the-editor">The editor</h2>
+<p>The package also holds the editor this site runs at <a href="/editor/">/editor/</a>: <code>index.html</code> beside the engine. Serve the package's folder and you have the editor on your own site, <code>?src=</code> and <code>?vgl=</code> included.</p>
+<h2 id="versions">Versions</h2>
+<p>In a CDN address, <code>@1</code> follows the newest 1.x release. Pin an exact version, such as <code>@1.3.0</code>, if a diagram must never change under you. Calling <code>engineVersion()</code> tells you which engine a page loaded, which is the first thing to know when a diagram looks wrong.</p></div></article>
+            <aside class="side-content">
+                <div class="relationships-section"></div>
+                <div class="preview__article-details">
+                    <p class="tag-list-title">Tagged with:</p>
+                    <ul class="preview__article-tags">
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/developers">Developers</a></div></li>
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/vgl">VGL</a></div></li>
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/javascript">JavaScript</a></div></li>
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/npm">npm</a></div></li></ul></div>
+                <div class="newsletter" height="350" width="250">
+                    <img src="/socialmedia-icons/SubstackWordmarkSmall.svg" alt="Newsletter Wordmark" width="250"/>
+                    <p>See how you can combine your brain power with structured visual and achieve better results.</p>
+                    <a href="https://newsletter.vithanco.com">Subscribe to my newsletter</a></div>
+                <div></div></aside></div>
+        <footer>
+            <div>
+                <p class="footer-title">                    <img src="/logo.png" width="16px" class="content_logo"/>
+Vithanco Home </p>
+                <nav>
+                    <p>Dr. Ing. Klaus Kneupner, MBA</p>
+                    <ul>
+                        <li>
+                            <a href="https://linkedIn.com/in/Kneupner">
+                                <img src="/socialmedia-icons/linkedin.svg" alt="LinkedIn"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://bsky.app/profile/vithanco.bsky.social">
+                                <img src="/socialmedia-icons/bluesky.svg" alt="Bluesky"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://mastodon.social/@vithanco">
+                                <img src="/socialmedia-icons/mastodon.svg" alt="Mastodon"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/feed.rss">
+                                <img src="/socialmedia-icons/rss.svg" alt="RSS"/>
+                            </a>
+                        </li>
+                    </ul>
+                    <p>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a> · 
+                        <a href="/tools/tigrinya-keyboard/">Tigrinya keyboard</a>
+                    </p></nav></div></footer></body>
+</html>
