@@ -83,7 +83,7 @@ VGL Guide — Concept Map</div>
                 <h1>VGL Guide — Concept Map</h1>
                 <div class="reading-time-container">
                     <span class="fa fa-clock-o"></span>
-                    <p>Estimated reading time: 1 minutes.</p></div>
+                    <p>Estimated reading time: 2 minutes.</p></div>
                 <div class="content"><h1 id="concept-map">Concept Map</h1>
 <p>Domain vocabulary as falsifiable propositions. The title is a <strong>Guiding Question</strong> that decides what belongs on the map, and every</p>
 <p><code>Concept → Relation → Concept</code> chain must read as a falsifiable sentence.</p>
@@ -106,10 +106,12 @@ VGL Guide — Concept Map</div>
     node subject: Concept "Subject";
     node practice: EmphasizedConcept "Practice";
     node understanding: Concept "Understanding";
+    node resources: Concept "Resources";
 
     node learns: Relation "learns";
     node requires: Relation "requires";
     node leads_to: Relation "leads to";
+    node uses: Relation "uses";
 
     edge student -&gt; learns;
     edge learns -&gt; subject;
@@ -117,6 +119,8 @@ VGL Guide — Concept Map</div>
     edge requires -&gt; practice;
     edge practice -&gt; leads_to;
     edge leads_to -&gt; understanding;
+    edge subject -&gt; uses;
+    edge uses -&gt; resources;
 }
 </code></pre>
 <p>Relationships are nodes rather than edge labels, which is what makes the propositions readable: "Student learns Subject", "Subject requires Practice". Never leave a concept unconnected. Reuse a single <code>Relation</code> node when several concepts share it ("Dog is a Mammal", "Cat is a Mammal") — but note that a relation with <strong>both</strong> multiple inbound and multiple outbound edges asserts every combination: all n × m propositions must be valid. If any is circular or meaningless, split the relation.</p>

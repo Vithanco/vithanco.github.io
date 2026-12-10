@@ -241,17 +241,29 @@ VGL Guide — Notations</div>
 <p><code>backgroundColor: chartreuse3</code>, <code>isFolded: maybe</code>), which is drawn as if it were not there, and an attribute <a href="/developers/vgl/concepts/#attributes">given twice</a>.</p>
 <h3 id="extensions">Extensions</h3>
 <p>Extensions add cross-cutting node types to any notation, listed after it and comma-separated:</p>
-<pre><code class="language-vgl">vgraph myGraph: ConceptMap, Annotation "My Diagram" { ... }
+<pre><code class="language-vgl fragment">vgraph myGraph: ConceptMap, Annotation "My Diagram" { ... }
 </code></pre>
 <p><strong>Annotation</strong> is the available extension: it adds two node types, <code>Annotation</code> for notes and clarifications and <code>Warning</code> for caveats, that can be connected <em>from</em> any node in the notation. Edge types to them are inferred, so these edges need no explicit type.</p>
 <pre><code class="language-vgl">vgraph productMap: ConceptMap, Annotation "Product Strategy" {
     node c1: Concept "Customer Need"
     node r1: Relation "drives"
     node c2: Concept "Feature"
+    node r2: Relation "is delivered by"
+    node c3: Concept "Release"
+    node r3: Relation "is measured by"
+    node c4: Concept "Adoption"
+    node r4: Relation "is limited by"
+    node c5: Concept "Team Capacity"
     node a1: Annotation "Validated in user research"
     node w1: Warning "Depends on a vendor contract"
     edge c1 -&gt; r1
     edge r1 -&gt; c2
+    edge c2 -&gt; r2
+    edge r2 -&gt; c3
+    edge c3 -&gt; r3
+    edge r3 -&gt; c4
+    edge c2 -&gt; r4
+    edge r4 -&gt; c5
     edge c1 -&gt; a1
     edge c2 -&gt; w1
 }
