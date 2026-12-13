@@ -9,9 +9,9 @@
         <title>The Benefit Breakdown Structure (BBS) Notation | Vithanco</title>
         <meta name="twitter:title" content="The Benefit Breakdown Structure (BBS) Notation | Vithanco"/>
         <meta property="og:title" content="The Benefit Breakdown Structure (BBS) Notation | Vithanco"/>
-        <meta name="description" content="The Benefit Breakdown Structure (BBS) notation helps you visually plan project execution backwards from strategic intent to enablers."/>
-        <meta name="twitter:description" content="The Benefit Breakdown Structure (BBS) notation helps you visually plan project execution backwards from strategic intent to enablers."/>
-        <meta property="og:description" content="The Benefit Breakdown Structure (BBS) notation helps you visually plan project execution backwards from strategic intent to enablers."/>
+        <meta name="description" content="The Benefit Breakdown Structure (BBS) notation draws the plan at the heart of a business case, from the investment objectives back to the enablers a project delivers."/>
+        <meta name="twitter:description" content="The Benefit Breakdown Structure (BBS) notation draws the plan at the heart of a business case, from the investment objectives back to the enablers a project delivers."/>
+        <meta property="og:description" content="The Benefit Breakdown Structure (BBS) notation draws the plan at the heart of a business case, from the investment objectives back to the enablers a project delivers."/>
         <meta name="twitter:card" content="summary"/>
         <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -83,8 +83,9 @@ The Benefit Breakdown Structure (BBS) Notation</div>
                 <h1>The Benefit Breakdown Structure (BBS) Notation</h1>
                 <div class="reading-time-container">
                     <span class="fa fa-clock-o"></span>
-                    <p>Estimated reading time: 4 minutes.</p></div>
+                    <p>Estimated reading time: 5 minutes.</p></div>
                 <div class="content"><h2 id="why-use-the-bbs-notation">Why use the BBS Notation?</h2>
+<p>A Benefit Breakdown Structure is the plan at the heart of a business case: it shows how an investment turns into the benefits it promises.</p>
 <p>Benefit Breakdown Structure diagrams are useful to plan and execute projects. A BBS diagram follows the <a href="https://www.franklincovey.com/courses/the-7-habits/habit-2/">Start with the end in mind idea:</a> We should start by analysing the intended benefits and then simply plan backwards:</p>
 <ol>
  <li>What is the strategic intent or investment objective? Why are we looking at planning a project? This should be a linkage to the overall company strategy. I am particularly fond of the idea of calling a project an investment.</li>
@@ -145,7 +146,46 @@ The Benefit Breakdown Structure (BBS) Notation</div>
   </tr>
  </tbody>
 </table>
-<p>BBS uses <a href="/tools/Help/Expert_Concepts/diagram-logic/index.html">Necessary Condition Logic</a>.</p>
+<p>Every edge points toward the Investment Objectives: one level up, or within a level, where the second needs the first.</p>
+<table>
+ <thead>
+  <tr>
+   <th>From → To</th>
+   <th>Meaning</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td>Benefit → InvestmentObjective</td>
+   <td>This Benefit is necessary for the Investment Objective. Read: 'In order to achieve the Investment Objective, we must have this Benefit.'</td>
+  </tr>
+  <tr>
+   <td>BusinessChange → Benefit</td>
+   <td>This Business Change realises the Benefit. Read: 'In order to have the Benefit, we must make this Business Change.'</td>
+  </tr>
+  <tr>
+   <td>Enabler → BusinessChange</td>
+   <td>This Enabler makes the Business Change possible. Read: 'In order to make the Business Change, we must have this Enabler.'</td>
+  </tr>
+  <tr>
+   <td>InvestmentObjective → InvestmentObjective</td>
+   <td>One Investment Objective is necessary for another. Read: 'In order to achieve the second, we must achieve the first.'</td>
+  </tr>
+  <tr>
+   <td>Benefit → Benefit</td>
+   <td>One Benefit is necessary for another. Read: 'In order to have the second, we must have the first.'</td>
+  </tr>
+  <tr>
+   <td>BusinessChange → BusinessChange</td>
+   <td>One Business Change is necessary for another. Read: 'In order to make the second, we must make the first.'</td>
+  </tr>
+  <tr>
+   <td>Enabler → Enabler</td>
+   <td>One Enabler is necessary for another. Read: 'In order to have the second, we must have the first.'</td>
+  </tr>
+ </tbody>
+</table>
+<p>BBS uses <a href="/tools/Help/Expert_Concepts/diagram-logic/index.html">Necessary Condition Logic</a>: a node needs everything that points to it.</p>
 <h2 id="what-vithanco-checks">What Vithanco checks</h2>
 <ul>
  <li>Two nodes are joined at most once in each direction. <a class="see-it-flagged" href="/editor/#vgl=vgraph%20support%3A%20BBS%20%22Support%22%20%7B%0A%20%20%20%20node%20goal%3A%20InvestmentObjective%20%22Answer%20every%20customer%20within%20a%20day%22%3B%0A%20%20%20%20node%20faster%3A%20Benefit%20%22Faster%20replies%22%3B%0A%20%20%20%20edge%20faster%20-%3E%20goal%3A%20requires_benefit%3B%0A%20%20%20%20edge%20faster%20-%3E%20goal%3A%20requires_benefit%3B%0A%7D" target="_blank" rel="noopener">See it flagged</a></li>
@@ -153,7 +193,7 @@ The Benefit Breakdown Structure (BBS) Notation</div>
 <p>The checks every notation runs are listed on <a href="/notations/#checks-every-notation-runs">the notations overview</a>.</p>
 <h2 id="try-bbs-yourself">Try BBS Yourself</h2>
 <p>Create and visualize your own Benefit Breakdown Structure diagram right here in your browser. Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see your diagram:</p>
-<iframe src="/vgraph/index.html?src=/notations/Change/benefit-breakdown-structure/project.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive BBS Editor"></iframe>
+<iframe src="/vgraph/index.html?src=/notations/Change/benefit-breakdown-structure/customer-satisfaction.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive BBS Editor"></iframe>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
 <p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
 <h2 id="further-information">Further Information</h2>
@@ -167,7 +207,7 @@ The Benefit Breakdown Structure (BBS) Notation</div>
                         <p class="aside-title">Used by Methods:</p>
                         <ul class="related-items">
                             <li>
-                                <a href="/methods/BenefitMapping">Benefit Mapping: A Comprehensive Introduction</a></li></ul></div>
+                                <a href="/methods/BenefitMapping">Benefit Mapping: Plan a Change with the End in Mind</a></li></ul></div>
 
 </div>
                 <div class="preview__article-details">

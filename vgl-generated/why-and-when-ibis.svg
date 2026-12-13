@@ -45,65 +45,85 @@ svg:has(.vgraph-node:hover, .vgraph-edge:hover, .loop-indicator:hover) .vgraph-e
 .vgraph-edge:hover { filter: drop-shadow(0 0 9px rgba(59,130,246,0.95)); }
 .vgraph-edge:hover path { stroke: #3b82f6; stroke-width: 4; }
 .vgraph-edge:hover polygon, .vgraph-edge:hover ellipse, .vgraph-edge:hover circle { fill: #3b82f6; stroke: #3b82f6; }
+.vgraph-edge:hover text { fill: #3b82f6; }
 .vgraph-group:hover > rect { filter: drop-shadow(0 0 8px rgba(59,130,246,0.85)); stroke: #3b82f6; }
 .vgraph-url-badge { cursor: pointer; }
 .vgraph-url-badge:hover { opacity: 0.75; }</style><defs><symbol id="icon-answer" viewBox="0 0 24 24"><path d="M13.45 17.28C13.82 17.64 14 18.09 14 18.62C14 19.15 13.82 19.6 13.45 19.96C13.08 20.32 12.6 20.5 12 20.5C11.4 20.5 10.92 20.32 10.55 19.96C10.18 19.6 10 19.15 10 18.62C10 18.09 10.18 17.64 10.55 17.28C10.92 16.92 11.4 16.74 12 16.74C12.6 16.74 13.08 16.92 13.45 17.28ZM13.37 14.88L10.63 14.88L10.24 3.5L13.74 3.5Z"/></symbol><symbol id="icon-con" viewBox="0 0 24 24"><path d="M20 13.6L4 13.6L4 10.4L20 10.4Z"/></symbol><symbol id="icon-pro" viewBox="0 0 24 24"><path d="M13.6 10.4L20 10.4L20 13.6L13.6 13.6L13.6 20L10.4 20L10.4 13.6L4 13.6L4 10.4L10.4 10.4L10.4 4L13.6 4Z"/></symbol><symbol id="icon-question" viewBox="0 0 24 24"><path d="M11.94 17.33C12.3 17.69 12.49 18.13 12.49 18.65C12.49 19.17 12.3 19.61 11.94 19.97C11.58 20.32 11.1 20.5 10.52 20.5C9.93 20.5 9.46 20.32 9.1 19.97C8.73 19.61 8.55 19.17 8.55 18.65C8.55 18.13 8.73 17.69 9.1 17.33C9.46 16.98 9.93 16.8 10.52 16.8C11.1 16.8 11.58 16.98 11.94 17.33ZM14.87 4.08C15.7 4.47 16.35 5.03 16.81 5.78C17.28 6.52 17.51 7.42 17.51 8.48C17.51 9.55 17.28 10.45 16.81 11.17C16.35 11.89 15.7 12.42 14.87 12.77C14.04 13.12 13.09 13.3 12.01 13.32L11.92 15.02L9.1 15.02L9 11.21L10.14 11.21C10.74 11.21 11.3 11.17 11.82 11.09C12.34 11.01 12.8 10.87 13.19 10.68C13.57 10.49 13.88 10.22 14.1 9.85C14.32 9.49 14.43 9.03 14.43 8.48C14.43 7.99 14.33 7.57 14.12 7.22C13.92 6.87 13.63 6.61 13.27 6.42C12.91 6.23 12.48 6.13 11.99 6.13C11.48 6.13 11.04 6.23 10.67 6.43C10.3 6.62 10.02 6.9 9.82 7.23C9.62 7.57 9.52 7.98 9.52 8.46L6.49 8.46C6.49 7.51 6.7 6.66 7.13 5.92C7.55 5.18 8.19 4.59 9.02 4.15C9.86 3.72 10.87 3.5 12.04 3.5C13.1 3.5 14.04 3.69 14.87 4.08Z"/></symbol><symbol id="vithanco-watermark" viewBox="0 0 162.12 162.0"><path d="M 121.68 34.67 L 94.40 81.89 L 81.07 104.96 L 101.28 139.95 L 114.61 116.88 L 162.12 34.67 Z" fill="#c8c4bc"/><path d="M 81.07 58.81 L 95.01 34.67 L 121.68 34.67 L 141.72 0 L 115.05 0 L 47.07 0 L 20.40 0 L 40.44 34.67 L 67.11 34.67 Z" fill="#c8c4bc"/><path d="M 40.44 34.67 L 0 34.67 L 47.51 116.88 L 60.84 139.96 L 81.07 104.96 L 67.73 81.89 Z" fill="#c8c4bc"/><text x="9.13" y="158.59" font-family="Arial" font-size="18.67" fill="#c8c4bc">VITHANCO.COM</text></symbol></defs><style>svg:has(#node-qWhen:hover) #edge-100002,svg:has(#node-qWhen:hover) #edge-100003,svg:has(#node-qWhen:hover) #node-aThink,svg:has(#node-qWhen:hover) #node-aShared{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-qWhen:hover) #edge-100002 path,svg:has(#node-qWhen:hover) #edge-100003 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-qWhen:hover) #edge-100002 polygon,svg:has(#node-qWhen:hover) #edge-100002 ellipse,svg:has(#node-qWhen:hover) #edge-100002 circle,svg:has(#node-qWhen:hover) #edge-100003 polygon,svg:has(#node-qWhen:hover) #edge-100003 ellipse,svg:has(#node-qWhen:hover) #edge-100003 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-qWhen:hover) #edge-100002 text,svg:has(#node-qWhen:hover) #edge-100003 text{fill:#3b82f6;}
 svg:has(#node-aThink:hover) #edge-100002,svg:has(#node-aThink:hover) #edge-100004,svg:has(#node-aThink:hover) #edge-100005,svg:has(#node-aThink:hover) #node-qWhen,svg:has(#node-aThink:hover) #node-conThink,svg:has(#node-aThink:hover) #node-proThink{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-aThink:hover) #edge-100002 path,svg:has(#node-aThink:hover) #edge-100004 path,svg:has(#node-aThink:hover) #edge-100005 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-aThink:hover) #edge-100002 polygon,svg:has(#node-aThink:hover) #edge-100002 ellipse,svg:has(#node-aThink:hover) #edge-100002 circle,svg:has(#node-aThink:hover) #edge-100004 polygon,svg:has(#node-aThink:hover) #edge-100004 ellipse,svg:has(#node-aThink:hover) #edge-100004 circle,svg:has(#node-aThink:hover) #edge-100005 polygon,svg:has(#node-aThink:hover) #edge-100005 ellipse,svg:has(#node-aThink:hover) #edge-100005 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-aThink:hover) #edge-100002 text,svg:has(#node-aThink:hover) #edge-100004 text,svg:has(#node-aThink:hover) #edge-100005 text{fill:#3b82f6;}
 svg:has(#node-aShared:hover) #edge-100003,svg:has(#node-aShared:hover) #edge-100009,svg:has(#node-aShared:hover) #edge-100010,svg:has(#node-aShared:hover) #node-qWhen,svg:has(#node-aShared:hover) #node-proShared1,svg:has(#node-aShared:hover) #node-proShared2{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-aShared:hover) #edge-100003 path,svg:has(#node-aShared:hover) #edge-100009 path,svg:has(#node-aShared:hover) #edge-100010 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-aShared:hover) #edge-100003 polygon,svg:has(#node-aShared:hover) #edge-100003 ellipse,svg:has(#node-aShared:hover) #edge-100003 circle,svg:has(#node-aShared:hover) #edge-100009 polygon,svg:has(#node-aShared:hover) #edge-100009 ellipse,svg:has(#node-aShared:hover) #edge-100009 circle,svg:has(#node-aShared:hover) #edge-100010 polygon,svg:has(#node-aShared:hover) #edge-100010 ellipse,svg:has(#node-aShared:hover) #edge-100010 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-aShared:hover) #edge-100003 text,svg:has(#node-aShared:hover) #edge-100009 text,svg:has(#node-aShared:hover) #edge-100010 text{fill:#3b82f6;}
 svg:has(#node-conThink:hover) #edge-100004,svg:has(#node-conThink:hover) #edge-100006,svg:has(#node-conThink:hover) #node-aThink,svg:has(#node-conThink:hover) #node-qOver{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-conThink:hover) #edge-100004 path,svg:has(#node-conThink:hover) #edge-100006 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-conThink:hover) #edge-100004 polygon,svg:has(#node-conThink:hover) #edge-100004 ellipse,svg:has(#node-conThink:hover) #edge-100004 circle,svg:has(#node-conThink:hover) #edge-100006 polygon,svg:has(#node-conThink:hover) #edge-100006 ellipse,svg:has(#node-conThink:hover) #edge-100006 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-conThink:hover) #edge-100004 text,svg:has(#node-conThink:hover) #edge-100006 text{fill:#3b82f6;}
 svg:has(#node-proThink:hover) #edge-100005,svg:has(#node-proThink:hover) #node-aThink{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-proThink:hover) #edge-100005 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-proThink:hover) #edge-100005 polygon,svg:has(#node-proThink:hover) #edge-100005 ellipse,svg:has(#node-proThink:hover) #edge-100005 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-proThink:hover) #edge-100005 text{fill:#3b82f6;}
 svg:has(#node-qOver:hover) #edge-100006,svg:has(#node-qOver:hover) #edge-100007,svg:has(#node-qOver:hover) #edge-100008,svg:has(#node-qOver:hover) #node-conThink,svg:has(#node-qOver:hover) #node-aUseAny,svg:has(#node-qOver:hover) #node-aUnique{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-qOver:hover) #edge-100006 path,svg:has(#node-qOver:hover) #edge-100007 path,svg:has(#node-qOver:hover) #edge-100008 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-qOver:hover) #edge-100006 polygon,svg:has(#node-qOver:hover) #edge-100006 ellipse,svg:has(#node-qOver:hover) #edge-100006 circle,svg:has(#node-qOver:hover) #edge-100007 polygon,svg:has(#node-qOver:hover) #edge-100007 ellipse,svg:has(#node-qOver:hover) #edge-100007 circle,svg:has(#node-qOver:hover) #edge-100008 polygon,svg:has(#node-qOver:hover) #edge-100008 ellipse,svg:has(#node-qOver:hover) #edge-100008 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-qOver:hover) #edge-100006 text,svg:has(#node-qOver:hover) #edge-100007 text,svg:has(#node-qOver:hover) #edge-100008 text{fill:#3b82f6;}
 svg:has(#node-aUseAny:hover) #edge-100007,svg:has(#node-aUseAny:hover) #node-qOver{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-aUseAny:hover) #edge-100007 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-aUseAny:hover) #edge-100007 polygon,svg:has(#node-aUseAny:hover) #edge-100007 ellipse,svg:has(#node-aUseAny:hover) #edge-100007 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-aUseAny:hover) #edge-100007 text{fill:#3b82f6;}
 svg:has(#node-aUnique:hover) #edge-100008,svg:has(#node-aUnique:hover) #node-qOver{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-aUnique:hover) #edge-100008 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-aUnique:hover) #edge-100008 polygon,svg:has(#node-aUnique:hover) #edge-100008 ellipse,svg:has(#node-aUnique:hover) #edge-100008 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-aUnique:hover) #edge-100008 text{fill:#3b82f6;}
 svg:has(#node-proShared1:hover) #edge-100009,svg:has(#node-proShared1:hover) #edge-100011,svg:has(#node-proShared1:hover) #node-aShared,svg:has(#node-proShared1:hover) #node-qWhyGood{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-proShared1:hover) #edge-100009 path,svg:has(#node-proShared1:hover) #edge-100011 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-proShared1:hover) #edge-100009 polygon,svg:has(#node-proShared1:hover) #edge-100009 ellipse,svg:has(#node-proShared1:hover) #edge-100009 circle,svg:has(#node-proShared1:hover) #edge-100011 polygon,svg:has(#node-proShared1:hover) #edge-100011 ellipse,svg:has(#node-proShared1:hover) #edge-100011 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-proShared1:hover) #edge-100009 text,svg:has(#node-proShared1:hover) #edge-100011 text{fill:#3b82f6;}
 svg:has(#node-proShared2:hover) #edge-100010,svg:has(#node-proShared2:hover) #node-aShared{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-proShared2:hover) #edge-100010 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-proShared2:hover) #edge-100010 polygon,svg:has(#node-proShared2:hover) #edge-100010 ellipse,svg:has(#node-proShared2:hover) #edge-100010 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-proShared2:hover) #edge-100010 text{fill:#3b82f6;}
 svg:has(#node-qWhyGood:hover) #edge-100011,svg:has(#node-qWhyGood:hover) #edge-100012,svg:has(#node-qWhyGood:hover) #edge-100013,svg:has(#node-qWhyGood:hover) #node-proShared1,svg:has(#node-qWhyGood:hover) #node-aNeutral,svg:has(#node-qWhyGood:hover) #node-aBrainstorm{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-qWhyGood:hover) #edge-100011 path,svg:has(#node-qWhyGood:hover) #edge-100012 path,svg:has(#node-qWhyGood:hover) #edge-100013 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-qWhyGood:hover) #edge-100011 polygon,svg:has(#node-qWhyGood:hover) #edge-100011 ellipse,svg:has(#node-qWhyGood:hover) #edge-100011 circle,svg:has(#node-qWhyGood:hover) #edge-100012 polygon,svg:has(#node-qWhyGood:hover) #edge-100012 ellipse,svg:has(#node-qWhyGood:hover) #edge-100012 circle,svg:has(#node-qWhyGood:hover) #edge-100013 polygon,svg:has(#node-qWhyGood:hover) #edge-100013 ellipse,svg:has(#node-qWhyGood:hover) #edge-100013 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-qWhyGood:hover) #edge-100011 text,svg:has(#node-qWhyGood:hover) #edge-100012 text,svg:has(#node-qWhyGood:hover) #edge-100013 text{fill:#3b82f6;}
 svg:has(#node-aNeutral:hover) #edge-100012,svg:has(#node-aNeutral:hover) #node-qWhyGood{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-aNeutral:hover) #edge-100012 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-aNeutral:hover) #edge-100012 polygon,svg:has(#node-aNeutral:hover) #edge-100012 ellipse,svg:has(#node-aNeutral:hover) #edge-100012 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-aNeutral:hover) #edge-100012 text{fill:#3b82f6;}
 svg:has(#node-aBrainstorm:hover) #edge-100013,svg:has(#node-aBrainstorm:hover) #node-qWhyGood{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-aBrainstorm:hover) #edge-100013 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-aBrainstorm:hover) #edge-100013 polygon,svg:has(#node-aBrainstorm:hover) #edge-100013 ellipse,svg:has(#node-aBrainstorm:hover) #edge-100013 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-aBrainstorm:hover) #edge-100013 text{fill:#3b82f6;}
 svg:has(#node-qWhy:hover) #edge-100014,svg:has(#node-qWhy:hover) #edge-100015,svg:has(#node-qWhy:hover) #node-aPicture,svg:has(#node-qWhy:hover) #node-aFour{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-qWhy:hover) #edge-100014 path,svg:has(#node-qWhy:hover) #edge-100015 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-qWhy:hover) #edge-100014 polygon,svg:has(#node-qWhy:hover) #edge-100014 ellipse,svg:has(#node-qWhy:hover) #edge-100014 circle,svg:has(#node-qWhy:hover) #edge-100015 polygon,svg:has(#node-qWhy:hover) #edge-100015 ellipse,svg:has(#node-qWhy:hover) #edge-100015 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-qWhy:hover) #edge-100014 text,svg:has(#node-qWhy:hover) #edge-100015 text{fill:#3b82f6;}
 svg:has(#node-aPicture:hover) #edge-100014,svg:has(#node-aPicture:hover) #edge-100016,svg:has(#node-aPicture:hover) #edge-100017,svg:has(#node-aPicture:hover) #node-qWhy,svg:has(#node-aPicture:hover) #node-proStructure,svg:has(#node-aPicture:hover) #node-proLook{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-aPicture:hover) #edge-100014 path,svg:has(#node-aPicture:hover) #edge-100016 path,svg:has(#node-aPicture:hover) #edge-100017 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-aPicture:hover) #edge-100014 polygon,svg:has(#node-aPicture:hover) #edge-100014 ellipse,svg:has(#node-aPicture:hover) #edge-100014 circle,svg:has(#node-aPicture:hover) #edge-100016 polygon,svg:has(#node-aPicture:hover) #edge-100016 ellipse,svg:has(#node-aPicture:hover) #edge-100016 circle,svg:has(#node-aPicture:hover) #edge-100017 polygon,svg:has(#node-aPicture:hover) #edge-100017 ellipse,svg:has(#node-aPicture:hover) #edge-100017 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-aPicture:hover) #edge-100014 text,svg:has(#node-aPicture:hover) #edge-100016 text,svg:has(#node-aPicture:hover) #edge-100017 text{fill:#3b82f6;}
 svg:has(#node-aFour:hover) #edge-100015,svg:has(#node-aFour:hover) #edge-100018,svg:has(#node-aFour:hover) #node-qWhy,svg:has(#node-aFour:hover) #node-proClear{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-aFour:hover) #edge-100015 path,svg:has(#node-aFour:hover) #edge-100018 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-aFour:hover) #edge-100015 polygon,svg:has(#node-aFour:hover) #edge-100015 ellipse,svg:has(#node-aFour:hover) #edge-100015 circle,svg:has(#node-aFour:hover) #edge-100018 polygon,svg:has(#node-aFour:hover) #edge-100018 ellipse,svg:has(#node-aFour:hover) #edge-100018 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-aFour:hover) #edge-100015 text,svg:has(#node-aFour:hover) #edge-100018 text{fill:#3b82f6;}
 svg:has(#node-proStructure:hover) #edge-100016,svg:has(#node-proStructure:hover) #node-aPicture{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-proStructure:hover) #edge-100016 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-proStructure:hover) #edge-100016 polygon,svg:has(#node-proStructure:hover) #edge-100016 ellipse,svg:has(#node-proStructure:hover) #edge-100016 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-proStructure:hover) #edge-100016 text{fill:#3b82f6;}
 svg:has(#node-proLook:hover) #edge-100017,svg:has(#node-proLook:hover) #node-aPicture{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-proLook:hover) #edge-100017 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-proLook:hover) #edge-100017 polygon,svg:has(#node-proLook:hover) #edge-100017 ellipse,svg:has(#node-proLook:hover) #edge-100017 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-proLook:hover) #edge-100017 text{fill:#3b82f6;}
 svg:has(#node-proClear:hover) #edge-100018,svg:has(#node-proClear:hover) #node-aFour{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-proClear:hover) #edge-100018 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-proClear:hover) #edge-100018 polygon,svg:has(#node-proClear:hover) #edge-100018 ellipse,svg:has(#node-proClear:hover) #edge-100018 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-proClear:hover) #edge-100018 text{fill:#3b82f6;}
 svg:has(#edge-100002:hover) #node-qWhen,svg:has(#edge-100002:hover) #node-aThink{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#edge-100003:hover) #node-qWhen,svg:has(#edge-100003:hover) #node-aShared{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#edge-100004:hover) #node-aThink,svg:has(#edge-100004:hover) #node-conThink{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}

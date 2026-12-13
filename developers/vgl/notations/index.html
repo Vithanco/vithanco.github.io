@@ -83,7 +83,7 @@ VGL Guide — Notations</div>
                 <h1>VGL Guide — Notations</h1>
                 <div class="reading-time-container">
                     <span class="fa fa-clock-o"></span>
-                    <p>Estimated reading time: 5 minutes.</p></div>
+                    <p>Estimated reading time: 6 minutes.</p></div>
                 <div class="content"><h1 id="notations">Notations</h1>
 <p>These notations are built in. Each has its own section in the <a href="/developers/vgl/notation-reference/">notation reference</a>, giving its node types, its edge types and a complete worked example.</p>
 <table>
@@ -100,7 +100,7 @@ VGL Guide — Notations</div>
   </tr>
   <tr>
    <td><a href="/developers/vgl/notation-reference/bbs/"><strong>BBS</strong></a></td>
-   <td>benefit breakdown and analysis</td>
+   <td>the plan at the heart of a business case</td>
   </tr>
   <tr>
    <td><a href="/developers/vgl/notation-reference/impact-mapping/"><strong>ImpactMapping</strong></a></td>
@@ -238,7 +238,7 @@ VGL Guide — Notations</div>
  <li><em>error</em> — an operator with more than one first operand, second operand or result.</li>
 </ul>
 <p>More quality warnings come from elsewhere: a node with no relationships at all, a <a href="/developers/vgl/notations/#diagram-logic-and-junctors">redundant junctor</a>, an <a href="/developers/vgl/grammar/">unknown node or edge type</a>, and a node placed where its notation's <a href="/developers/vgl/user-defined-notations-vnotation/#detailedby-a-hierarchical-notation">detailings</a> do not allow, and an <a href="/developers/vgl/concepts/#attributes">attribute</a> whose value is not of its type (<code>fontsize: big</code>,</p>
-<p><code>backgroundColor: chartreuse3</code>, <code>isFolded: maybe</code>), which is drawn as if it were not there, and an attribute <a href="/developers/vgl/concepts/#attributes">given twice</a>.</p>
+<p><code>backgroundColor: chartreuse3</code>, <code>isFolded: maybe</code>), which is drawn as if it were not there, and an attribute <a href="/developers/vgl/concepts/#attributes">given twice</a>. A <a href="/developers/vgl/concepts/#views">view</a> rule naming an id the model lacks is warned about when that view is drawn. Three more are about the drawing, so the same document can get them after one layout and not after another: an edge whose line winds back and forth, usually around labels in its way; an edge the layout could not route, an <em>error</em>, because it is drawn as a plain straight line without arrowhead or label; and nodes drawn on top of each other.</p>
 <h3 id="extensions">Extensions</h3>
 <p>Extensions add cross-cutting node types to any notation, listed after it and comma-separated:</p>
 <pre><code class="language-vgl fragment">vgraph myGraph: ConceptMap, Annotation "My Diagram" { ... }

@@ -9,9 +9,9 @@
         <title>VGL Guide — BBS | Vithanco</title>
         <meta name="twitter:title" content="VGL Guide — BBS | Vithanco"/>
         <meta property="og:title" content="VGL Guide — BBS | Vithanco"/>
-        <meta name="description" content="Benefit breakdown and analysis."/>
-        <meta name="twitter:description" content="Benefit breakdown and analysis."/>
-        <meta property="og:description" content="Benefit breakdown and analysis."/>
+        <meta name="description" content=""Benefit Breakdown Structure: the plan at the heart of a business case, worked""/>
+        <meta name="twitter:description" content=""Benefit Breakdown Structure: the plan at the heart of a business case, worked""/>
+        <meta property="og:description" content=""Benefit Breakdown Structure: the plan at the heart of a business case, worked""/>
         <meta name="twitter:card" content="summary"/>
         <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -83,25 +83,28 @@ VGL Guide — BBS</div>
                 <h1>VGL Guide — BBS</h1>
                 <div class="reading-time-container">
                     <span class="fa fa-clock-o"></span>
-                    <p>Estimated reading time: 1 minutes.</p></div>
+                    <p>Estimated reading time: 2 minutes.</p></div>
                 <div class="content"><h1 id="bbs">BBS</h1>
-<p>Benefit breakdown and analysis.</p>
+<p>Benefit Breakdown Structure: the plan at the heart of a business case, worked backwards from what the investment must achieve. Its diagram logic is</p>
+<p><code>necessaryCondition</code>, so every arrow into a node is required.</p>
 <p><strong>Node types</strong></p>
 <ul>
- <li><code>InvestmentObjective</code> — high-level business objective</li>
- <li><code>Benefit</code> — expected benefit from the investment</li>
- <li><code>BusinessChange</code> — organisational or process change required</li>
- <li><code>Enabler</code> — technology or capability enabler</li>
+ <li><code>InvestmentObjective</code> — why invest: the strategic intent the investment serves</li>
+ <li><code>Benefit</code> — an advantage a stakeholder gains</li>
+ <li><code>BusinessChange</code> — what the organisation will do differently to realise a Benefit</li>
+ <li><code>Enabler</code> — a one-off deliverable that makes a Business Change possible</li>
 </ul>
-<p><strong>Edge types</strong></p>
+<p><strong>Edge types</strong> — each points from what is needed to what needs it, toward the objective. An edge written without a type gets it from its two ends.</p>
 <ul>
  <li><code>requires_benefit</code> — Benefit → InvestmentObjective</li>
  <li><code>requires_business_change</code> — BusinessChange → Benefit</li>
  <li><code>requires_enabler</code> — Enabler → BusinessChange</li>
+ <li><code>objective_requires_objective</code> — InvestmentObjective → InvestmentObjective</li>
+ <li><code>benefit_requires_benefit</code> — Benefit → Benefit</li>
  <li><code>change_requires_change</code> — BusinessChange → BusinessChange</li>
  <li><code>enabler_requires_enabler</code> — Enabler → Enabler</li>
 </ul>
-<p>A benefit breakdown graph showing what an investment objective requires, read bottom-up: enablers make business changes possible, which deliver benefits, which satisfy the objective.</p>
+<p>Read every edge as "in order to have the second, we must have the first": enablers make business changes possible, which realise benefits, which achieve the objective.</p>
 <pre><code class="language-vgl">vgraph customerSatisfaction: BBS "Customer Satisfaction Initiative" {
     node obj1: InvestmentObjective "Increase Customer Satisfaction by 25%";
     node ben1: Benefit "Faster Response Times";
@@ -116,19 +119,19 @@ VGL Guide — BBS</div>
     node enb3: Enabler "Training Materials &amp; LMS";
     node enb4: Enabler "Staffing &amp; Scheduling System";
 
-    edge ben1 -&gt; obj1: requires_benefit;
-    edge ben2 -&gt; obj1: requires_benefit;
-    edge ben3 -&gt; obj1: requires_benefit;
-    edge chg1 -&gt; ben1: requires_business_change;
-    edge chg2 -&gt; ben2: requires_business_change;
-    edge chg3 -&gt; ben2: requires_business_change;
-    edge chg4 -&gt; ben3: requires_business_change;
-    edge enb1 -&gt; chg1: requires_enabler;
-    edge enb2 -&gt; chg2: requires_enabler;
-    edge enb3 -&gt; chg3: requires_enabler;
-    edge enb4 -&gt; chg4: requires_enabler;
-    edge chg1 -&gt; chg2: change_requires_change;
-    edge enb1 -&gt; enb2: enabler_requires_enabler;
+    edge ben1 -&gt; obj1;
+    edge ben2 -&gt; obj1;
+    edge ben3 -&gt; obj1;
+    edge chg1 -&gt; ben1;
+    edge chg2 -&gt; ben2;
+    edge chg3 -&gt; ben2;
+    edge chg4 -&gt; ben3;
+    edge enb1 -&gt; chg1;
+    edge enb2 -&gt; chg2;
+    edge enb3 -&gt; chg3;
+    edge enb4 -&gt; chg4;
+    edge chg1 -&gt; chg2;
+    edge enb1 -&gt; enb2;
 }
 </code></pre></div></article>
             <aside class="side-content">

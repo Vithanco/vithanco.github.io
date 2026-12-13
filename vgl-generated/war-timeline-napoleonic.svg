@@ -29,32 +29,41 @@ svg:has(.vgraph-node:hover, .vgraph-edge:hover, .loop-indicator:hover) .vgraph-e
 .vgraph-edge:hover { filter: drop-shadow(0 0 9px rgba(59,130,246,0.95)); }
 .vgraph-edge:hover path { stroke: #3b82f6; stroke-width: 4; }
 .vgraph-edge:hover polygon, .vgraph-edge:hover ellipse, .vgraph-edge:hover circle { fill: #3b82f6; stroke: #3b82f6; }
+.vgraph-edge:hover text { fill: #3b82f6; }
 .vgraph-group:hover > rect { filter: drop-shadow(0 0 8px rgba(59,130,246,0.85)); stroke: #3b82f6; }
 .vgraph-url-badge { cursor: pointer; }
 .vgraph-url-badge:hover { opacity: 0.75; }</style><defs><symbol id="vithanco-watermark" viewBox="0 0 162.12 162.0"><path d="M 121.68 34.67 L 94.40 81.89 L 81.07 104.96 L 101.28 139.95 L 114.61 116.88 L 162.12 34.67 Z" fill="#c8c4bc"/><path d="M 81.07 58.81 L 95.01 34.67 L 121.68 34.67 L 141.72 0 L 115.05 0 L 47.07 0 L 20.40 0 L 40.44 34.67 L 67.11 34.67 Z" fill="#c8c4bc"/><path d="M 40.44 34.67 L 0 34.67 L 47.51 116.88 L 60.84 139.96 L 81.07 104.96 L 67.73 81.89 Z" fill="#c8c4bc"/><text x="9.13" y="158.59" font-family="Arial" font-size="18.67" fill="#c8c4bc">VITHANCO.COM</text></symbol></defs><style>svg:has(#node-t1805:hover) #edge-100002,svg:has(#node-t1805:hover) #node-t1812{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-t1805:hover) #edge-100002 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-t1805:hover) #edge-100002 polygon,svg:has(#node-t1805:hover) #edge-100002 ellipse,svg:has(#node-t1805:hover) #edge-100002 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-t1805:hover) #edge-100002 text{fill:#3b82f6;}
 svg:has(#node-t1812:hover) #edge-100002,svg:has(#node-t1812:hover) #edge-100003,svg:has(#node-t1812:hover) #node-t1805,svg:has(#node-t1812:hover) #node-t1815{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-t1812:hover) #edge-100002 path,svg:has(#node-t1812:hover) #edge-100003 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-t1812:hover) #edge-100002 polygon,svg:has(#node-t1812:hover) #edge-100002 ellipse,svg:has(#node-t1812:hover) #edge-100002 circle,svg:has(#node-t1812:hover) #edge-100003 polygon,svg:has(#node-t1812:hover) #edge-100003 ellipse,svg:has(#node-t1812:hover) #edge-100003 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-t1812:hover) #edge-100002 text,svg:has(#node-t1812:hover) #edge-100003 text{fill:#3b82f6;}
 svg:has(#node-t1815:hover) #edge-100003,svg:has(#node-t1815:hover) #node-t1812{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-t1815:hover) #edge-100003 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-t1815:hover) #edge-100003 polygon,svg:has(#node-t1815:hover) #edge-100003 ellipse,svg:has(#node-t1815:hover) #edge-100003 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-t1815:hover) #edge-100003 text{fill:#3b82f6;}
 svg:has(#node-f1:hover) #edge-100004,svg:has(#node-f1:hover) #edge-100006,svg:has(#node-f1:hover) #node-e1,svg:has(#node-f1:hover) #node-f2{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-f1:hover) #edge-100004 path,svg:has(#node-f1:hover) #edge-100006 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-f1:hover) #edge-100004 polygon,svg:has(#node-f1:hover) #edge-100004 ellipse,svg:has(#node-f1:hover) #edge-100004 circle,svg:has(#node-f1:hover) #edge-100006 polygon,svg:has(#node-f1:hover) #edge-100006 ellipse,svg:has(#node-f1:hover) #edge-100006 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-f1:hover) #edge-100004 text,svg:has(#node-f1:hover) #edge-100006 text{fill:#3b82f6;}
 svg:has(#node-f2:hover) #edge-100006,svg:has(#node-f2:hover) #edge-100007,svg:has(#node-f2:hover) #node-f1,svg:has(#node-f2:hover) #node-f3{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-f2:hover) #edge-100006 path,svg:has(#node-f2:hover) #edge-100007 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-f2:hover) #edge-100006 polygon,svg:has(#node-f2:hover) #edge-100006 ellipse,svg:has(#node-f2:hover) #edge-100006 circle,svg:has(#node-f2:hover) #edge-100007 polygon,svg:has(#node-f2:hover) #edge-100007 ellipse,svg:has(#node-f2:hover) #edge-100007 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-f2:hover) #edge-100006 text,svg:has(#node-f2:hover) #edge-100007 text{fill:#3b82f6;}
 svg:has(#node-f3:hover) #edge-100007,svg:has(#node-f3:hover) #edge-100005,svg:has(#node-f3:hover) #node-f2,svg:has(#node-f3:hover) #node-e2{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-f3:hover) #edge-100007 path,svg:has(#node-f3:hover) #edge-100005 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-f3:hover) #edge-100007 polygon,svg:has(#node-f3:hover) #edge-100007 ellipse,svg:has(#node-f3:hover) #edge-100007 circle,svg:has(#node-f3:hover) #edge-100005 polygon,svg:has(#node-f3:hover) #edge-100005 ellipse,svg:has(#node-f3:hover) #edge-100005 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-f3:hover) #edge-100007 text,svg:has(#node-f3:hover) #edge-100005 text{fill:#3b82f6;}
 svg:has(#node-e1:hover) #edge-100004,svg:has(#node-e1:hover) #node-f1{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-e1:hover) #edge-100004 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-e1:hover) #edge-100004 polygon,svg:has(#node-e1:hover) #edge-100004 ellipse,svg:has(#node-e1:hover) #edge-100004 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-e1:hover) #edge-100004 text{fill:#3b82f6;}
 svg:has(#node-e2:hover) #edge-100005,svg:has(#node-e2:hover) #node-f3{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-e2:hover) #edge-100005 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-e2:hover) #edge-100005 polygon,svg:has(#node-e2:hover) #edge-100005 ellipse,svg:has(#node-e2:hover) #edge-100005 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-e2:hover) #edge-100005 text{fill:#3b82f6;}
 svg:has(#edge-100002:hover) #node-t1805,svg:has(#edge-100002:hover) #node-t1812{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#edge-100003:hover) #node-t1812,svg:has(#edge-100003:hover) #node-t1815{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#edge-100004:hover) #node-f1,svg:has(#edge-100004:hover) #node-e1{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}

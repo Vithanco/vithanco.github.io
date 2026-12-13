@@ -40,7 +40,7 @@ export type Exports = {
      */
     renderGraphDark(graph: string): string;
     /**
-     * SVG *and* the quality report, as `{"svg": …, "quality": [{severity, message}]}`.
+     * SVG *and* the quality report, as `{"svg": …, "quality": [{part, severity, message}]}`.
      *
      * Restored: this export existed as `renderGraphWithQuality` until 99c8d5c,
      * where the Graphviz-decoupling refactor reused its body for a layout

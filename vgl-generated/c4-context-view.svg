@@ -115,20 +115,25 @@ svg:has(.vgraph-node:hover, .vgraph-edge:hover, .loop-indicator:hover) .vgraph-e
 .vgraph-edge:hover { filter: drop-shadow(0 0 9px rgba(59,130,246,0.95)); }
 .vgraph-edge:hover path { stroke: #3b82f6; stroke-width: 4; }
 .vgraph-edge:hover polygon, .vgraph-edge:hover ellipse, .vgraph-edge:hover circle { fill: #3b82f6; stroke: #3b82f6; }
+.vgraph-edge:hover text { fill: #3b82f6; }
 .vgraph-group:hover > rect { filter: drop-shadow(0 0 8px rgba(59,130,246,0.85)); stroke: #3b82f6; }
 .vgraph-url-badge { cursor: pointer; }
 .vgraph-url-badge:hover { opacity: 0.75; }</style><defs><symbol id="vithanco-watermark" viewBox="0 0 162.12 162.0"><path d="M 121.68 34.67 L 94.40 81.89 L 81.07 104.96 L 101.28 139.95 L 114.61 116.88 L 162.12 34.67 Z" fill="#c8c4bc"/><path d="M 81.07 58.81 L 95.01 34.67 L 121.68 34.67 L 141.72 0 L 115.05 0 L 47.07 0 L 20.40 0 L 40.44 34.67 L 67.11 34.67 Z" fill="#c8c4bc"/><path d="M 40.44 34.67 L 0 34.67 L 47.51 116.88 L 60.84 139.96 L 81.07 104.96 L 67.73 81.89 Z" fill="#c8c4bc"/><text x="9.13" y="158.59" font-family="Arial" font-size="18.67" fill="#c8c4bc">VITHANCO.COM</text></symbol></defs><style>svg:has(#node-customer:hover) #edge-bundle__customer__ibs,svg:has(#node-customer:hover) #edge-100007,svg:has(#node-customer:hover) #group-ibs,svg:has(#node-customer:hover) #node-ses{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-customer:hover) #edge-bundle__customer__ibs path,svg:has(#node-customer:hover) #edge-100007 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-customer:hover) #edge-bundle__customer__ibs polygon,svg:has(#node-customer:hover) #edge-bundle__customer__ibs ellipse,svg:has(#node-customer:hover) #edge-bundle__customer__ibs circle,svg:has(#node-customer:hover) #edge-100007 polygon,svg:has(#node-customer:hover) #edge-100007 ellipse,svg:has(#node-customer:hover) #edge-100007 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-customer:hover) #edge-bundle__customer__ibs text,svg:has(#node-customer:hover) #edge-100007 text{fill:#3b82f6;}
 svg:has(#node-cbs:hover) #edge-100031,svg:has(#node-cbs:hover) #group-ibs{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-cbs:hover) #edge-100031 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-cbs:hover) #edge-100031 polygon,svg:has(#node-cbs:hover) #edge-100031 ellipse,svg:has(#node-cbs:hover) #edge-100031 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-cbs:hover) #edge-100031 text{fill:#3b82f6;}
 svg:has(#node-ses:hover) #edge-100007,svg:has(#node-ses:hover) #edge-100023,svg:has(#node-ses:hover) #node-customer,svg:has(#node-ses:hover) #group-ibs{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#node-ses:hover) #edge-100007 path,svg:has(#node-ses:hover) #edge-100023 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#node-ses:hover) #edge-100007 polygon,svg:has(#node-ses:hover) #edge-100007 ellipse,svg:has(#node-ses:hover) #edge-100007 circle,svg:has(#node-ses:hover) #edge-100023 polygon,svg:has(#node-ses:hover) #edge-100023 ellipse,svg:has(#node-ses:hover) #edge-100023 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-ses:hover) #edge-100007 text,svg:has(#node-ses:hover) #edge-100023 text{fill:#3b82f6;}
 svg:has(#group-ibs:hover) #edge-bundle__customer__ibs,svg:has(#group-ibs:hover) #edge-100023,svg:has(#group-ibs:hover) #edge-100031,svg:has(#group-ibs:hover) #node-customer,svg:has(#group-ibs:hover) #node-ses,svg:has(#group-ibs:hover) #node-cbs{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#group-ibs:hover) #edge-bundle__customer__ibs path,svg:has(#group-ibs:hover) #edge-100023 path,svg:has(#group-ibs:hover) #edge-100031 path{stroke:#3b82f6;stroke-width:3;}
 svg:has(#group-ibs:hover) #edge-bundle__customer__ibs polygon,svg:has(#group-ibs:hover) #edge-bundle__customer__ibs ellipse,svg:has(#group-ibs:hover) #edge-bundle__customer__ibs circle,svg:has(#group-ibs:hover) #edge-100023 polygon,svg:has(#group-ibs:hover) #edge-100023 ellipse,svg:has(#group-ibs:hover) #edge-100023 circle,svg:has(#group-ibs:hover) #edge-100031 polygon,svg:has(#group-ibs:hover) #edge-100031 ellipse,svg:has(#group-ibs:hover) #edge-100031 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#group-ibs:hover) #edge-bundle__customer__ibs text,svg:has(#group-ibs:hover) #edge-100023 text,svg:has(#group-ibs:hover) #edge-100031 text{fill:#3b82f6;}
 svg:has(#edge-bundle__customer__ibs:hover) #node-customer,svg:has(#edge-bundle__customer__ibs:hover) #group-ibs{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#edge-100007:hover) #node-ses,svg:has(#edge-100007:hover) #node-customer{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
 svg:has(#edge-100023:hover) #group-ibs,svg:has(#edge-100023:hover) #node-ses{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}

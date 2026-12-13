@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Vithanco</title><description>Use Visual Thinking to Improve Your Decision Making and Problem Solving Skills.</description><link>https://vithanco.com</link><language>en</language><lastBuildDate>Thu, 10 Dec 2026 19:59:55 +0100</lastBuildDate><pubDate>Thu, 10 Dec 2026 19:59:55 +0100</pubDate><ttl>250</ttl><atom:link href="https://vithanco.com/feed.rss" rel="self" type="application/rss+xml"/><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/grammar</guid><title>VGL Guide — Grammar</title><description>"Simplified BNF:"</description><link>https://vithanco.com/developers/vgl/grammar</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="grammar">Grammar</h1>
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Vithanco</title><description>Use Visual Thinking to Improve Your Decision Making and Problem Solving Skills.</description><link>https://vithanco.com</link><language>en</language><lastBuildDate>Sat, 12 Dec 2026 17:46:30 +0100</lastBuildDate><pubDate>Sat, 12 Dec 2026 17:46:30 +0100</pubDate><ttl>250</ttl><atom:link href="https://vithanco.com/feed.rss" rel="self" type="application/rss+xml"/><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/grammar</guid><title>VGL Guide — Grammar</title><description>"Simplified BNF:"</description><link>https://vithanco.com/developers/vgl/grammar</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="grammar">Grammar</h1>
 <p>Simplified BNF:</p>
 <pre><code>file         ::= vnotation* (document | metagraph) view*
 
@@ -71,7 +71,7 @@ comment      ::= "//" [^\n]*
  <li>Node ids must be unique throughout the document, and an edge may only reference nodes already declared.</li>
  <li>Semicolons are optional after nodes, edges, groups and standalone attributes.</li>
  <li>A node or edge type that is not valid for the notation is not an error: it becomes an <strong>unknown</strong> type, rendered bold red and reported as a quality warning, so a document always opens. Check the spelling.</li>
-</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/metagraph-visualising-a-notation</guid><title>VGL Guide — Metagraph (visualising a notation)</title><description>A notation is a graph — its node types are vertices and its edge types are</description><link>https://vithanco.com/developers/vgl/metagraph-visualising-a-notation</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="metagraph-visualising-a-notation">Metagraph (visualising a notation)</h1>
+</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/metagraph-visualising-a-notation</guid><title>VGL Guide — Metagraph (visualising a notation)</title><description>A notation is a graph — its node types are vertices and its edge types are</description><link>https://vithanco.com/developers/vgl/metagraph-visualising-a-notation</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="metagraph-visualising-a-notation">Metagraph (visualising a notation)</h1>
 <p>A notation <em>is</em> a graph — its node types are vertices and its edge types are edges — so it can be drawn directly. That is useful for documentation, for teaching, and for seeing how a <code>vnotation</code> you just wrote will actually look.</p>
 <pre><code>metagraph &lt;NotationName&gt; ["&lt;optional_label&gt;"]
 </code></pre>
@@ -84,7 +84,7 @@ comment      ::= "//" [^\n]*
     edge type: supports from: Hypothesis to: Concept
 }
 metagraph MyNotation
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/user-defined-notations-vnotation</guid><title>VGL Guide — User-defined notations (`vnotation`)</title><description>vnotation defines a notation schema inline in a VGL file, with no Swift</description><link>https://vithanco.com/developers/vgl/user-defined-notations-vnotation</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="user-defined-notations-vnotation">User-defined notations (<code>vnotation</code>)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/user-defined-notations-vnotation</guid><title>VGL Guide — User-defined notations (`vnotation`)</title><description>vnotation defines a notation schema inline in a VGL file, with no Swift</description><link>https://vithanco.com/developers/vgl/user-defined-notations-vnotation</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="user-defined-notations-vnotation">User-defined notations (<code>vnotation</code>)</h1>
 <p><code>vnotation</code> defines a notation schema inline in a VGL file, with no Swift changes. Everything a built-in notation provides — node types, edge types, layout direction — can be expressed this way.</p>
 <pre><code>vnotation &lt;Name&gt; [extends &lt;BuiltinNotation&gt;] {
     layoutDirection: &lt;topToBottom | leftToRight | rightToLeft | bottomToTop&gt;
@@ -290,7 +290,7 @@ vgraph rm1: RiskMap "Project Risk Map" {
 }
 </code></pre>
 <p>A vnotation can take extensions like any other notation:</p>
-<p><code>vgraph sm1: SimpleMap, Annotation "Annotated Map" { … }</code>.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/arithmetic</guid><title>VGL Guide — Arithmetic</title><description>"Simple equations as diagrams, built for a kids' maths game: numbers, the four"</description><link>https://vithanco.com/developers/vgl/notation-reference/arithmetic</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="arithmetic">Arithmetic</h1>
+<p><code>vgraph sm1: SimpleMap, Annotation "Annotated Map" { … }</code>.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/arithmetic</guid><title>VGL Guide — Arithmetic</title><description>"Simple equations as diagrams, built for a kids' maths game: numbers, the four"</description><link>https://vithanco.com/developers/vgl/notation-reference/arithmetic</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="arithmetic">Arithmetic</h1>
 <p>Simple equations as diagrams, built for a kids' maths game: numbers, the four operators, and an <code>Equals</code> node that checks them. Deliberately small — no chaining of operators and no variables.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -325,7 +325,7 @@ vgraph rm1: RiskMap "Project Risk Map" {
     edge timesOp -&gt; eqTimes: times_result;
 }
 </code></pre>
-<p>The editor's <em>Arithmetic — Right and Wrong</em> adds subtraction and division.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/c4</guid><title>VGL Guide — C4</title><description>"Software-architecture diagrams in Simon Brown's C4 model: people, software"</description><link>https://vithanco.com/developers/vgl/notation-reference/c4</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="c4">C4</h1>
+<p>The editor's <em>Arithmetic — Right and Wrong</em> adds subtraction and division.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/c4</guid><title>VGL Guide — C4</title><description>"Software-architecture diagrams in Simon Brown's C4 model: people, software"</description><link>https://vithanco.com/developers/vgl/notation-reference/c4</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="c4">C4</h1>
 <p>Software-architecture diagrams in Simon Brown's C4 model: people, software systems, containers, components and code, across four levels of zoom.</p>
 <p><strong>Node types.</strong> <code>Person</code>, <code>SoftwareSystem</code>, <code>Container</code>, <code>Database</code> (a container drawn as a cylinder), <code>Component</code> and <code>CodeElement</code>. A C4 "container" is a separately deployable unit — an app, service or datastore — <strong>not</strong> the box drawn around things.</p>
 <p><strong>Zoom is detailing.</strong> A Software System is detailed by Containers and Databases, a Container by Components, a Component by Code Elements. Write the element as a group of its node type, <code>group ibs: SoftwareSystem "…" { … }</code>: folded it is the element's card, unfolded the dashed boundary around its details. Being external is not a type; colour such a system per node with</p>
@@ -356,7 +356,7 @@ vview context "System Context View: Internet Banking System" {
     folded node type: SoftwareSystem;
 }
 </code></pre>
-<p>The editor's <em>C4 — Internet Banking System</em> is c4model.com's current example, modelled down to the code, with one view per diagram there: System Landscape, System Context, Container, Component (Backend) and Code (Core Banking System Adapter). The same file is <a href="examples/c4-internet-banking-views.vgl"><code>docs/examples/c4-internet-banking-views.vgl</code></a>; <a href="examples/c4-internet-banking.vgl"><code>docs/examples/c4-internet-banking.vgl</code></a> is its Container View on its own.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/timeline</guid><title>VGL Guide — Timeline</title><description>Events across multiple tracks on a shared time axis, aligned by column.</description><link>https://vithanco.com/developers/vgl/notation-reference/timeline</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="timeline">Timeline</h1>
+<p>The editor's <em>C4 — Internet Banking System</em> is c4model.com's current example, modelled down to the code, with one view per diagram there: System Landscape, System Context, Container, Component (Backend) and Code (Core Banking System Adapter). The same file is <a href="examples/c4-internet-banking-views.vgl"><code>docs/examples/c4-internet-banking-views.vgl</code></a>; <a href="examples/c4-internet-banking.vgl"><code>docs/examples/c4-internet-banking.vgl</code></a> is its Container View on its own.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/timeline</guid><title>VGL Guide — Timeline</title><description>Events across multiple tracks on a shared time axis, aligned by column.</description><link>https://vithanco.com/developers/vgl/notation-reference/timeline</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="timeline">Timeline</h1>
 <p>Events across multiple tracks on a shared time axis, aligned by column.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -393,7 +393,7 @@ vview context "System Context View: Internet Banking System" {
 </code></pre>
 <p>Timelines flow left to right, and groups become visual tracks. <code>alignGroup</code> is what puts nodes in the same column — TimePoints are optional, and <code>alignGroup</code> alone suffices for alignment.</p>
 <p>Each TimePoint renders as a filled dot on a horizontal baseline with its label centred below, and a dashed vertical guide descends through the diagram so a reader can trace from a year down to every Event in that column. The <code>sequence</code> arrows are suppressed, because the baseline already conveys order. A</p>
-<p><code>vnotation … extends Timeline</code> inherits this rendering.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/decision-tree</guid><title>VGL Guide — Decision Tree</title><description>Decision logic as questions, choices and outcomes, read top to bottom.</description><link>https://vithanco.com/developers/vgl/notation-reference/decision-tree</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="decision-tree">Decision Tree</h1>
+<p><code>vnotation … extends Timeline</code> inherits this rendering.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/decision-tree</guid><title>VGL Guide — Decision Tree</title><description>Decision logic as questions, choices and outcomes, read top to bottom.</description><link>https://vithanco.com/developers/vgl/notation-reference/decision-tree</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="decision-tree">Decision Tree</h1>
 <p>Decision logic as questions, choices and outcomes, read top to bottom.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -440,7 +440,7 @@ vview context "System Context View: Internet Banking System" {
     edge c3 -&gt; o1: choice_to_outcome;
     edge c4 -&gt; o3: choice_to_outcome;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/causal-loop-diagram-cld</guid><title>VGL Guide — Causal Loop Diagram (CLD)</title><description>"Systems analysis: what reinforces or balances what over time. Every element is a"</description><link>https://vithanco.com/developers/vgl/notation-reference/causal-loop-diagram-cld</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="causal-loop-diagram-cld">Causal Loop Diagram (CLD)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/causal-loop-diagram-cld</guid><title>VGL Guide — Causal Loop Diagram (CLD)</title><description>"Systems analysis: what reinforces or balances what over time. Every element is a"</description><link>https://vithanco.com/developers/vgl/notation-reference/causal-loop-diagram-cld</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="causal-loop-diagram-cld">Causal Loop Diagram (CLD)</h1>
 <p>Systems analysis: what reinforces or balances what over time. Every element is a Stock whose amount changes according to its incoming connections.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -475,7 +475,7 @@ vview context "System Context View: Internet Banking System" {
     edge population -&gt; crowding: same;
     edge crowding -&gt; deaths: same;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/attack-defense-tree-adtree</guid><title>VGL Guide — Attack-Defense Tree (ADTree)</title><description>Security modelling after Kordy et al. (2014), extending classical attack trees</description><link>https://vithanco.com/developers/vgl/notation-reference/attack-defense-tree-adtree</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="attack-defense-tree-adtree">Attack-Defense Tree (ADTree)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/attack-defense-tree-adtree</guid><title>VGL Guide — Attack-Defense Tree (ADTree)</title><description>Security modelling after Kordy et al. (2014), extending classical attack trees</description><link>https://vithanco.com/developers/vgl/notation-reference/attack-defense-tree-adtree</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="attack-defense-tree-adtree">Attack-Defense Tree (ADTree)</h1>
 <p>Security modelling after Kordy et al. (2014), extending classical attack trees with defense nodes at any level. Sufficient-cause logic: unjoined children are implicitly OR. The root can be an Attack or a Defense, which decides whether the proponent is the attacker or the defender.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -563,7 +563,7 @@ vview context "System Context View: Internet Banking System" {
     edge andOverpower -&gt; overpower: and_junctor_to_attack;
 }
 </code></pre>
-<p>The editor's <em>ADTree — Data Confidentiality</em> is the full Kordy tree, with firewalls, sensitivity training, a fire-escape break-in route and a strong-password attack subtree — and it leaves every edge type to inference.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/goal-tree</guid><title>VGL Guide — Goal Tree</title><description>Strategic planning with Theory of Constraints necessity logic (H. William</description><link>https://vithanco.com/developers/vgl/notation-reference/goal-tree</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="goal-tree">Goal Tree</h1>
+<p>The editor's <em>ADTree — Data Confidentiality</em> is the full Kordy tree, with firewalls, sensitivity training, a fire-escape break-in route and a strong-password attack subtree — and it leaves every edge type to inference.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/goal-tree</guid><title>VGL Guide — Goal Tree</title><description>Strategic planning with Theory of Constraints necessity logic (H. William</description><link>https://vithanco.com/developers/vgl/notation-reference/goal-tree</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="goal-tree">Goal Tree</h1>
 <p>Strategic planning with Theory of Constraints necessity logic (H. William Dettmer's Logical Thinking Process). The Goal Tree defines what an organization must achieve through a hierarchy of a single Goal, Critical Success Factors (CSFs), and Necessary Conditions (NCs). Height says nothing about importance: if the lowest NC fails, nothing above it happens. NCs may cross-connect between branches.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -621,7 +621,7 @@ vview context "System Context View: Internet Banking System" {
     edge nc8 -&gt; nc1: nc_to_nc;
     edge nc9 -&gt; nc3: nc_to_nc;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/evaporating-cloud-ec</guid><title>VGL Guide — Evaporating Cloud (EC)</title><description>"A conflict-resolution tool using necessary-condition logic — \"in order to"</description><link>https://vithanco.com/developers/vgl/notation-reference/evaporating-cloud-ec</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="evaporating-cloud-ec">Evaporating Cloud (EC)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/evaporating-cloud-ec</guid><title>VGL Guide — Evaporating Cloud (EC)</title><description>"A conflict-resolution tool using necessary-condition logic — \"in order to"</description><link>https://vithanco.com/developers/vgl/notation-reference/evaporating-cloud-ec</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="evaporating-cloud-ec">Evaporating Cloud (EC)</h1>
 <p>A conflict-resolution tool using necessary-condition logic — "in order to [Common Objective], we must [Need]" — flowing left-to-right from Common Objective to Conflict. Multiple necessary inputs are implicitly AND; OR is explicit.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -685,7 +685,7 @@ vview context "System Context View: Internet Banking System" {
     // Solution resolves by breaking assumption
     edge needB -&gt; sol: need_to_solution;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/prerequisite-tree-prt</guid><title>VGL Guide — Prerequisite Tree (PRT)</title><description>Planning with necessary-condition thinking, starting from the objective and</description><link>https://vithanco.com/developers/vgl/notation-reference/prerequisite-tree-prt</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="prerequisite-tree-prt">Prerequisite Tree (PRT)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/prerequisite-tree-prt</guid><title>VGL Guide — Prerequisite Tree (PRT)</title><description>Planning with necessary-condition thinking, starting from the objective and</description><link>https://vithanco.com/developers/vgl/notation-reference/prerequisite-tree-prt</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="prerequisite-tree-prt">Prerequisite Tree (PRT)</h1>
 <p>Planning with necessary-condition thinking, starting from the objective and working back to obstacles.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -750,7 +750,7 @@ vview context "System Context View: Internet Banking System" {
     edge obs4 -&gt; io1: obstacle_blocks_intermediate_objective;
     edge obs5 -&gt; io2: obstacle_blocks_intermediate_objective;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/transition-tree-trt</guid><title>VGL Guide — Transition Tree (TRT)</title><description>Step-by-step implementation planning (ToC). Shares CRT/FRT's node types but</description><link>https://vithanco.com/developers/vgl/notation-reference/transition-tree-trt</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="transition-tree-trt">Transition Tree (TRT)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/transition-tree-trt</guid><title>VGL Guide — Transition Tree (TRT)</title><description>Step-by-step implementation planning (ToC). Shares CRT/FRT's node types but</description><link>https://vithanco.com/developers/vgl/notation-reference/transition-tree-trt</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="transition-tree-trt">Transition Tree (TRT)</h1>
 <p>Step-by-step implementation planning (ToC). Shares CRT/FRT's node types but answers "how do we <em>cause</em> the change?", giving the step-by-step action sequence.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -819,7 +819,7 @@ vview context "System Context View: Internet Banking System" {
     // Given waterfall context is addressed by iterative process
     edge g2 -&gt; ie4: given_causes_intermediate;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/future-reality-tree-frt</guid><title>VGL Guide — Future Reality Tree (FRT)</title><description>Solution validation (ToC), showing how proposed solutions lead to desired</description><link>https://vithanco.com/developers/vgl/notation-reference/future-reality-tree-frt</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="future-reality-tree-frt">Future Reality Tree (FRT)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/future-reality-tree-frt</guid><title>VGL Guide — Future Reality Tree (FRT)</title><description>Solution validation (ToC), showing how proposed solutions lead to desired</description><link>https://vithanco.com/developers/vgl/notation-reference/future-reality-tree-frt</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="future-reality-tree-frt">Future Reality Tree (FRT)</h1>
 <p>Solution validation (ToC), showing how proposed solutions lead to desired outcomes. The same node types as CRT, both being sufficient-cause Theory of Constraints tools. The difference is use: FRT starts from solutions (<code>Changeable</code> injections) and builds upward to desirable effects.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -886,7 +886,7 @@ vview context "System Context View: Internet Banking System" {
     // Given competitive market affects outcomes
     edge g1 -&gt; ie2: given_causes_intermediate;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/current-reality-tree-crt</guid><title>VGL Guide — Current Reality Tree (CRT)</title><description>Root cause analysis (Theory of Constraints), showing how causes lead to</description><link>https://vithanco.com/developers/vgl/notation-reference/current-reality-tree-crt</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="current-reality-tree-crt">Current Reality Tree (CRT)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/current-reality-tree-crt</guid><title>VGL Guide — Current Reality Tree (CRT)</title><description>Root cause analysis (Theory of Constraints), showing how causes lead to</description><link>https://vithanco.com/developers/vgl/notation-reference/current-reality-tree-crt</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="current-reality-tree-crt">Current Reality Tree (CRT)</h1>
 <p>Root cause analysis (Theory of Constraints), showing how causes lead to undesirable effects. Sufficient-cause logic, so multiple unjoined causes feeding one effect are implicitly OR; only AND is explicit.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -961,7 +961,7 @@ vview context "System Context View: Internet Banking System" {
     // Brand reputation affected but still positive
     edge ie2 -&gt; de1: intermediate_causes_desirable;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/concept-map</guid><title>VGL Guide — Concept Map</title><description>Domain vocabulary as falsifiable propositions. The title is a Guiding</description><link>https://vithanco.com/developers/vgl/notation-reference/concept-map</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="concept-map">Concept Map</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/concept-map</guid><title>VGL Guide — Concept Map</title><description>Domain vocabulary as falsifiable propositions. The title is a Guiding</description><link>https://vithanco.com/developers/vgl/notation-reference/concept-map</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="concept-map">Concept Map</h1>
 <p>Domain vocabulary as falsifiable propositions. The title is a <strong>Guiding Question</strong> that decides what belongs on the map, and every</p>
 <p><code>Concept → Relation → Concept</code> chain must read as a falsifiable sentence.</p>
 <p><strong>Node types</strong></p>
@@ -1001,7 +1001,7 @@ vview context "System Context View: Internet Banking System" {
 }
 </code></pre>
 <p>Relationships are nodes rather than edge labels, which is what makes the propositions readable: "Student learns Subject", "Subject requires Practice". Never leave a concept unconnected. Reuse a single <code>Relation</code> node when several concepts share it ("Dog is a Mammal", "Cat is a Mammal") — but note that a relation with <strong>both</strong> multiple inbound and multiple outbound edges asserts every combination: all n × m propositions must be valid. If any is circular or meaningless, split the relation.</p>
-<p>The editor's <em>ConceptMap — How Learning Works</em> is a variant of this map that names every edge type explicitly, including the <code>EmphasizedConcept</code> pair.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/impact-mapping</guid><title>VGL Guide — Impact Mapping</title><description>A strategic planning graph showing goals, actors, impacts, and deliverables.</description><link>https://vithanco.com/developers/vgl/notation-reference/impact-mapping</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="impact-mapping">Impact Mapping</h1>
+<p>The editor's <em>ConceptMap — How Learning Works</em> is a variant of this map that names every edge type explicitly, including the <code>EmphasizedConcept</code> pair.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/impact-mapping</guid><title>VGL Guide — Impact Mapping</title><description>A strategic planning graph showing goals, actors, impacts, and deliverables.</description><link>https://vithanco.com/developers/vgl/notation-reference/impact-mapping</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="impact-mapping">Impact Mapping</h1>
 <p>A strategic planning graph showing goals, actors, impacts, and deliverables.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -1038,24 +1038,27 @@ vview context "System Context View: Internet Banking System" {
     edge i2 -&gt; d3: impact_to_deliverable;
     edge i3 -&gt; d4: impact_to_deliverable;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/bbs</guid><title>VGL Guide — BBS</title><description>Benefit breakdown and analysis.</description><link>https://vithanco.com/developers/vgl/notation-reference/bbs</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="bbs">BBS</h1>
-<p>Benefit breakdown and analysis.</p>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/bbs</guid><title>VGL Guide — BBS</title><description>"Benefit Breakdown Structure: the plan at the heart of a business case, worked"</description><link>https://vithanco.com/developers/vgl/notation-reference/bbs</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="bbs">BBS</h1>
+<p>Benefit Breakdown Structure: the plan at the heart of a business case, worked backwards from what the investment must achieve. Its diagram logic is</p>
+<p><code>necessaryCondition</code>, so every arrow into a node is required.</p>
 <p><strong>Node types</strong></p>
 <ul>
- <li><code>InvestmentObjective</code> — high-level business objective</li>
- <li><code>Benefit</code> — expected benefit from the investment</li>
- <li><code>BusinessChange</code> — organisational or process change required</li>
- <li><code>Enabler</code> — technology or capability enabler</li>
+ <li><code>InvestmentObjective</code> — why invest: the strategic intent the investment serves</li>
+ <li><code>Benefit</code> — an advantage a stakeholder gains</li>
+ <li><code>BusinessChange</code> — what the organisation will do differently to realise a Benefit</li>
+ <li><code>Enabler</code> — a one-off deliverable that makes a Business Change possible</li>
 </ul>
-<p><strong>Edge types</strong></p>
+<p><strong>Edge types</strong> — each points from what is needed to what needs it, toward the objective. An edge written without a type gets it from its two ends.</p>
 <ul>
  <li><code>requires_benefit</code> — Benefit → InvestmentObjective</li>
  <li><code>requires_business_change</code> — BusinessChange → Benefit</li>
  <li><code>requires_enabler</code> — Enabler → BusinessChange</li>
+ <li><code>objective_requires_objective</code> — InvestmentObjective → InvestmentObjective</li>
+ <li><code>benefit_requires_benefit</code> — Benefit → Benefit</li>
  <li><code>change_requires_change</code> — BusinessChange → BusinessChange</li>
  <li><code>enabler_requires_enabler</code> — Enabler → Enabler</li>
 </ul>
-<p>A benefit breakdown graph showing what an investment objective requires, read bottom-up: enablers make business changes possible, which deliver benefits, which satisfy the objective.</p>
+<p>Read every edge as "in order to have the second, we must have the first": enablers make business changes possible, which realise benefits, which achieve the objective.</p>
 <pre><code class="language-vgl">vgraph customerSatisfaction: BBS "Customer Satisfaction Initiative" {
     node obj1: InvestmentObjective "Increase Customer Satisfaction by 25%";
     node ben1: Benefit "Faster Response Times";
@@ -1070,21 +1073,21 @@ vview context "System Context View: Internet Banking System" {
     node enb3: Enabler "Training Materials &amp; LMS";
     node enb4: Enabler "Staffing &amp; Scheduling System";
 
-    edge ben1 -&gt; obj1: requires_benefit;
-    edge ben2 -&gt; obj1: requires_benefit;
-    edge ben3 -&gt; obj1: requires_benefit;
-    edge chg1 -&gt; ben1: requires_business_change;
-    edge chg2 -&gt; ben2: requires_business_change;
-    edge chg3 -&gt; ben2: requires_business_change;
-    edge chg4 -&gt; ben3: requires_business_change;
-    edge enb1 -&gt; chg1: requires_enabler;
-    edge enb2 -&gt; chg2: requires_enabler;
-    edge enb3 -&gt; chg3: requires_enabler;
-    edge enb4 -&gt; chg4: requires_enabler;
-    edge chg1 -&gt; chg2: change_requires_change;
-    edge enb1 -&gt; enb2: enabler_requires_enabler;
+    edge ben1 -&gt; obj1;
+    edge ben2 -&gt; obj1;
+    edge ben3 -&gt; obj1;
+    edge chg1 -&gt; ben1;
+    edge chg2 -&gt; ben2;
+    edge chg3 -&gt; ben2;
+    edge chg4 -&gt; ben3;
+    edge enb1 -&gt; chg1;
+    edge enb2 -&gt; chg2;
+    edge enb3 -&gt; chg3;
+    edge enb4 -&gt; chg4;
+    edge chg1 -&gt; chg2;
+    edge enb1 -&gt; enb2;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/ibis</guid><title>VGL Guide — IBIS</title><description>Decision-making and argumentation.</description><link>https://vithanco.com/developers/vgl/notation-reference/ibis</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="ibis">IBIS</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/ibis</guid><title>VGL Guide — IBIS</title><description>Decision-making and argumentation.</description><link>https://vithanco.com/developers/vgl/notation-reference/ibis</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="ibis">IBIS</h1>
 <p>Decision-making and argumentation.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -1140,12 +1143,12 @@ vview context "System Context View: Internet Banking System" {
     edge ans1 -&gt; con_load: objects_to;
     edge con_load -&gt; q_perf: con_questions_question [style: dashed; weight: 5];
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference</guid><title>VGL Guide — Notation reference</title><description>"One section per built-in notation: its node types, its edge types, and a"</description><link>https://vithanco.com/developers/vgl/notation-reference</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<p>One section per built-in notation: its node types, its edge types, and a complete worked example. Edge types constrain which connections make sense in the notation's domain, and most are inferred from the node types, so you rarely name one explicitly.</p>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference</guid><title>VGL Guide — Notation reference</title><description>"One section per built-in notation: its node types, its edge types, and a"</description><link>https://vithanco.com/developers/vgl/notation-reference</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<p>One section per built-in notation: its node types, its edge types, and a complete worked example. Edge types constrain which connections make sense in the notation's domain, and most are inferred from the node types, so you rarely name one explicitly.</p>
 <p>The editor's <strong>Examples…</strong> picker loads ready-made graphs straight into the text area, and most of the examples below are the same graph. Where the guide's version is the simpler one, the note under the example says so — the editor carries a fuller variant worth opening. Some of the editor's examples have no counterpart here, such as further IBIS graphs and one showing folded groups. The syntax examples in <a href="https://vithanco.com/developers/vgl/concepts/%23type-inference-and-minimal-syntax">Concepts</a> are guide-only.</p>
 <h2 id="in-this-section">In this section</h2>
 <ul>
  <li><a href="https://vithanco.com/developers/vgl/notation-reference/ibis/">IBIS</a> — Decision-making and argumentation.</li>
- <li><a href="https://vithanco.com/developers/vgl/notation-reference/bbs/">BBS</a> — Benefit breakdown and analysis.</li>
+ <li><a href="https://vithanco.com/developers/vgl/notation-reference/bbs/">BBS</a> — Benefit Breakdown Structure: the plan at the heart of a business case, worked</li>
  <li><a href="https://vithanco.com/developers/vgl/notation-reference/impact-mapping/">Impact Mapping</a> — A strategic planning graph showing goals, actors, impacts, and deliverables.</li>
  <li><a href="https://vithanco.com/developers/vgl/notation-reference/concept-map/">Concept Map</a> — Domain vocabulary as falsifiable propositions. The title is a Guiding</li>
  <li><a href="https://vithanco.com/developers/vgl/notation-reference/current-reality-tree-crt/">Current Reality Tree (CRT)</a> — Root cause analysis (Theory of Constraints), showing how causes lead to</li>
@@ -1160,7 +1163,7 @@ vview context "System Context View: Internet Banking System" {
  <li><a href="https://vithanco.com/developers/vgl/notation-reference/timeline/">Timeline</a> — Events across multiple tracks on a shared time axis, aligned by column.</li>
  <li><a href="https://vithanco.com/developers/vgl/notation-reference/c4/">C4</a> — Software-architecture diagrams in Simon Brown's C4 model: people, software</li>
  <li><a href="https://vithanco.com/developers/vgl/notation-reference/arithmetic/">Arithmetic</a> — Simple equations as diagrams, built for a kids' maths game: numbers, the four</li>
-</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notations</guid><title>VGL Guide — Notations</title><description>These notations are built in. Each has its own section in the</description><link>https://vithanco.com/developers/vgl/notations</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="notations">Notations</h1>
+</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notations</guid><title>VGL Guide — Notations</title><description>These notations are built in. Each has its own section in the</description><link>https://vithanco.com/developers/vgl/notations</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="notations">Notations</h1>
 <p>These notations are built in. Each has its own section in the <a href="https://vithanco.com/developers/vgl/notation-reference/">notation reference</a>, giving its node types, its edge types and a complete worked example.</p>
 <table>
  <thead>
@@ -1176,7 +1179,7 @@ vview context "System Context View: Internet Banking System" {
   </tr>
   <tr>
    <td><a href="https://vithanco.com/developers/vgl/notation-reference/bbs/"><strong>BBS</strong></a></td>
-   <td>benefit breakdown and analysis</td>
+   <td>the plan at the heart of a business case</td>
   </tr>
   <tr>
    <td><a href="https://vithanco.com/developers/vgl/notation-reference/impact-mapping/"><strong>ImpactMapping</strong></a></td>
@@ -1314,7 +1317,7 @@ vview context "System Context View: Internet Banking System" {
  <li><em>error</em> — an operator with more than one first operand, second operand or result.</li>
 </ul>
 <p>More quality warnings come from elsewhere: a node with no relationships at all, a <a href="https://vithanco.com/developers/vgl/notations/%23diagram-logic-and-junctors">redundant junctor</a>, an <a href="https://vithanco.com/developers/vgl/grammar/">unknown node or edge type</a>, and a node placed where its notation's <a href="https://vithanco.com/developers/vgl/user-defined-notations-vnotation/%23detailedby-a-hierarchical-notation">detailings</a> do not allow, and an <a href="https://vithanco.com/developers/vgl/concepts/%23attributes">attribute</a> whose value is not of its type (<code>fontsize: big</code>,</p>
-<p><code>backgroundColor: chartreuse3</code>, <code>isFolded: maybe</code>), which is drawn as if it were not there, and an attribute <a href="https://vithanco.com/developers/vgl/concepts/%23attributes">given twice</a>.</p>
+<p><code>backgroundColor: chartreuse3</code>, <code>isFolded: maybe</code>), which is drawn as if it were not there, and an attribute <a href="https://vithanco.com/developers/vgl/concepts/%23attributes">given twice</a>. A <a href="https://vithanco.com/developers/vgl/concepts/%23views">view</a> rule naming an id the model lacks is warned about when that view is drawn. Three more are about the drawing, so the same document can get them after one layout and not after another: an edge whose line winds back and forth, usually around labels in its way; an edge the layout could not route, an <em>error</em>, because it is drawn as a plain straight line without arrowhead or label; and nodes drawn on top of each other.</p>
 <h3 id="extensions">Extensions</h3>
 <p>Extensions add cross-cutting node types to any notation, listed after it and comma-separated:</p>
 <pre><code class="language-vgl fragment">vgraph myGraph: ConceptMap, Annotation "My Diagram" { ... }
@@ -1343,7 +1346,7 @@ vview context "System Context View: Internet Banking System" {
     edge c1 -&gt; a1
     edge c2 -&gt; w1
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/concepts</guid><title>VGL Guide — Concepts</title><description>Every VGL document declares a notation, which fixes the node and edge types</description><link>https://vithanco.com/developers/vgl/concepts</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<h1 id="concepts">Concepts</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/concepts</guid><title>VGL Guide — Concepts</title><description>Every VGL document declares a notation, which fixes the node and edge types</description><link>https://vithanco.com/developers/vgl/concepts</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<h1 id="concepts">Concepts</h1>
 <h3 id="the-document">The document</h3>
 <p>Every VGL document declares a notation, which fixes the node and edge types available:</p>
 <pre><code>vgraph &lt;graph_id&gt;: &lt;NOTATION&gt; "&lt;graph_label&gt;" {
@@ -1401,7 +1404,8 @@ vview containers "Containers" [layoutDirection: leftToRight] {
 <p>A view also chooses <em>what</em> it shows, with rules applied in order. <code>include</code> and</p>
 <p><code>exclude</code> take a selector — <code>node</code>/<code>group</code> ids, <code>node type:</code>/<code>group type:</code> names, or <code>*</code> — optionally widened by <code>+n</code> (n neighbourhoods either way),</p>
 <p><code>downstream n</code> or <code>upstream n</code>; <code>expand n</code> widens the result so far. A neighbourhood is what hovering a node lights, so a claim is never cut in half:</p>
-<p><code>downstream 1</code> from one input of an AND also brings its other inputs. A view whose first rule is <code>include</code> starts empty, any other starts with everything. Selectors always read the model, never what earlier rules left. Edges are never selected: one shows when both its ends do, and where a view hides the middle of a chain it draws a dotted derived edge instead (<code>derivedEdges: false</code> turns them off). A rule chooses elements and sets nothing.</p>
+<p><code>downstream 1</code> from one input of an AND also brings its other inputs. A view whose first rule is <code>include</code> starts empty, any other starts with everything. Selectors always read the model, never what earlier rules left. Edges are never selected: one shows when both its ends do, and where a view hides the middle of a chain it draws a dotted derived edge instead (<code>derivedEdges: false</code> turns them off). A rule chooses elements and sets nothing. A rule naming a <code>node</code> or</p>
+<p><code>group</code> id the model lacks chooses nothing, and the quality report warns about it whenever that view is drawn, so a misspelt id does not go unnoticed.</p>
 <pre><code class="language-vgl">vview journey "Customer journey" {
     include node customer downstream 2;
     exclude node type: Database;
@@ -1480,7 +1484,7 @@ node ude1: UndesirableEffect "Suppliers display a less uniform front";
     edge a1 -&gt; p1;      // inferred: supports
     edge a1 -&gt; c1;      // inferred: objects_to
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl</guid><title>Vithanco Graph Language (VGL) Guide</title><description>Learn the VGL syntax for creating and editing graphs in text format</description><link>https://vithanco.com/developers/vgl</link><pubDate>Thu, 10 Dec 2026 20:00:30 +0100</pubDate><content:encoded><![CDATA[<p>VGL is a human-readable text format for creating and editing graphs — a declarative syntax for nodes, edges, groups and their attributes.</p>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl</guid><title>Vithanco Graph Language (VGL) Guide</title><description>Learn the VGL syntax for creating and editing graphs in text format</description><link>https://vithanco.com/developers/vgl</link><pubDate>Sat, 12 Dec 2026 17:46:31 +0100</pubDate><content:encoded><![CDATA[<p>VGL is a human-readable text format for creating and editing graphs — a declarative syntax for nodes, edges, groups and their attributes.</p>
 <ul>
  <li><a href="https://vithanco.com/developers/vgl/concepts/">Concepts</a></li>
  <li><a href="https://vithanco.com/developers/vgl/notations/">Notations</a></li>
@@ -1503,60 +1507,173 @@ node ude1: UndesirableEffect "Suppliers display a less uniform front";
  <li><a href="https://vithanco.com/developers/vgl/grammar/">Grammar</a></li>
 </ul>
 <h2 id="best-practices">Best practices</h2>
-<p>Choose descriptive ids (<code>security_question</code>, not <code>n1</code>) and name them consistently. Let edge types be inferred. Use groups to reflect the domain's real hierarchy, and comments to explain the relationships that are not obvious. Start minimal and add attributes only where they earn their place.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vithanco2vgl</guid><title>Converting Old Vithanco Documents to VGL</title><description>A free command line tool that converts documents from the original Vithanco Mac app into VGL text files.</description><link>https://vithanco.com/tools/vithanco2vgl</link><pubDate>Thu, 10 Dec 2026 03:53:24 +0100</pubDate><content:encoded><![CDATA[<p>If you have diagrams from the original Vithanco Mac app — files ending in</p>
-<p><code>.vithanco</code>, <code>.ibisVT</code>, <code>.tocVT</code> or <code>.cmapVT</code> — <strong>vithanco2vgl</strong> turns them into <a href="https://vithanco.com/developers/vgl/">VGL</a>, the text format Vithanco reads today. Your originals are never modified.</p>
-<p><strong><a href="https://vithanco.com/tools/vithanco2vgl.zip">Download vithanco2vgl</a></strong> — 5.4 MB.</p>
-<p>Free, signed and notarised by Apple, so it runs without a security warning. It needs macOS 15 or later, and works on both Apple Silicon and Intel Macs.</p>
-<h2 id="installing">Installing</h2>
-<p>Unzip it. You get a folder holding two items:</p>
-<pre><code>vithanco2vgl/
-    vithanco2vgl                              the tool
-    VithancoDataModel_VithancoDataModel.bundle  the old document format
-</code></pre>
-<p><strong>Keep them together.</strong> The tool reads the old file format out of that bundle and will not start without it. Move the whole folder somewhere sensible and call the tool by its path, or put both items on your <code>PATH</code>.</p>
-<h2 id="converting">Converting</h2>
-<p>Point it at a document to see the VGL:</p>
-<pre><code>vithanco2vgl "Why Vithanco.vithanco"
-</code></pre>
-<p>Point it at a folder to convert everything in it, writing each <code>.vgl</code> next to its original. Add <code>-r</code> to include subfolders:</p>
-<pre><code>vithanco2vgl -r ~/Documents/Diagrams
-</code></pre>
-<p>Other options: <code>-v</code> lists what each conversion had to change, <code>--force</code> overwrites <code>.vgl</code> files that already exist, and <code>--inspect</code> reports what a document contains — its notation, its node types, and how many nodes use each — without converting anything.</p>
-<h2 id="what-comes-across">What comes across</h2>
-<p>Nodes, edges, labels, links, annotations, groups with their folded state and colour, line widths and document metadata all carry over. Positions do not, and do not need to: neither format stores them, because both lay a diagram out from its structure.</p>
-<p>Icons are redrawn. A node type of your own gets the current Vithanco icon that means the same as its old one, or none where there is no match.</p>
-<p>The notation is read out of the document itself rather than guessed from the file extension, so IBIS, Concept Maps, Benefit Breakdown Structures, Decision Trees, Causal Loop Diagrams, Impact Maps and the Theory of Constraints notations all arrive as themselves. Documents saved by very early versions of the app, which recorded no notation identifier at all, are recognised by name.</p>
-<h2 id="what-it-tells-you">What it tells you</h2>
-<p>Two notations are never quite the same, and where the conversion had to make a judgement it says so — in the terminal with <code>-v</code>, and as a comment at the top of the <code>.vgl</code> it writes. A node type with no counterpart today keeps its own definition in a <code>vnotation</code> block rather than being dropped. A necessary condition that the old app drew pointing one way and VGL draws the other is turned round, and counted. Nothing is discarded quietly.</p>
-<p>If you defined your own notation in the old app, it comes across as a</p>
-<p><code>vnotation</code> block with its node types and colours intact, so the diagram still reads the way you drew it.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/integrations</guid><title>Vithanco in Your Editor and Your AI Assistant</title><description>Five ways to use Vithanco diagrams beyond the browser editor — Obsidian, VS Code, and a plugin and two MCP servers for AI assistants.</description><link>https://vithanco.com/tools/integrations</link><pubDate>Thu, 10 Dec 2026 03:53:24 +0100</pubDate><content:encoded><![CDATA[<p>The engine behind the <a href="https://vithanco.com/editor/">editor</a> — the one that reads VGL, enforces each notation's rules, lays the graph out and draws it — is compiled to WebAssembly and also ships in five other places: two editor extensions, a plugin that teaches AI assistants the methods, and two servers that let an assistant draw diagrams for you.</p>
-<p>They all produce identical diagrams, because they are all the same engine. And like the editor, each is free.</p>
+<p>Choose descriptive ids (<code>security_question</code>, not <code>n1</code>) and name them consistently. Let edge types be inferred. Use groups to reflect the domain's real hierarchy, and comments to explain the relationships that are not obvious. Start minimal and add attributes only where they earn their place.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/methods/BenefitMapping</guid><title>Benefit Mapping: Plan a Change with the End in Mind</title><description>Benefit Mapping plans a change initiative backwards from the benefits it should bring, and makes named people accountable for realising them.</description><link>https://vithanco.com/methods/BenefitMapping</link><pubDate>Sat, 12 Dec 2026 15:40:15 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-benefit-mapping">Why Benefit Mapping?</h2>
+<p>Benefit Mapping rests on two assumptions:</p>
+<ul>
+ <li>Benefits are realised when outcomes improve, or when the same outcomes are achieved with less effort.</li>
+ <li>A change initiative, agile or waterfall, only <em>enables</em> potential benefits. It does not deliver them. The benefits arrive when the organisation works differently.</li>
+</ul>
+<p>From these follows how to plan: <strong>start with the end in mind</strong>. Begin with the benefits, then identify the business changes they require, and only then the enablers the change initiative must deliver for those changes. Consider dis-benefits as well, and try to keep them small.</p>
+<p>Often enough we plan the other way around: someone falls in love with a new technology, system or product and then looks for its benefits. I believe this is one of the root causes of many failed projects.</p>
+<p>The method has three parts:</p>
+<ol>
+ <li>Identify the benefits.</li>
+ <li>Structure them in a <a href="https://vithanco.com/notations/Change/benefit-breakdown-structure">Benefit Breakdown Structure</a> (BBS), the plan at the heart of the business case.</li>
+ <li>Make individuals accountable for realising them.</li>
+</ol>
+<h2 id="part-1-identify-the-benefits">Part 1: Identify the Benefits</h2>
+<p>A business benefit is an advantage on behalf of a particular stakeholder or group of stakeholders. Benefits are therefore <em>owned</em> by the people who want to obtain value from the investment. Everything can be a benefit if you find a benefit owner; more on that in Part 3, and in <a href="https://vithanco.com/methods/typesOfBenefits">The Different Types of Benefits</a>.</p>
+<p>Consider the benefits the ultimate products of your change initiative.</p>
+<p>Start from what drives the investment: the issues, inside or outside the organisation, that mean it has to change. Then write down the investment objectives: what the situation should be once the investment is complete. They are normally a link to the organisation's strategy. Write these down. As so often, there is a superpower in making thoughts visible that would otherwise end up as unspoken assumptions.</p>
+<p>Benefits arise in three ways:</p>
+<ul>
+ <li><strong>Doing new things</strong>: the organisation, its staff or its trading partners can do things that were not possible before the investment, or do them in new ways.</li>
+ <li><strong>Doing things better</strong>: the organisation improves the performance of activities it must continue to do.</li>
+ <li><strong>Stopping doing things</strong>: the organisation stops doing things that are no longer needed to run the business successfully.</li>
+</ul>
+<p>Benefits also differ in how much is known about them before the investment is made: they can be observable, measurable, quantifiable or financial. <a href="https://vithanco.com/methods/typesOfBenefits">The Different Types of Benefits</a> explains each.</p>
+<p>Put both together and you get a capturing sheet. Place each benefit in one cell:</p>
+<table>
+ <thead>
+  <tr>
+   <th></th>
+   <th>Doing new things</th>
+   <th>Doing things better</th>
+   <th>Stopping doing things</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td><strong>Financial</strong></td>
+   <td></td>
+   <td></td>
+   <td></td>
+  </tr>
+  <tr>
+   <td><strong>Quantifiable</strong></td>
+   <td></td>
+   <td></td>
+   <td></td>
+  </tr>
+  <tr>
+   <td><strong>Measurable</strong></td>
+   <td></td>
+   <td></td>
+   <td></td>
+  </tr>
+  <tr>
+   <td><strong>Observable</strong></td>
+   <td></td>
+   <td></td>
+   <td></td>
+  </tr>
+ </tbody>
+</table>
+<p>The spread across the sheet shows the mix of financial and softer benefits, and the kinds of change you will need. It invites more discussion and evidence than a plain list of benefits.</p>
+<h2 id="part-2-structure-the-benefits-in-a-benefit-breakdown-structure">Part 2: Structure the Benefits in a Benefit Breakdown Structure</h2>
+<p>Now think backwards. Start at the investment objective and keep asking what is needed:</p>
+<ul>
+ <li>Which <strong>benefits</strong> does the objective need?</li>
+ <li>Which <strong>business changes</strong> does each benefit need? These are the new processes, behaviours and practices the organisation must adopt: process, people or technology changes. Be specific about each one. A business change creates its benefit each time it is carried out.</li>
+ <li>Which <strong>enablers</strong> does each business change need? These are what the change initiative delivers: a changed IT system, a new or trained team, a changed standard operating procedure.</li>
+</ul>
 <figure class="vgl-render img-std"> 
- <img src="https://vithanco.com/vgl-generated/vithanco-integrations.svg" alt="A Concept Map of how the Vithanco engine reaches editors and AI assistants" onclick="openLightbox(this)" /> 
+ <img src="https://vithanco.com/vgl-generated/benefit-mapping-schema.svg" alt="A Benefit Breakdown Structure from the project scope on the left, through the changes to the way we work, to the goals of the project and the investment objective on the right" onclick="openLightbox(this)" /> 
  <figcaption>
-  One engine, five surfaces
+  Start reading at the Investment Objective on the right, then think backwards.
  </figcaption> 
 </figure> 
-<h2 id="in-your-notes">In your notes</h2>
-<p>A fenced code block tagged <code>vgl</code> becomes a rendered diagram. Your note keeps the text; the reader sees the picture.</p>
+<p>Note where the scope of the change initiative ends: it delivers the enablers. The business changes happen in the receiving organisation, which must work differently for the benefits to arrive.</p>
+<p>If you want, and I highly encourage this, break the enablers down to a level of detail that lets people understand the initiative's complexity. Enablers then depend on other enablers. A business change rarely rests on a single enabler. But don't try to model all the details upfront: the understanding of the initiative will change over time. Drill down for the enablers the project is working on.</p>
+<p>The <a href="https://vithanco.com/notations/Change/benefit-breakdown-structure">Benefit Breakdown Structure notation</a> describes how to draw and read the diagram.</p>
+<h3 id="one-benefit-at-a-time">One benefit at a time</h3>
+<p>Benefit Mapping fits agile ways of working well:</p>
 <ul>
- <li><strong><a href="https://vithanco.com/tools/integrations/obsidian/">Obsidian</a></strong> — rendered in reading view.</li>
- <li><strong><a href="https://vithanco.com/tools/integrations/vscode/">Visual Studio Code</a></strong> — rendered in the built-in Markdown preview.</li>
+ <li>Create a BBS for each benefit.</li>
+ <li>Focus on one benefit at a time and enable it, in the order of their cost/benefit assessment.</li>
+ <li>You might not want to pursue every benefit.</li>
+ <li>Keep the BBS updated. New information about a benefit can change the plan and the order in which the benefits are enabled.</li>
 </ul>
-<p>Both work the same way and share three properties worth knowing:</p>
-<p><strong>Every notation.</strong> IBIS, Concept Map, Causal Loop Diagram, Timeline, Decision Tree, Goal Tree, Impact Mapping, Benefit Breakdown Structure, Attack-Defense Tree, and the full Theory of Constraints set — Current Reality Tree, Evaporating Cloud, Future Reality Tree, Prerequisite Tree, Transition Tree.</p>
-<p><strong>The rules, enforced.</strong> Each notation defines which node types may exist and which edges are legal between them. An invalid diagram is reported, not quietly drawn.</p>
-<p><strong>Nothing leaves your machine.</strong> The engine is embedded in the extension as WebAssembly. No server, no CDN, no network call, no "allow content" prompt — and it works on a plane.</p>
-<h2 id="from-your-ai-assistant">From your AI assistant</h2>
-<p><strong><a href="https://vithanco.com/tools/integrations/ai-assistants/">AI assistants</a></strong> — ask Claude, Gemini or another assistant to map a decision, and you get the diagram back, not a description of one.</p>
-<p>Assistants that install plugins — Claude Code, Gemini CLI, Codex, Cursor, Copilot — take the <a href="https://github.com/Vithanco/mapping-skills">mapping-skills</a> plugin: skills that teach the methods, and the engine to draw them as SVG on your machine. Those that only take a server use the MCP server, locally or hosted.</p>
-<p>Either way the assistant learns the notation rather than guessing at it, and every diagram comes back with a critique it can act on.</p>
-<h2 id="where-to-go-next">Where to go next</h2>
+<h3 id="case-study-a-technology-driven-change-initiative">Case study: a technology-driven change initiative</h3>
+<p>A project had a huge number of benefits, provided by senior management, all based on one new technology.</p>
+<p>In a benefit-driven initiative, many enablers come together to realise a few benefits. This project was the other way around: one technology was expected to deliver many benefits. Once each of those benefits was mapped backwards, the real BBS showed that every one of them needed its own business changes and enablers. The technology was only one enabler among many.</p>
+<h2 id="part-3-make-individuals-accountable">Part 3: Make Individuals Accountable</h2>
+<p>Accountability for benefits needs to be assigned to individuals. Actively managing and pursuing benefits makes their realisation much more likely.</p>
+<p>To find the right person, use the BBS. It shows the business changes a benefit needs. Find the business manager in whose area these changes fall, and make them commit to the benefit, or accept that there is no benefit. The project cannot change how a business area works; only the person responsible for that area can.</p>
+<p>The accountability framework:</p>
+<ol>
+ <li>Identify the benefit owners.</li>
+ <li>Agree on each benefit with its owner.</li>
+ <li>Turn the benefit owner into a stakeholder of the change initiative.</li>
+ <li>Adjust the BBS when a benefit changes.</li>
+ <li>Align regularly on the benefits, and keep the benefit registry up to date.</li>
+</ol>
+<h3 id="the-benefit-registry">The benefit registry</h3>
+<p>Record every benefit in a registry, one row per benefit:</p>
+<table>
+ <thead>
+  <tr>
+   <th>Benefit</th>
+   <th>Type</th>
+   <th>Change initiative</th>
+   <th>Owner</th>
+   <th>Measure</th>
+   <th>Baseline</th>
+   <th>Target</th>
+   <th>Due</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td>Less time to create a quote</td>
+   <td>Quantifiable</td>
+   <td>Quoting</td>
+   <td>Head of Contracts</td>
+   <td>Time between customer request and quote</td>
+   <td>2 hours</td>
+   <td>1 hour</td>
+   <td>Q1</td>
+  </tr>
+  <tr>
+   <td>Fewer invoice disputes</td>
+   <td>Measurable</td>
+   <td>Quoting</td>
+   <td>Head of Invoicing</td>
+   <td>Share of invoices disputed</td>
+   <td>20%</td>
+   <td>below 20%</td>
+   <td>Q1</td>
+  </tr>
+ </tbody>
+</table>
+<p>Keep one registry across the portfolio rather than one per project: benefits often materialise after a project has closed, and one registry lets you compare initiatives.</p>
+<h3 id="the-benefit-review">The benefit review</h3>
+<p>Review the benefits quarterly, led by the PMO lead or senior management, with the lead benefit owners and the change initiative managers. Share the registry and an up-to-date BBS with everyone beforehand.</p>
+<p>The review:</p>
 <ul>
- <li><strong><a href="https://vithanco.com/developers/vgl/">VGL Syntax Guide</a></strong> — the language all of these read.</li>
- <li><strong><a href="https://vithanco.com/notations/">Notations</a></strong> — what each diagram type is for.</li>
- <li><strong><a href="https://vithanco.com/editor/">The editor</a></strong> — try VGL in the browser, nothing to install.</li>
-</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/Change/benefit-breakdown-structure</guid><title>The Benefit Breakdown Structure (BBS) Notation</title><description>The Benefit Breakdown Structure (BBS) notation helps you visually plan project execution backwards from strategic intent to enablers.</description><link>https://vithanco.com/notations/Change/benefit-breakdown-structure</link><pubDate>Thu, 10 Dec 2026 03:53:24 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-the-bbs-notation">Why use the BBS Notation?</h2>
+ <li>confirms which planned benefits have been achieved;</li>
+ <li>identifies which expected benefits have not, and decides whether to act;</li>
+ <li>looks for unexpected benefits and dis-benefits, also from earlier initiatives;</li>
+ <li>asks why benefits were or were not achieved, and what that teaches future initiatives and the benefits management process itself.</li>
+</ul>
+<p>It ends with updated benefits, agreed next steps and updated lessons learned. Everybody can raise opinions and concerns openly, and a changed benefit needs its benefit owner's agreement.</p>
+<h2 id="read-more">Read More</h2>
+<p>The method follows the Cranfield approach to benefits management:</p>
+<ul>
+ <li>Peppard, Ward and Daniel: <a href="https://www.researchgate.net/publication/42795451_Managing_the_realization_of_business_benefits_from_IT_investments">Managing the Realization of Business Benefits from IT Investments</a>, MIS Quarterly Executive, 2007.</li>
+ <li>Ward, Daniel and Peppard: <a href="https://www.researchgate.net/publication/42795352">Building Better Business Cases for IT Investments</a>, MIS Quarterly Executive, 2008.</li>
+</ul>
+<p>It is fully compatible with Managing Successful Programmes (MSP): MSP's Business Change Manager is the benefit owner. MSP's benefit maps fall one step short for a single change initiative, but are useful at programme level.</p>
+<p>In the newsletter:</p>
+<ul>
+ <li><a href="https://newsletter.vithanco.com/p/a-roadmap-to-success">A Roadmap to Success</a></li>
+ <li><a href="https://newsletter.vithanco.com/p/guiding-success-through-the-benefit">Guiding Success Through the BBS</a></li>
+ <li><a href="https://newsletter.vithanco.com/p/the-patient-planner">The Patient Planner</a>: why to map the benefits before execution starts</li>
+ <li><a href="https://newsletter.vithanco.com/p/its-not-just-one-enabler">It's not just one Enabler</a></li>
+ <li><a href="https://newsletter.vithanco.com/p/crafting-harmony">Crafting Family Life</a>: Benefit Mapping for personal goals</li>
+ <li><a href="https://newsletter.vithanco.com/p/strategic-alliance">Strategic Alliance</a></li>
+</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/notations/Change/benefit-breakdown-structure</guid><title>The Benefit Breakdown Structure (BBS) Notation</title><description>The Benefit Breakdown Structure (BBS) notation draws the plan at the heart of a business case, from the investment objectives back to the enablers a project delivers.</description><link>https://vithanco.com/notations/Change/benefit-breakdown-structure</link><pubDate>Sat, 12 Dec 2026 09:47:28 +0100</pubDate><content:encoded><![CDATA[<h2 id="why-use-the-bbs-notation">Why use the BBS Notation?</h2>
+<p>A Benefit Breakdown Structure is the plan at the heart of a business case: it shows how an investment turns into the benefits it promises.</p>
 <p>Benefit Breakdown Structure diagrams are useful to plan and execute projects. A BBS diagram follows the <a href="https://www.franklincovey.com/courses/the-7-habits/habit-2/">Start with the end in mind idea:</a> We should start by analysing the intended benefits and then simply plan backwards:</p>
 <ol>
  <li>What is the strategic intent or investment objective? Why are we looking at planning a project? This should be a linkage to the overall company strategy. I am particularly fond of the idea of calling a project an investment.</li>
@@ -1617,7 +1734,46 @@ node ude1: UndesirableEffect "Suppliers display a less uniform front";
   </tr>
  </tbody>
 </table>
-<p>BBS uses <a href="https://vithanco.com/tools/Help/Expert_Concepts/diagram-logic/index.html">Necessary Condition Logic</a>.</p>
+<p>Every edge points toward the Investment Objectives: one level up, or within a level, where the second needs the first.</p>
+<table>
+ <thead>
+  <tr>
+   <th>From → To</th>
+   <th>Meaning</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td>Benefit → InvestmentObjective</td>
+   <td>This Benefit is necessary for the Investment Objective. Read: 'In order to achieve the Investment Objective, we must have this Benefit.'</td>
+  </tr>
+  <tr>
+   <td>BusinessChange → Benefit</td>
+   <td>This Business Change realises the Benefit. Read: 'In order to have the Benefit, we must make this Business Change.'</td>
+  </tr>
+  <tr>
+   <td>Enabler → BusinessChange</td>
+   <td>This Enabler makes the Business Change possible. Read: 'In order to make the Business Change, we must have this Enabler.'</td>
+  </tr>
+  <tr>
+   <td>InvestmentObjective → InvestmentObjective</td>
+   <td>One Investment Objective is necessary for another. Read: 'In order to achieve the second, we must achieve the first.'</td>
+  </tr>
+  <tr>
+   <td>Benefit → Benefit</td>
+   <td>One Benefit is necessary for another. Read: 'In order to have the second, we must have the first.'</td>
+  </tr>
+  <tr>
+   <td>BusinessChange → BusinessChange</td>
+   <td>One Business Change is necessary for another. Read: 'In order to make the second, we must make the first.'</td>
+  </tr>
+  <tr>
+   <td>Enabler → Enabler</td>
+   <td>One Enabler is necessary for another. Read: 'In order to have the second, we must have the first.'</td>
+  </tr>
+ </tbody>
+</table>
+<p>BBS uses <a href="https://vithanco.com/tools/Help/Expert_Concepts/diagram-logic/index.html">Necessary Condition Logic</a>: a node needs everything that points to it.</p>
 <h2 id="what-vithanco-checks">What Vithanco checks</h2>
 <ul>
  <li>Two nodes are joined at most once in each direction. <a class="see-it-flagged" href="https://vithanco.com/editor/%23vgl=vgraph%2520support%253A%2520BBS%2520%2522Support%2522%2520%257B%250A%2520%2520%2520%2520node%2520goal%253A%2520InvestmentObjective%2520%2522Answer%2520every%2520customer%2520within%2520a%2520day%2522%253B%250A%2520%2520%2520%2520node%2520faster%253A%2520Benefit%2520%2522Faster%2520replies%2522%253B%250A%2520%2520%2520%2520edge%2520faster%2520-%253E%2520goal%253A%2520requires_benefit%253B%250A%2520%2520%2520%2520edge%2520faster%2520-%253E%2520goal%253A%2520requires_benefit%253B%250A%257D" target="_blank" rel="noopener">See it flagged</a></li>
@@ -1625,7 +1781,7 @@ node ude1: UndesirableEffect "Suppliers display a less uniform front";
 <p>The checks every notation runs are listed on <a href="https://vithanco.com/notations/%23checks-every-notation-runs">the notations overview</a>.</p>
 <h2 id="try-bbs-yourself">Try BBS Yourself</h2>
 <p>Create and visualize your own Benefit Breakdown Structure diagram right here in your browser. Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see your diagram:</p>
-<iframe src="https://vithanco.com/vgraph/index.html%3Fsrc=/notations/Change/benefit-breakdown-structure/project.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive BBS Editor"></iframe>
+<iframe src="https://vithanco.com/vgraph/index.html%3Fsrc=/notations/Change/benefit-breakdown-structure/customer-satisfaction.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive BBS Editor"></iframe>
 <p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
 <p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="https://vithanco.com/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
 <h2 id="further-information">Further Information</h2>
@@ -1633,6 +1789,59 @@ node ude1: UndesirableEffect "Suppliers display a less uniform front";
  <li>You can read more about benefit realisation in this <a href="https://www.researchgate.net/publication/42795451_Managing_the_realization_of_business_benefits_from_IT_investments">article</a>.</li>
  <li>For more information on Benefits, please see <a href="https://vithanco.com/methods/typesOfBenefits">Types of Benefits</a></li>
  <li>Benefits are discussed in my <a href="https://newsletter.vithanco.com/t/benefit-realisation">newsletter</a></li>
+</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/vithanco2vgl</guid><title>Converting Old Vithanco Documents to VGL</title><description>A free command line tool that converts documents from the original Vithanco Mac app into VGL text files.</description><link>https://vithanco.com/tools/vithanco2vgl</link><pubDate>Thu, 10 Dec 2026 03:53:24 +0100</pubDate><content:encoded><![CDATA[<p>If you have diagrams from the original Vithanco Mac app — files ending in</p>
+<p><code>.vithanco</code>, <code>.ibisVT</code>, <code>.tocVT</code> or <code>.cmapVT</code> — <strong>vithanco2vgl</strong> turns them into <a href="https://vithanco.com/developers/vgl/">VGL</a>, the text format Vithanco reads today. Your originals are never modified.</p>
+<p><strong><a href="https://vithanco.com/tools/vithanco2vgl.zip">Download vithanco2vgl</a></strong> — 5.4 MB.</p>
+<p>Free, signed and notarised by Apple, so it runs without a security warning. It needs macOS 15 or later, and works on both Apple Silicon and Intel Macs.</p>
+<h2 id="installing">Installing</h2>
+<p>Unzip it. You get a folder holding two items:</p>
+<pre><code>vithanco2vgl/
+    vithanco2vgl                              the tool
+    VithancoDataModel_VithancoDataModel.bundle  the old document format
+</code></pre>
+<p><strong>Keep them together.</strong> The tool reads the old file format out of that bundle and will not start without it. Move the whole folder somewhere sensible and call the tool by its path, or put both items on your <code>PATH</code>.</p>
+<h2 id="converting">Converting</h2>
+<p>Point it at a document to see the VGL:</p>
+<pre><code>vithanco2vgl "Why Vithanco.vithanco"
+</code></pre>
+<p>Point it at a folder to convert everything in it, writing each <code>.vgl</code> next to its original. Add <code>-r</code> to include subfolders:</p>
+<pre><code>vithanco2vgl -r ~/Documents/Diagrams
+</code></pre>
+<p>Other options: <code>-v</code> lists what each conversion had to change, <code>--force</code> overwrites <code>.vgl</code> files that already exist, and <code>--inspect</code> reports what a document contains — its notation, its node types, and how many nodes use each — without converting anything.</p>
+<h2 id="what-comes-across">What comes across</h2>
+<p>Nodes, edges, labels, links, annotations, groups with their folded state and colour, line widths and document metadata all carry over. Positions do not, and do not need to: neither format stores them, because both lay a diagram out from its structure.</p>
+<p>Icons are redrawn. A node type of your own gets the current Vithanco icon that means the same as its old one, or none where there is no match.</p>
+<p>The notation is read out of the document itself rather than guessed from the file extension, so IBIS, Concept Maps, Benefit Breakdown Structures, Decision Trees, Causal Loop Diagrams, Impact Maps and the Theory of Constraints notations all arrive as themselves. Documents saved by very early versions of the app, which recorded no notation identifier at all, are recognised by name.</p>
+<h2 id="what-it-tells-you">What it tells you</h2>
+<p>Two notations are never quite the same, and where the conversion had to make a judgement it says so — in the terminal with <code>-v</code>, and as a comment at the top of the <code>.vgl</code> it writes. A node type with no counterpart today keeps its own definition in a <code>vnotation</code> block rather than being dropped. A necessary condition that the old app drew pointing one way and VGL draws the other is turned round, and counted. Nothing is discarded quietly.</p>
+<p>If you defined your own notation in the old app, it comes across as a</p>
+<p><code>vnotation</code> block with its node types and colours intact, so the diagram still reads the way you drew it.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/integrations</guid><title>Vithanco in Your Editor and Your AI Assistant</title><description>Five ways to use Vithanco diagrams beyond the browser editor — Obsidian, VS Code, and a plugin and two MCP servers for AI assistants.</description><link>https://vithanco.com/tools/integrations</link><pubDate>Thu, 10 Dec 2026 03:53:24 +0100</pubDate><content:encoded><![CDATA[<p>The engine behind the <a href="https://vithanco.com/editor/">editor</a> — the one that reads VGL, enforces each notation's rules, lays the graph out and draws it — is compiled to WebAssembly and also ships in five other places: two editor extensions, a plugin that teaches AI assistants the methods, and two servers that let an assistant draw diagrams for you.</p>
+<p>They all produce identical diagrams, because they are all the same engine. And like the editor, each is free.</p>
+<figure class="vgl-render img-std"> 
+ <img src="https://vithanco.com/vgl-generated/vithanco-integrations.svg" alt="A Concept Map of how the Vithanco engine reaches editors and AI assistants" onclick="openLightbox(this)" /> 
+ <figcaption>
+  One engine, five surfaces
+ </figcaption> 
+</figure> 
+<h2 id="in-your-notes">In your notes</h2>
+<p>A fenced code block tagged <code>vgl</code> becomes a rendered diagram. Your note keeps the text; the reader sees the picture.</p>
+<ul>
+ <li><strong><a href="https://vithanco.com/tools/integrations/obsidian/">Obsidian</a></strong> — rendered in reading view.</li>
+ <li><strong><a href="https://vithanco.com/tools/integrations/vscode/">Visual Studio Code</a></strong> — rendered in the built-in Markdown preview.</li>
+</ul>
+<p>Both work the same way and share three properties worth knowing:</p>
+<p><strong>Every notation.</strong> IBIS, Concept Map, Causal Loop Diagram, Timeline, Decision Tree, Goal Tree, Impact Mapping, Benefit Breakdown Structure, Attack-Defense Tree, and the full Theory of Constraints set — Current Reality Tree, Evaporating Cloud, Future Reality Tree, Prerequisite Tree, Transition Tree.</p>
+<p><strong>The rules, enforced.</strong> Each notation defines which node types may exist and which edges are legal between them. An invalid diagram is reported, not quietly drawn.</p>
+<p><strong>Nothing leaves your machine.</strong> The engine is embedded in the extension as WebAssembly. No server, no CDN, no network call, no "allow content" prompt — and it works on a plane.</p>
+<h2 id="from-your-ai-assistant">From your AI assistant</h2>
+<p><strong><a href="https://vithanco.com/tools/integrations/ai-assistants/">AI assistants</a></strong> — ask Claude, Gemini or another assistant to map a decision, and you get the diagram back, not a description of one.</p>
+<p>Assistants that install plugins — Claude Code, Gemini CLI, Codex, Cursor, Copilot — take the <a href="https://github.com/Vithanco/mapping-skills">mapping-skills</a> plugin: skills that teach the methods, and the engine to draw them as SVG on your machine. Those that only take a server use the MCP server, locally or hosted.</p>
+<p>Either way the assistant learns the notation rather than guessing at it, and every diagram comes back with a critique it can act on.</p>
+<h2 id="where-to-go-next">Where to go next</h2>
+<ul>
+ <li><strong><a href="https://vithanco.com/developers/vgl/">VGL Syntax Guide</a></strong> — the language all of these read.</li>
+ <li><strong><a href="https://vithanco.com/notations/">Notations</a></strong> — what each diagram type is for.</li>
+ <li><strong><a href="https://vithanco.com/editor/">The editor</a></strong> — try VGL in the browser, nothing to install.</li>
 </ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/tools/integrations/vscode</guid><title>Vithanco for Visual Studio Code</title><description>Render VGL diagrams inside VS Code's built-in Markdown preview, with no CDN and no content prompts.</description><link>https://vithanco.com/tools/integrations/vscode</link><pubDate>Tue, 8 Dec 2026 21:20:10 +0100</pubDate><content:encoded><![CDATA[<p>Any fenced block tagged <code>vgl</code> is replaced with the rendered diagram when you open VS Code's Markdown preview. There is no custom viewer to learn and no separate panel to arrange.</p>
 <pre><code class="language-markdown">```vgl
 vgraph decision: IBIS "Should we ship?" {
@@ -4103,53 +4312,7 @@ vgraph.engineVersion();               // "1.3.0"
 <p>Once you have created a CRT, you can begin to develop solutions to the problem. The solutions should address the root causes of the problem, not just the symptoms. By addressing the root causes, you can achieve lasting improvement.</p>
 <p>Here are some of the benefits of using CRTs:</p>
 <p>They help you to identify the root causes of problems. They help you to develop solutions that address the root causes of problems. They help you to improve the performance of systems. They help you to think more systemically. They help you to communicate your ideas more effectively. If you are looking for a powerful tool for problem-solving, then CRT is a great option. It is a simple tool to use, but it can be very effective in helping you to identify and address the root causes of problems.</p>
-<p>The process is complete when all UDEs are connected, and you can identify the single effect that requires modification for the most significant impact.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/methods/BenefitMapping</guid><title>Benefit Mapping: A Comprehensive Introduction</title><description>Learn how the Benefit Mapping method visually aligns strategic objectives, benefits, business changes, and enablers to drive project success.</description><link>https://vithanco.com/methods/BenefitMapping</link><pubDate>Fri, 14 Aug 2026 21:11:41 +0200</pubDate><content:encoded><![CDATA[<h2 id="why-benefit-mapping">Why Benefit Mapping?</h2>
-<p>Why is this method pivotal in achieving your goals, whether in personal development or organisational growth?</p>
-<ul>
- <li>The Benefit Mapping Method asks the right questions at the right time to ensure initiative/project success.</li>
- <li>Benefit mapping is more than a strategic tool; it's a roadmap to success. It helps clarify objectives, ensuring that every step you take is aligned with your end goals.</li>
- <li>In a world brimming with options and distractions, benefit mapping keeps you focused on what truly matters, streamlining efforts and enhancing efficiency.</li>
- <li>Foster a culture of collaboration and continuous improvement. Benefit mapping brings teams together, working towards common objectives and learning from each journey.</li>
- <li>Benefit Mapping uses a easy-to-understand but very useful visualisation of the understanding created, see <a href="https://vithanco.com/notations/Change/benefit-breakdown-structure">BBS Notation</a>.</li>
-</ul>
-<p>Join the many who have transformed their approach to planning and decision-making. Start your journey with benefit mapping today and pave the way for long-term success.</p>
-<figure class="img-std"> 
- <img src="https://vithanco.com/methods/BenefitMapping/BBS-Schema.jpg" alt="The basic structure of the Benefit Mapping outcome. Read more about" onclick="openLightbox(this)" /> 
- <figcaption>
-  The basic structure of the Benefit Mapping outcome. Read more about
- </figcaption> 
-</figure>
-<h2 id="what-is-benefit-mapping">What is Benefit Mapping?</h2>
-<p>In today's ever-evolving business landscape, organisations are constantly looking for methods to help them achieve their strategic objectives. One such technique that has gained prominence is 'Benefit Mapping'. It provides a clear structure to visualise (via Benefit Breakdown Structure) and realise the potential advantages of various business changes. Let's delve deeper into what Benefit Mapping entails and how it hinges on Strategic Objectives, Benefits, Business Changes, and Enablers.</p>
-<p><strong>1. Strategic Objective: The North Star</strong></p>
-<p>In any organisation, a Strategic Objective is the ultimate goal or a set of goals the organisation strives to achieve. It represents the long-term vision of where the company wants to go with an initiative in terms of market position, profitability, customer satisfaction, or any other metric deemed crucial for its success. These objectives can be broad, like 'Becoming a market leader in the next five years' or specific, like 'Increasing online sales by 15% in the next financial year'.</p>
-<p>Write these down. As so often, there is a superpower in making thoughts visible that would otherwise often end up as unspoken assumptions.</p>
-<p><strong>2. Benefits: The Milestones on the Journey</strong></p>
-<p>While a strategic objective sets the direction, how do we measure our progress along the way? That's where 'Benefits' come into play. Benefits are tangible or intangible positive outcomes (see previous articles) that accrue to an organisation due to specific business changes. They act as the signposts confirming that you're on the right path towards your strategic objective. For instance, an increase in customer retention rate, a rise in sales, or an enhancement in operational efficiency can all be classified as benefits.</p>
-<p>Agreed(!) Benefits are, therefore, what should be discussed much more in a project. A benefit is agreed upon if you find a stakeholder that signs up for this particular benefit (I wrote more about this <a href="https://vithanco.com/methods/typesOfBenefits">here</a>). Benefits are the tangible frame for the next two layers: Business Changes and Enablers (see below). Think of the agreed benefits as the End and the Business Changes and Enablers as the Means to achieve project success.</p>
-<p>Agreed benefits should be connected to the relevant objectives. Why would you aim at the benefits if you cannot connect them? Again, make assumptions visible and trigger discussions. It would be best if you achieved a shared understanding for all stakeholders.</p>
-<p><strong>3. Business Changes: The Path to Benefits</strong></p>
-<p>Now that we have set our sights on the strategic objective and understood the benefits, the question arises - how do we achieve these benefits? This is answered by implementing 'Business Changes'. These are modifications or transformations in the way an organisation operates. Business changes can be:</p>
-<ul>
- <li><em>Process-Oriented:</em> Changes in operational procedures, like adopting a new sales strategy.</li>
- <li><em>People-Oriented:</em> Changes affecting the workforce, such as training programs or organisational restructuring.</li>
- <li><em>Technology-Oriented:</em> Implementation of new systems or tools.</li>
-</ul>
-<p>Be specific about each business change. Each business change is expected to deliver one or multiple benefits which cumulatively contribute to achieving the strategic objective.</p>
-<p><strong>4. Enablers: The Tools to Facilitate Change</strong></p>
-<p>Change can only be realised with the right tools, be they physical, technological, or conceptual. 'Enablers' are factors that facilitate the implementation of business changes. For instance, a new software application can be an enabler for improving data analytics. Similarly, a change management workshop might be the enabler for smoothly transitioning to a new organisational structure.</p>
-<p>If you want, and I highly encourage this, then break down the enablers to a level of detail that allows people to understand the project’s complexity. This means that enablers are dependent on other enablers. But don't try to model all the details upfront. The understanding of the initiative will change over time. But drill down for those enablers that the project is working on.</p>
-<p><strong>Mapping It All Together</strong></p>
-<p>Benefit Mapping is essentially about drawing connections:</p>
-<ul>
- <li>Linking Strategic Objectives to the Benefits that signify their achievement.</li>
- <li>Connecting Benefits to the Business Changes that will bring them about.</li>
- <li>Tying Business Changes to the Enablers that will make these changes feasible.</li>
-</ul>
-<p>Be aware that the change initiative is typically only providing the enablers. The receiving organisation must act according to the business changes to achieve the benefits.</p>
-<p>Using a tool like Vithanco, you can easily put it all together and draw a simple-to-understand diagram that reflects the shared understanding of the change initiative.<br />Organisations can gain a clear picture (pun intended!)) of the journey ahead by visually representing these connections in a Benefit Breakdown Structure. They can prioritise actions, allocate resources efficiently, and ensure that every step taken is in sync with the overarching strategic objective.</p>
-<p><strong>Conclusion</strong></p>
-<p>Benefit Mapping is not just about creating a visual diagram but understanding the intricate relationships between objectives, benefits, changes, and enablers. It is a mindset to structure communications around change initiatives. By adopting this technique, organisations can navigate the complexities of business transformation with clarity and confidence. The Benefit Breakdown Structure, after all, is a guide to the treasure – and in this case, the treasure is the realisation of strategic objectives and, of course, benefits along the way.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/methods/AlignStakeholders</guid><title>Align Stakeholders</title><description>A method that will help you to ensure that all parties are fully aligned on whatever you do, whether it is operations or change.</description><link>https://vithanco.com/methods/AlignStakeholders</link><pubDate>Fri, 14 Aug 2026 21:11:41 +0200</pubDate><content:encoded><![CDATA[<blockquote>
+<p>The process is complete when all UDEs are connected, and you can identify the single effect that requires modification for the most significant impact.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/methods/AlignStakeholders</guid><title>Align Stakeholders</title><description>A method that will help you to ensure that all parties are fully aligned on whatever you do, whether it is operations or change.</description><link>https://vithanco.com/methods/AlignStakeholders</link><pubDate>Fri, 14 Aug 2026 21:11:41 +0200</pubDate><content:encoded><![CDATA[<blockquote>
  <p>"The single biggest problem in communication is the illusion that it has taken place." — George Bernard Shaw</p>
 </blockquote>
 <p>Efficiency in a team can only happen when all stakeholders—team members, senior management, and subject matter experts—are aligned. Without alignment, effort is wasted as people pull in different directions, often unaware that they are using the same words to mean different things.</p>
