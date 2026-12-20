@@ -104,6 +104,10 @@ img {
   margin: 1em auto;
 }
 
+pre {
+  overflow-x: auto;
+}
+
 table {
   width: 100%;
   border-collapse: collapse;
@@ -289,6 +293,20 @@ header {
   /* Allow a wide child (the full-width VGraph editor iframe) to overflow the
      850px article without forcing this flex item wider and shoving the aside. */
   min-width: 0;
+}
+
+/* The editor takes the whole width, so the side cards go below it. */
+.section-wrapper:has(#vgraph-editor-frame) {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.section-wrapper:has(#vgraph-editor-frame) article {
+  max-width: 100%;
+}
+
+.section-wrapper:has(#vgraph-editor-frame) .content > :not(iframe) {
+  max-width: 850px;
 }
 
 .index-wrapper article p,
@@ -1120,7 +1138,7 @@ footer div nav ul li a {
 
 @media only screen and (max-width: 768px) {
   .home {
-    padding: 100px 1rem 0;
+    padding: 1rem 1rem 0;
   }
 
   /* The catalog further down lists them too; on a phone they cost a screen. */
@@ -1151,7 +1169,8 @@ footer div nav ul li a {
 @media only screen and (max-width: 1024px) {
 
   .index-wrapper,
-  .section-wrapper {
+  .section-wrapper,
+  .item-wrapper {
     flex-direction: column;
     align-items: center;
     padding-inline: 1.5rem;
@@ -1164,23 +1183,14 @@ footer div nav ul li a {
   }
 
   .index-wrapper article,
-  .section-wrapper article {
+  .section-wrapper article,
+  .item-wrapper article {
     max-width: 100%;
   }
 }
 
-@media only screen and (max-width: 768px) {
-  header {
-    height: auto;
-    padding: 1rem 0;
-  }
-
-  .header-wrapper {
-    flex-direction: column;
-    gap: 1rem;
-    padding: 0 1rem;
-  }
-
+/* Between a phone and a desktop the menu still fits beside the logo, only smaller. */
+@media only screen and (max-width: 1200px) {
   .site-name p {
     font-size: 1.75rem;
   }
@@ -1191,14 +1201,53 @@ footer div nav ul li a {
   }
 
   .header-wrapper nav ul {
-    gap: 0.75rem;
-    flex-wrap: wrap;
-    justify-content: center;
+    gap: 0.5rem;
   }
 
   .header-wrapper nav ul li a {
     font-size: 0.8rem;
+    white-space: nowrap;
+  }
+}
+
+/* Below that the menu goes under the logo and may need two rows, so the header
+   takes its own space instead of floating over the page. */
+@media only screen and (max-width: 920px) {
+  header {
+    position: static;
+    height: auto;
+    padding: 0.75rem 0;
+  }
+
+  .header-wrapper {
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0 1rem;
+  }
+
+  .header-wrapper nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .header-wrapper nav ul li a,
+  .header-wrapper nav ul li a.selected {
     padding: 0.4rem 0.6rem;
+  }
+
+  .tag-wrapper,
+  .index-wrapper,
+  .section-wrapper,
+  .item-wrapper,
+  .page-wrapper,
+  .tagged-with__page__wrapper,
+  .home {
+    padding-top: 1rem;
+  }
+
+  .home h2,
+  .home-try {
+    scroll-margin-top: 1rem;
   }
 }
 
@@ -1215,7 +1264,6 @@ footer div nav ul li a {
   .section-wrapper,
   .tagged-with__page__wrapper {
     padding-inline: 2em;
-    padding-top: 100px;
   }
 
   .section-wrapper article img,
@@ -1224,20 +1272,23 @@ footer div nav ul li a {
     width: 100%;
   }
 
+  /* Wide tables scroll by themselves, and long links break, so the page never scrolls sideways. */
+  .content table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  .content {
+    overflow-wrap: break-word;
+  }
+
+  .tagged-with__page__wrapper {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
   .download-button img {
     width: 150px !important;
-  }
-
-  header {
-    height: 85px;
-  }
-
-  .header-wrapper {
-    gap: 0.125em;
-  }
-
-  .header-wrapper nav ul {
-    gap: 0.75em;
   }
 
   .header-wrapper nav ul li a {
