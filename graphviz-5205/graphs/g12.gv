@@ -1,0 +1,48 @@
+digraph g12 { rankdir=LR node [shape=box]
+n0
+n1
+n2
+n3 [width=0.99]
+n4 [width=3.41]
+n5
+n6
+n7 [width=3.41]
+n8
+n9
+n10
+subgraph cluster_0 { label="c0"
+n1
+n2
+n5
+n7
+n9
+}
+subgraph cluster_1 { label="c1"
+n0
+n4
+n6
+n8
+n10
+}
+n6 -> n2 [label="of into with"]
+n6 -> n9 [label="next data the\nlabel goes returns\nthen then"]
+n6 -> n10 [label="value when then then with"]
+n8 -> n2 [label="of with the value user of data"]
+n9 -> n1
+n3 -> n2 [label="of user returns next then"]
+n0 -> n8 [label="when calls state next"]
+n7 -> n3
+n2 -> n7
+n5 -> n2 [label="the returns when into"]
+n0 -> n8 [label="then with"]
+n5 -> n10
+n10 -> n1 [label="next then returns state into state calls of"]
+n8 -> n10
+n3 -> n4 [label="the"]
+n2 -> n8
+n6 -> n2 [label="next of returns\nof user user\nlabel"]
+n3 -> n9
+n5 -> n10
+n9 -> n2 [label="the of label"]
+n8 -> n3
+}

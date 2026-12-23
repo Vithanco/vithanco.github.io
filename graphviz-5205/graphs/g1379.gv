@@ -1,0 +1,55 @@
+digraph g1379 { ranksep=0.2 node [shape=box]
+n0
+n1 [width=3.32]
+n2 [width=3.88]
+n3
+n4 [width=3.94]
+n5 [width=2.83]
+n6
+n7
+n8
+n9
+n10
+n11 [width=2.22]
+n12
+n13
+subgraph cluster_0 { label="c0"
+n0
+n2
+n5
+n6
+n10
+n12
+n13
+}
+subgraph cluster_1 { label="c1"
+n1
+n3
+n4
+n7
+}
+n8 -> n12 [label="when then state label the"]
+n2 -> n12 [label="state"]
+n11 -> n5
+n6 -> n7 [label="value the when next the returns label"]
+n9 -> n5
+n1 -> n4 [label="state of when then"]
+n7 -> n11 [label="of data edge returns when with"]
+n9 -> n2 [label="edge value returns user when"]
+n4 -> n10 [label="calls"]
+n13 -> n12
+n13 -> n10
+n4 -> n5 [label="goes when value value value returns data"]
+n12 -> n6
+n0 -> n11 [label="next"]
+n10 -> n4
+n5 -> n11
+n2 -> n0 [label="the goes from edge"]
+n4 -> n7 [label="then then returns"]
+n11 -> n5 [label="calls"]
+n3 -> n4 [label="then from value then label"]
+n10 -> n11 [label="returns value from of from returns goes when"]
+n1 -> n13 [label="then with label"]
+n11 -> n7
+n0 -> n10
+}

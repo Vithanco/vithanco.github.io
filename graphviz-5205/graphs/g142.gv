@@ -1,0 +1,55 @@
+digraph g142 { rankdir=LR node [shape=box]
+n0
+n1
+n2 [width=2.99]
+n3
+n4 [width=2.32]
+n5
+n6 [width=1.62]
+n7
+n8
+n9
+n10
+n11
+n12
+subgraph cluster_0 { label="c0"
+n10
+n11
+n12
+}
+subgraph cluster_1 { label="c1"
+n1
+n2
+n3
+n6
+n9
+}
+subgraph cluster_2 { label="c2"
+n0
+n4
+n5
+}
+n5 -> n0
+n11 -> n3 [label="edge when of into calls calls"]
+n0 -> n9 [label="goes of value value calls"]
+n1 -> n7 [label="then with into into"]
+n0 -> n9
+n6 -> n10 [label="calls next of next label of from"]
+n12 -> n1 [label="state with"]
+n8 -> n12 [label="when goes next"]
+n10 -> n6 [label="value next goes returns returns returns"]
+n1 -> n9 [label="next calls next the"]
+n3 -> n11 [label="label when calls\ninto from returns\nthe user"]
+n4 -> n6
+n6 -> n4
+n3 -> n11
+n7 -> n3
+n2 -> n11
+n8 -> n7
+n1 -> n12
+n5 -> n6 [label="with data then"]
+n5 -> n11
+n11 -> n0
+n11 -> n9 [label="user state value data when"]
+n8 -> n0
+}

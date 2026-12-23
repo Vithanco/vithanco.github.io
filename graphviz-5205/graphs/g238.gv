@@ -1,0 +1,35 @@
+digraph g238 {  node [shape=box]
+n0
+n1
+n2
+n3
+n4
+n5
+n6
+n7 [width=3.58]
+n8 [width=2.48]
+subgraph cluster_0 { label="c0"
+n0
+n1
+n2
+n8
+}
+n1 -> n3 [label="then next"]
+n4 -> n6
+n5 -> n7 [label="data from from"]
+n8 -> n0
+n6 -> n4 [label="into"]
+n2 -> n6
+n8 -> n4
+n5 -> n6
+n4 -> n0 [label="data when user goes"]
+n4 -> n3 [label="from"]
+n4 -> n5 [label="edge then from"]
+n4 -> n0
+n7 -> n8 [label="next of user\ngoes data value\nuser with"]
+n6 -> n3 [label="when into value"]
+n5 -> n1
+n3 -> n5
+n1 -> n7 [label="of state"]
+n6 -> n0 [label="of user the\ndata then user"]
+}

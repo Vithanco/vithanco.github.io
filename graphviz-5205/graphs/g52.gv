@@ -1,0 +1,26 @@
+digraph g52 {  node [shape=box]
+n0
+n1
+n2
+n3
+n4
+n5 [width=2.32]
+n6
+n7
+subgraph cluster_0 { label="c0"
+n0
+n1
+n2
+n3
+n4
+}
+n1 -> n6
+n5 -> n2 [label="returns label when"]
+n0 -> n3 [label="state from into edge into label from goes"]
+n6 -> n1 [label="from with value state"]
+n2 -> n3 [label="with goes label from of the then"]
+n6 -> n0 [label="edge data with"]
+n0 -> n2 [label="into"]
+n1 -> n3 [label="then returns goes from"]
+n4 -> n0
+}

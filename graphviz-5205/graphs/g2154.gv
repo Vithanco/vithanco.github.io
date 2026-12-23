@@ -1,0 +1,41 @@
+digraph g2154 {  node [shape=box]
+n0
+n1
+n2
+n3
+n4 [width=1.41]
+n5
+n6
+n7
+n8 [width=2.37]
+n9
+n10 [width=2.45]
+subgraph cluster_0 { label="c0"
+n0
+n2
+n7
+n9
+n10
+}
+subgraph cluster_1 { label="c1"
+n1
+n3
+n4
+n6
+n8
+}
+n3 -> n0 [label="from when edge goes then then when from"]
+n4 -> n1 [label="label"]
+n6 -> n7
+n10 -> n1
+n3 -> n6
+n0 -> n10
+n8 -> n2 [label="user from with state into data"]
+n0 -> n5
+n2 -> n0
+n8 -> n1 [label="with when"]
+n4 -> n3 [label="when from into\nnext"]
+n9 -> n8
+n9 -> n10 [label="of with the\nwhen when"]
+n0 -> n1 [label="when state from goes when"]
+}

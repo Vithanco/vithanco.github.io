@@ -1,0 +1,21 @@
+digraph g4 {  node [shape=box]
+n0
+n1
+n2
+n3
+n4
+n5
+n6
+subgraph cluster_0 { label="c0"
+n0
+n1
+n5
+subgraph cluster_1 { label="c1"
+n6
+}
+}
+n5 -> n6
+n2 -> n0
+n2 -> n5 [label="into value next returns"]
+n4 -> n6 [label="calls with goes user user"]
+}

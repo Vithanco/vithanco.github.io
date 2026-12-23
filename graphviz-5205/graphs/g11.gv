@@ -1,0 +1,43 @@
+digraph g11 { ranksep=0.1 node [shape=box]
+n0 [width=1.21]
+n1 [width=3.38]
+n2 [width=2.81]
+n3
+n4 [width=2.88]
+n5 [width=2.86]
+n6 [width=0.80]
+n7
+n8
+n9
+n10 [width=1.81]
+subgraph cluster_0 { label="c0"
+n1
+n3
+n4
+n5
+n7
+n10
+}
+subgraph cluster_1 { label="c1"
+n9
+}
+subgraph cluster_2 { label="c2"
+n0
+n2
+n6
+n8
+}
+n8 -> n3
+n7 -> n0
+n7 -> n10 [label="returns when"]
+n8 -> n4 [label="data edge"]
+n6 -> n1
+n10 -> n0 [label="next"]
+n1 -> n9
+n10 -> n4 [label="when the user edge from"]
+n1 -> n0 [label="into goes state with goes from user data"]
+n6 -> n3 [label="the goes into data edge"]
+n2 -> n3 [label="when"]
+n6 -> n1 [label="value the then then"]
+n2 -> n9 [label="data into from"]
+}

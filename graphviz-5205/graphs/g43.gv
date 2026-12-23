@@ -1,0 +1,18 @@
+digraph g43 {  node [shape=box]
+n0
+n1 [width=2.62]
+n2 [width=3.52]
+n3
+subgraph cluster_0 { label="c0"
+n0
+n1
+}
+subgraph cluster_1 { label="c1"
+n2
+}
+n1 -> n0
+n0 -> n3 [label="with next from"]
+n2 -> n1 [label="of"]
+n0 -> n1 [label="with edge"]
+n3 -> n2 [label="into from label when of returns then into"]
+}

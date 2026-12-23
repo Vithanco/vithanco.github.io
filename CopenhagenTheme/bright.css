@@ -326,6 +326,11 @@ header {
   list-style: disc;
 }
 
+.content ol > li {
+  margin-left: 1.5em;
+  list-style: decimal;
+}
+
 .content a {
   text-decoration: underline;
   color: var(--accent);

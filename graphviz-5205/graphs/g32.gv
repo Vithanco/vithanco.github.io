@@ -1,0 +1,21 @@
+digraph g32 { rankdir=LR ranksep=0.1 node [shape=box]
+n0
+n1
+n2
+n3
+n4
+subgraph cluster_0 { label="c0"
+n1
+n2
+n4
+}
+n1 -> n2
+n1 -> n3 [label="of with"]
+n1 -> n3 [label="of"]
+n3 -> n2
+n3 -> n1 [label="label of calls value calls"]
+n1 -> n3
+n2 -> n3
+n3 -> n0
+n3 -> n1
+}

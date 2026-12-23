@@ -1,0 +1,40 @@
+digraph g2325 {  node [shape=box]
+n0
+n1 [width=2.36]
+n2
+n3 [width=2.09]
+n4 [width=2.56]
+n5
+n6 [width=3.95]
+n7 [width=3.16]
+n8
+n9
+n10
+n11
+subgraph cluster_0 { label="c0"
+n3
+n4
+n6
+n7
+n9
+n11
+}
+subgraph cluster_1 { label="c1"
+n0
+n1
+n2
+n8
+n10
+}
+n0 -> n6 [label="then edge when next value"]
+n9 -> n5
+n2 -> n8
+n7 -> n9 [label="calls when"]
+n2 -> n0 [label="with with data\nvalue from of\ndata"]
+n6 -> n7 [label="value returns state next state"]
+n7 -> n8 [label="calls then from next returns from edge when"]
+n4 -> n8 [label="from of calls\nthen data"]
+n2 -> n3 [label="then goes from"]
+n4 -> n8 [label="calls from goes label then"]
+n3 -> n8 [label="value next into"]
+}

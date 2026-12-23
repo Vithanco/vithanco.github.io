@@ -1,0 +1,32 @@
+digraph g63 { rankdir=LR node [shape=box]
+n0
+n1 [width=1.51]
+n2
+n3 [width=3.72]
+n4
+n5 [width=3.23]
+n6 [width=2.14]
+n7 [width=1.92]
+n8
+n9
+n10
+subgraph cluster_0 { label="c0"
+n0
+n2
+n5
+subgraph cluster_1 { label="c1"
+n6
+n8
+n9
+}
+}
+n9 -> n2
+n6 -> n7 [label="then"]
+n6 -> n1 [label="goes with"]
+n6 -> n10 [label="then"]
+n5 -> n10 [label="next edge user from then"]
+n4 -> n0 [label="edge"]
+n2 -> n6
+n8 -> n4 [label="of value then\nthe data next\nlabel label"]
+n7 -> n5 [label="value next returns"]
+}
