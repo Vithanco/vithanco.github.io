@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Vithanco</title><description>Use Visual Thinking to Improve Your Decision Making and Problem Solving Skills.</description><link>https://vithanco.com</link><language>en</language><lastBuildDate>Sat, 26 Dec 2026 08:18:00 +0100</lastBuildDate><pubDate>Sat, 26 Dec 2026 08:18:00 +0100</pubDate><ttl>250</ttl><atom:link href="https://vithanco.com/feed.rss" rel="self" type="application/rss+xml"/><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/grammar</guid><title>VGL Guide — Grammar</title><description>"Simplified BNF:"</description><link>https://vithanco.com/developers/vgl/grammar</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="grammar">Grammar</h1>
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Vithanco</title><description>Use Visual Thinking to Improve Your Decision Making and Problem Solving Skills.</description><link>https://vithanco.com</link><language>en</language><lastBuildDate>Sat, 26 Dec 2026 08:21:16 +0100</lastBuildDate><pubDate>Sat, 26 Dec 2026 08:21:16 +0100</pubDate><ttl>250</ttl><atom:link href="https://vithanco.com/feed.rss" rel="self" type="application/rss+xml"/><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/grammar</guid><title>VGL Guide — Grammar</title><description>"Simplified BNF:"</description><link>https://vithanco.com/developers/vgl/grammar</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="grammar">Grammar</h1>
 <p>Simplified BNF:</p>
 <pre><code>file         ::= vnotation* (document | metagraph) view*
 
@@ -71,7 +71,7 @@ comment      ::= "//" [^\n]*
  <li>Node ids must be unique throughout the document, and an edge may only reference nodes already declared.</li>
  <li>Semicolons are optional after nodes, edges, groups and standalone attributes.</li>
  <li>A node or edge type that is not valid for the notation is not an error: it becomes an <strong>unknown</strong> type, rendered bold red and reported as a quality warning, so a document always opens. Check the spelling.</li>
-</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/metagraph-visualising-a-notation</guid><title>VGL Guide — Metagraph (visualising a notation)</title><description>A notation is a graph — its node types are vertices and its edge types are</description><link>https://vithanco.com/developers/vgl/metagraph-visualising-a-notation</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="metagraph-visualising-a-notation">Metagraph (visualising a notation)</h1>
+</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/metagraph-visualising-a-notation</guid><title>VGL Guide — Metagraph (visualising a notation)</title><description>A notation is a graph — its node types are vertices and its edge types are</description><link>https://vithanco.com/developers/vgl/metagraph-visualising-a-notation</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="metagraph-visualising-a-notation">Metagraph (visualising a notation)</h1>
 <p>A notation <em>is</em> a graph — its node types are vertices and its edge types are edges — so it can be drawn directly. That is useful for documentation, for teaching, and for seeing how a <code>vnotation</code> you just wrote will actually look.</p>
 <pre><code>metagraph &lt;NotationName&gt; ["&lt;optional_label&gt;"]
 </code></pre>
@@ -84,7 +84,7 @@ comment      ::= "//" [^\n]*
     edge type: supports from: Hypothesis to: Concept
 }
 metagraph MyNotation
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/user-defined-notations-vnotation</guid><title>VGL Guide — User-defined notations (`vnotation`)</title><description>vnotation defines a notation schema inline in a VGL file, with no Swift</description><link>https://vithanco.com/developers/vgl/user-defined-notations-vnotation</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="user-defined-notations-vnotation">User-defined notations (<code>vnotation</code>)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/user-defined-notations-vnotation</guid><title>VGL Guide — User-defined notations (`vnotation`)</title><description>vnotation defines a notation schema inline in a VGL file, with no Swift</description><link>https://vithanco.com/developers/vgl/user-defined-notations-vnotation</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="user-defined-notations-vnotation">User-defined notations (<code>vnotation</code>)</h1>
 <p><code>vnotation</code> defines a notation schema inline in a VGL file, with no Swift changes. Everything a built-in notation provides — node types, edge types, layout direction — can be expressed this way.</p>
 <pre><code>vnotation &lt;Name&gt; [extends &lt;BuiltinNotation&gt;] {
     layoutDirection: &lt;topToBottom | leftToRight | rightToLeft | bottomToTop&gt;
@@ -290,7 +290,7 @@ vgraph rm1: RiskMap "Project Risk Map" {
 }
 </code></pre>
 <p>A vnotation can take extensions like any other notation:</p>
-<p><code>vgraph sm1: SimpleMap, Annotation "Annotated Map" { … }</code>.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/arithmetic</guid><title>VGL Guide — Arithmetic</title><description>"Simple equations as diagrams, built for a kids' maths game: numbers, the four"</description><link>https://vithanco.com/developers/vgl/notation-reference/arithmetic</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="arithmetic">Arithmetic</h1>
+<p><code>vgraph sm1: SimpleMap, Annotation "Annotated Map" { … }</code>.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/arithmetic</guid><title>VGL Guide — Arithmetic</title><description>"Simple equations as diagrams, built for a kids' maths game: numbers, the four"</description><link>https://vithanco.com/developers/vgl/notation-reference/arithmetic</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="arithmetic">Arithmetic</h1>
 <p>Simple equations as diagrams, built for a kids' maths game: numbers, the four operators, and an <code>Equals</code> node that checks them. Deliberately small — no chaining of operators and no variables.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -325,7 +325,7 @@ vgraph rm1: RiskMap "Project Risk Map" {
     edge timesOp -&gt; eqTimes: times_result;
 }
 </code></pre>
-<p>The editor's <em>Arithmetic — Right and Wrong</em> adds subtraction and division.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/c4</guid><title>VGL Guide — C4</title><description>"Software-architecture diagrams in Simon Brown's C4 model: people, software"</description><link>https://vithanco.com/developers/vgl/notation-reference/c4</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="c4">C4</h1>
+<p>The editor's <em>Arithmetic — Right and Wrong</em> adds subtraction and division.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/c4</guid><title>VGL Guide — C4</title><description>"Software-architecture diagrams in Simon Brown's C4 model: people, software"</description><link>https://vithanco.com/developers/vgl/notation-reference/c4</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="c4">C4</h1>
 <p>Software-architecture diagrams in Simon Brown's C4 model: people, software systems, containers, components and code, across four levels of zoom.</p>
 <p><strong>Node types.</strong> <code>Person</code>, <code>SoftwareSystem</code>, <code>Container</code>, <code>Database</code> (a container drawn as a cylinder), <code>Component</code> and <code>CodeElement</code>. A C4 "container" is a separately deployable unit — an app, service or datastore — <strong>not</strong> the box drawn around things.</p>
 <p><strong>Zoom is detailing.</strong> A Software System is detailed by Containers and Databases, a Container by Components, a Component by Code Elements. Write the element as a group of its node type, <code>group ibs: SoftwareSystem "…" { … }</code>: folded it is the element's card, unfolded the dashed boundary around its details. Being external is not a type; colour such a system per node with</p>
@@ -356,7 +356,7 @@ vview context "System Context View: Internet Banking System" {
     folded node type: SoftwareSystem;
 }
 </code></pre>
-<p>The editor's <em>C4 — Internet Banking System</em> is c4model.com's current example, modelled down to the code, with one view per diagram there: System Landscape, System Context, Container, Component (Backend) and Code (Core Banking System Adapter). The same file is <a href="examples/c4-internet-banking-views.vgl"><code>docs/examples/c4-internet-banking-views.vgl</code></a>; <a href="examples/c4-internet-banking.vgl"><code>docs/examples/c4-internet-banking.vgl</code></a> is its Container View on its own.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/timeline</guid><title>VGL Guide — Timeline</title><description>Events across multiple tracks on a shared time axis, aligned by column.</description><link>https://vithanco.com/developers/vgl/notation-reference/timeline</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="timeline">Timeline</h1>
+<p>The editor's <em>C4 — Internet Banking System</em> is c4model.com's current example, modelled down to the code, with one view per diagram there: System Landscape, System Context, Container, Component (Backend) and Code (Core Banking System Adapter). The same file is <a href="examples/c4-internet-banking-views.vgl"><code>docs/examples/c4-internet-banking-views.vgl</code></a>; <a href="examples/c4-internet-banking.vgl"><code>docs/examples/c4-internet-banking.vgl</code></a> is its Container View on its own.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/timeline</guid><title>VGL Guide — Timeline</title><description>Events across multiple tracks on a shared time axis, aligned by column.</description><link>https://vithanco.com/developers/vgl/notation-reference/timeline</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="timeline">Timeline</h1>
 <p>Events across multiple tracks on a shared time axis, aligned by column.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -393,7 +393,7 @@ vview context "System Context View: Internet Banking System" {
 </code></pre>
 <p>Timelines flow left to right, and groups become visual tracks. <code>alignGroup</code> is what puts nodes in the same column — TimePoints are optional, and <code>alignGroup</code> alone suffices for alignment.</p>
 <p>Each TimePoint renders as a filled dot on a horizontal baseline with its label centred below, and a dashed vertical guide descends through the diagram so a reader can trace from a year down to every Event in that column. The <code>sequence</code> arrows are suppressed, because the baseline already conveys order. A</p>
-<p><code>vnotation … extends Timeline</code> inherits this rendering.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/decision-tree</guid><title>VGL Guide — Decision Tree</title><description>Decision logic as questions, choices and outcomes, read top to bottom.</description><link>https://vithanco.com/developers/vgl/notation-reference/decision-tree</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="decision-tree">Decision Tree</h1>
+<p><code>vnotation … extends Timeline</code> inherits this rendering.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/decision-tree</guid><title>VGL Guide — Decision Tree</title><description>Decision logic as questions, choices and outcomes, read top to bottom.</description><link>https://vithanco.com/developers/vgl/notation-reference/decision-tree</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="decision-tree">Decision Tree</h1>
 <p>Decision logic as questions, choices and outcomes, read top to bottom.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -440,7 +440,7 @@ vview context "System Context View: Internet Banking System" {
     edge c3 -&gt; o1: choice_to_outcome;
     edge c4 -&gt; o3: choice_to_outcome;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/causal-loop-diagram-cld</guid><title>VGL Guide — Causal Loop Diagram (CLD)</title><description>"Systems analysis: what reinforces or balances what over time. Every element is a"</description><link>https://vithanco.com/developers/vgl/notation-reference/causal-loop-diagram-cld</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="causal-loop-diagram-cld">Causal Loop Diagram (CLD)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/causal-loop-diagram-cld</guid><title>VGL Guide — Causal Loop Diagram (CLD)</title><description>"Systems analysis: what reinforces or balances what over time. Every element is a"</description><link>https://vithanco.com/developers/vgl/notation-reference/causal-loop-diagram-cld</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="causal-loop-diagram-cld">Causal Loop Diagram (CLD)</h1>
 <p>Systems analysis: what reinforces or balances what over time. Every element is a Stock whose amount changes according to its incoming connections.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -475,7 +475,7 @@ vview context "System Context View: Internet Banking System" {
     edge population -&gt; crowding: same;
     edge crowding -&gt; deaths: same;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/attack-defense-tree-adtree</guid><title>VGL Guide — Attack-Defense Tree (ADTree)</title><description>Security modelling after Kordy et al. (2014), extending classical attack trees</description><link>https://vithanco.com/developers/vgl/notation-reference/attack-defense-tree-adtree</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="attack-defense-tree-adtree">Attack-Defense Tree (ADTree)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/attack-defense-tree-adtree</guid><title>VGL Guide — Attack-Defense Tree (ADTree)</title><description>Security modelling after Kordy et al. (2014), extending classical attack trees</description><link>https://vithanco.com/developers/vgl/notation-reference/attack-defense-tree-adtree</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="attack-defense-tree-adtree">Attack-Defense Tree (ADTree)</h1>
 <p>Security modelling after Kordy et al. (2014), extending classical attack trees with defense nodes at any level. Sufficient-cause logic: unjoined children are implicitly OR. The root can be an Attack or a Defense, which decides whether the proponent is the attacker or the defender.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -563,7 +563,7 @@ vview context "System Context View: Internet Banking System" {
     edge andOverpower -&gt; overpower: and_junctor_to_attack;
 }
 </code></pre>
-<p>The editor's <em>ADTree — Data Confidentiality</em> is the full Kordy tree, with firewalls, sensitivity training, a fire-escape break-in route and a strong-password attack subtree — and it leaves every edge type to inference.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/goal-tree</guid><title>VGL Guide — Goal Tree</title><description>Strategic planning with Theory of Constraints necessity logic (H. William</description><link>https://vithanco.com/developers/vgl/notation-reference/goal-tree</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="goal-tree">Goal Tree</h1>
+<p>The editor's <em>ADTree — Data Confidentiality</em> is the full Kordy tree, with firewalls, sensitivity training, a fire-escape break-in route and a strong-password attack subtree — and it leaves every edge type to inference.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/goal-tree</guid><title>VGL Guide — Goal Tree</title><description>Strategic planning with Theory of Constraints necessity logic (H. William</description><link>https://vithanco.com/developers/vgl/notation-reference/goal-tree</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="goal-tree">Goal Tree</h1>
 <p>Strategic planning with Theory of Constraints necessity logic (H. William Dettmer's Logical Thinking Process). The Goal Tree defines what an organization must achieve through a hierarchy of a single Goal, Critical Success Factors (CSFs), and Necessary Conditions (NCs). Height says nothing about importance: if the lowest NC fails, nothing above it happens. NCs may cross-connect between branches.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -621,7 +621,7 @@ vview context "System Context View: Internet Banking System" {
     edge nc8 -&gt; nc1: nc_to_nc;
     edge nc9 -&gt; nc3: nc_to_nc;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/evaporating-cloud-ec</guid><title>VGL Guide — Evaporating Cloud (EC)</title><description>"A conflict-resolution tool using necessary-condition logic — \"in order to"</description><link>https://vithanco.com/developers/vgl/notation-reference/evaporating-cloud-ec</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="evaporating-cloud-ec">Evaporating Cloud (EC)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/evaporating-cloud-ec</guid><title>VGL Guide — Evaporating Cloud (EC)</title><description>"A conflict-resolution tool using necessary-condition logic — \"in order to"</description><link>https://vithanco.com/developers/vgl/notation-reference/evaporating-cloud-ec</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="evaporating-cloud-ec">Evaporating Cloud (EC)</h1>
 <p>A conflict-resolution tool using necessary-condition logic — "in order to [Common Objective], we must [Need]" — flowing left-to-right from Common Objective to Conflict. Multiple necessary inputs are implicitly AND; OR is explicit.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -685,7 +685,7 @@ vview context "System Context View: Internet Banking System" {
     // Solution resolves by breaking assumption
     edge needB -&gt; sol: need_to_solution;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/prerequisite-tree-prt</guid><title>VGL Guide — Prerequisite Tree (PRT)</title><description>Planning with necessary-condition thinking, starting from the objective and</description><link>https://vithanco.com/developers/vgl/notation-reference/prerequisite-tree-prt</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="prerequisite-tree-prt">Prerequisite Tree (PRT)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/prerequisite-tree-prt</guid><title>VGL Guide — Prerequisite Tree (PRT)</title><description>Planning with necessary-condition thinking, starting from the objective and</description><link>https://vithanco.com/developers/vgl/notation-reference/prerequisite-tree-prt</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="prerequisite-tree-prt">Prerequisite Tree (PRT)</h1>
 <p>Planning with necessary-condition thinking, starting from the objective and working back to obstacles.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -750,7 +750,7 @@ vview context "System Context View: Internet Banking System" {
     edge obs4 -&gt; io1: obstacle_blocks_intermediate_objective;
     edge obs5 -&gt; io2: obstacle_blocks_intermediate_objective;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/transition-tree-trt</guid><title>VGL Guide — Transition Tree (TRT)</title><description>Step-by-step implementation planning (ToC). Shares CRT/FRT's node types but</description><link>https://vithanco.com/developers/vgl/notation-reference/transition-tree-trt</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="transition-tree-trt">Transition Tree (TRT)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/transition-tree-trt</guid><title>VGL Guide — Transition Tree (TRT)</title><description>Step-by-step implementation planning (ToC). Shares CRT/FRT's node types but</description><link>https://vithanco.com/developers/vgl/notation-reference/transition-tree-trt</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="transition-tree-trt">Transition Tree (TRT)</h1>
 <p>Step-by-step implementation planning (ToC). Shares CRT/FRT's node types but answers "how do we <em>cause</em> the change?", giving the step-by-step action sequence.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -819,7 +819,7 @@ vview context "System Context View: Internet Banking System" {
     // Given waterfall context is addressed by iterative process
     edge g2 -&gt; ie4: given_causes_intermediate;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/future-reality-tree-frt</guid><title>VGL Guide — Future Reality Tree (FRT)</title><description>Solution validation (ToC), showing how proposed solutions lead to desired</description><link>https://vithanco.com/developers/vgl/notation-reference/future-reality-tree-frt</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="future-reality-tree-frt">Future Reality Tree (FRT)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/future-reality-tree-frt</guid><title>VGL Guide — Future Reality Tree (FRT)</title><description>Solution validation (ToC), showing how proposed solutions lead to desired</description><link>https://vithanco.com/developers/vgl/notation-reference/future-reality-tree-frt</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="future-reality-tree-frt">Future Reality Tree (FRT)</h1>
 <p>Solution validation (ToC), showing how proposed solutions lead to desired outcomes. The same node types as CRT, both being sufficient-cause Theory of Constraints tools. The difference is use: FRT starts from solutions (<code>Changeable</code> injections) and builds upward to desirable effects.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -886,7 +886,7 @@ vview context "System Context View: Internet Banking System" {
     // Given competitive market affects outcomes
     edge g1 -&gt; ie2: given_causes_intermediate;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/current-reality-tree-crt</guid><title>VGL Guide — Current Reality Tree (CRT)</title><description>Root cause analysis (Theory of Constraints), showing how causes lead to</description><link>https://vithanco.com/developers/vgl/notation-reference/current-reality-tree-crt</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="current-reality-tree-crt">Current Reality Tree (CRT)</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/current-reality-tree-crt</guid><title>VGL Guide — Current Reality Tree (CRT)</title><description>Root cause analysis (Theory of Constraints), showing how causes lead to</description><link>https://vithanco.com/developers/vgl/notation-reference/current-reality-tree-crt</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="current-reality-tree-crt">Current Reality Tree (CRT)</h1>
 <p>Root cause analysis (Theory of Constraints), showing how causes lead to undesirable effects. Sufficient-cause logic, so multiple unjoined causes feeding one effect are implicitly OR; only AND is explicit.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -961,7 +961,7 @@ vview context "System Context View: Internet Banking System" {
     // Brand reputation affected but still positive
     edge ie2 -&gt; de1: intermediate_causes_desirable;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/concept-map</guid><title>VGL Guide — Concept Map</title><description>Domain vocabulary as falsifiable propositions. The title is a Guiding</description><link>https://vithanco.com/developers/vgl/notation-reference/concept-map</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="concept-map">Concept Map</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/concept-map</guid><title>VGL Guide — Concept Map</title><description>Domain vocabulary as falsifiable propositions. The title is a Guiding</description><link>https://vithanco.com/developers/vgl/notation-reference/concept-map</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="concept-map">Concept Map</h1>
 <p>Domain vocabulary as falsifiable propositions. The title is a <strong>Guiding Question</strong> that decides what belongs on the map, and every</p>
 <p><code>Concept → Relation → Concept</code> chain must read as a falsifiable sentence.</p>
 <p><strong>Node types</strong></p>
@@ -1001,7 +1001,7 @@ vview context "System Context View: Internet Banking System" {
 }
 </code></pre>
 <p>Relationships are nodes rather than edge labels, which is what makes the propositions readable: "Student learns Subject", "Subject requires Practice". Never leave a concept unconnected. Reuse a single <code>Relation</code> node when several concepts share it ("Dog is a Mammal", "Cat is a Mammal") — but note that a relation with <strong>both</strong> multiple inbound and multiple outbound edges asserts every combination: all n × m propositions must be valid. If any is circular or meaningless, split the relation.</p>
-<p>The editor's <em>ConceptMap — How Learning Works</em> is a variant of this map that names every edge type explicitly, including the <code>EmphasizedConcept</code> pair.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/impact-mapping</guid><title>VGL Guide — Impact Mapping</title><description>A strategic planning graph showing goals, actors, impacts, and deliverables.</description><link>https://vithanco.com/developers/vgl/notation-reference/impact-mapping</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="impact-mapping">Impact Mapping</h1>
+<p>The editor's <em>ConceptMap — How Learning Works</em> is a variant of this map that names every edge type explicitly, including the <code>EmphasizedConcept</code> pair.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/impact-mapping</guid><title>VGL Guide — Impact Mapping</title><description>A strategic planning graph showing goals, actors, impacts, and deliverables.</description><link>https://vithanco.com/developers/vgl/notation-reference/impact-mapping</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="impact-mapping">Impact Mapping</h1>
 <p>A strategic planning graph showing goals, actors, impacts, and deliverables.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -1038,7 +1038,7 @@ vview context "System Context View: Internet Banking System" {
     edge i2 -&gt; d3: impact_to_deliverable;
     edge i3 -&gt; d4: impact_to_deliverable;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/bbs</guid><title>VGL Guide — BBS</title><description>"Benefit Breakdown Structure: the plan at the heart of a business case, worked"</description><link>https://vithanco.com/developers/vgl/notation-reference/bbs</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="bbs">BBS</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/bbs</guid><title>VGL Guide — BBS</title><description>"Benefit Breakdown Structure: the plan at the heart of a business case, worked"</description><link>https://vithanco.com/developers/vgl/notation-reference/bbs</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="bbs">BBS</h1>
 <p>Benefit Breakdown Structure: the plan at the heart of a business case, worked backwards from what the investment must achieve. Its diagram logic is</p>
 <p><code>necessaryCondition</code>, so every arrow into a node is required.</p>
 <p><strong>Node types</strong></p>
@@ -1087,7 +1087,7 @@ vview context "System Context View: Internet Banking System" {
     edge chg1 -&gt; chg2;
     edge enb1 -&gt; enb2;
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/ibis</guid><title>VGL Guide — IBIS</title><description>Decision-making and argumentation.</description><link>https://vithanco.com/developers/vgl/notation-reference/ibis</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="ibis">IBIS</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference/ibis</guid><title>VGL Guide — IBIS</title><description>Decision-making and argumentation.</description><link>https://vithanco.com/developers/vgl/notation-reference/ibis</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="ibis">IBIS</h1>
 <p>Decision-making and argumentation.</p>
 <p><strong>Node types</strong></p>
 <ul>
@@ -1143,7 +1143,7 @@ vview context "System Context View: Internet Banking System" {
     edge ans1 -&gt; con_load: objects_to;
     edge con_load -&gt; q_perf: con_questions_question [style: dashed; weight: 5];
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference</guid><title>VGL Guide — Notation reference</title><description>"One section per built-in notation: its node types, its edge types, and a"</description><link>https://vithanco.com/developers/vgl/notation-reference</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<p>One section per built-in notation: its node types, its edge types, and a complete worked example. Edge types constrain which connections make sense in the notation's domain, and most are inferred from the node types, so you rarely name one explicitly.</p>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notation-reference</guid><title>VGL Guide — Notation reference</title><description>"One section per built-in notation: its node types, its edge types, and a"</description><link>https://vithanco.com/developers/vgl/notation-reference</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<p>One section per built-in notation: its node types, its edge types, and a complete worked example. Edge types constrain which connections make sense in the notation's domain, and most are inferred from the node types, so you rarely name one explicitly.</p>
 <p>The editor's <strong>Examples…</strong> picker loads ready-made graphs straight into the text area, and most of the examples below are the same graph. Where the guide's version is the simpler one, the note under the example says so — the editor carries a fuller variant worth opening. Some of the editor's examples have no counterpart here, such as further IBIS graphs and one showing folded groups. The syntax examples in <a href="https://vithanco.com/developers/vgl/concepts/%23type-inference-and-minimal-syntax">Concepts</a> are guide-only.</p>
 <h2 id="in-this-section">In this section</h2>
 <ul>
@@ -1163,7 +1163,7 @@ vview context "System Context View: Internet Banking System" {
  <li><a href="https://vithanco.com/developers/vgl/notation-reference/timeline/">Timeline</a> — Events across multiple tracks on a shared time axis, aligned by column.</li>
  <li><a href="https://vithanco.com/developers/vgl/notation-reference/c4/">C4</a> — Software-architecture diagrams in Simon Brown's C4 model: people, software</li>
  <li><a href="https://vithanco.com/developers/vgl/notation-reference/arithmetic/">Arithmetic</a> — Simple equations as diagrams, built for a kids' maths game: numbers, the four</li>
-</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notations</guid><title>VGL Guide — Notations</title><description>These notations are built in. Each has its own section in the</description><link>https://vithanco.com/developers/vgl/notations</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="notations">Notations</h1>
+</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/notations</guid><title>VGL Guide — Notations</title><description>These notations are built in. Each has its own section in the</description><link>https://vithanco.com/developers/vgl/notations</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="notations">Notations</h1>
 <p>These notations are built in. Each has its own section in the <a href="https://vithanco.com/developers/vgl/notation-reference/">notation reference</a>, giving its node types, its edge types and a complete worked example.</p>
 <table>
  <thead>
@@ -1346,7 +1346,7 @@ vview context "System Context View: Internet Banking System" {
     edge c1 -&gt; a1
     edge c2 -&gt; w1
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/concepts</guid><title>VGL Guide — Concepts</title><description>Every VGL document declares a notation, which fixes the node and edge types</description><link>https://vithanco.com/developers/vgl/concepts</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<h1 id="concepts">Concepts</h1>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl/concepts</guid><title>VGL Guide — Concepts</title><description>Every VGL document declares a notation, which fixes the node and edge types</description><link>https://vithanco.com/developers/vgl/concepts</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<h1 id="concepts">Concepts</h1>
 <h3 id="the-document">The document</h3>
 <p>Every VGL document declares a notation, which fixes the node and edge types available:</p>
 <pre><code>vgraph &lt;graph_id&gt;: &lt;NOTATION&gt; "&lt;graph_label&gt;" {
@@ -1484,7 +1484,7 @@ node ude1: UndesirableEffect "Suppliers display a less uniform front";
     edge a1 -&gt; p1;      // inferred: supports
     edge a1 -&gt; c1;      // inferred: objects_to
 }
-</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl</guid><title>Vithanco Graph Language (VGL) Guide</title><description>Learn the VGL syntax for creating and editing graphs in text format</description><link>https://vithanco.com/developers/vgl</link><pubDate>Sat, 26 Dec 2026 08:18:01 +0100</pubDate><content:encoded><![CDATA[<p>VGL is a human-readable text format for creating and editing graphs — a declarative syntax for nodes, edges, groups and their attributes.</p>
+</code></pre>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/developers/vgl</guid><title>Vithanco Graph Language (VGL) Guide</title><description>Learn the VGL syntax for creating and editing graphs in text format</description><link>https://vithanco.com/developers/vgl</link><pubDate>Sat, 26 Dec 2026 08:21:17 +0100</pubDate><content:encoded><![CDATA[<p>VGL is a human-readable text format for creating and editing graphs — a declarative syntax for nodes, edges, groups and their attributes.</p>
 <ul>
  <li><a href="https://vithanco.com/developers/vgl/concepts/">Concepts</a></li>
  <li><a href="https://vithanco.com/developers/vgl/notations/">Notations</a></li>
@@ -1507,7 +1507,73 @@ node ude1: UndesirableEffect "Suppliers display a less uniform front";
  <li><a href="https://vithanco.com/developers/vgl/grammar/">Grammar</a></li>
 </ul>
 <h2 id="best-practices">Best practices</h2>
-<p>Choose descriptive ids (<code>security_question</code>, not <code>n1</code>) and name them consistently. Let edge types be inferred. Use groups to reflect the domain's real hierarchy, and comments to explain the relationships that are not obvious. Start minimal and add attributes only where they earn their place.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/methods/5Whys</guid><title>Find the Root Cause with the 5 Whys</title><description>How to use the 5 Whys method</description><link>https://vithanco.com/methods/5Whys</link><pubDate>Sat, 26 Dec 2026 08:04:09 +0100</pubDate><content:encoded><![CDATA[<p>Today, we are looking at the <a href="https://en.wikipedia.org/wiki/Five_whys">5 Whys</a>, a simple method to find the root cause of an issue. It uses the same notation as <a href="https://vithanco.com/methods/self-coaching-with-ibis">self-coaching with IBIS</a>, but with only one question: "Why?"</p>
+<p>Choose descriptive ids (<code>security_question</code>, not <code>n1</code>) and name them consistently. Let edge types be inferred. Use groups to reflect the domain's real hierarchy, and comments to explain the relationships that are not obvious. Start minimal and add attributes only where they earn their place.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/methods/self-coaching-with-ibis</guid><title>Think Complex Issues Through with Self-Coaching</title><description>How to coach yourself through a complex issue by writing down questions, answers, pros and cons</description><link>https://vithanco.com/methods/self-coaching-with-ibis</link><pubDate>Sat, 26 Dec 2026 08:20:00 +0100</pubDate><content:encoded><![CDATA[<p>When I try to understand a complex issue in my head, I often end up in a rabbit hole:</p>
+<ul>
+ <li>I follow a chain of questions until I forget how I got there.</li>
+ <li>I spend time on a minor aspect without realising that it is minor.</li>
+ <li>I can't tell whether I worked on the most important question.</li>
+</ul>
+<p>This is not surprising. We can only keep <a href="https://en.wikipedia.org/wiki/The_Magical_Number_Seven,_Plus_or_Minus_Two">a few chunks of information</a> in our head at the same time. And once we like an answer, we tend to look for evidence that supports it instead of looking for other options (<a href="https://en.wikipedia.org/wiki/Confirmation_bias">confirmation bias</a>).</p>
+<p>What helps me is self-coaching, with the questions and answers written down.</p>
+<h2 id="what-is-self-coaching">What is Self-Coaching?</h2>
+<p>A coach generally doesn't give advice. A coach asks questions and listens, and you find the answers yourself. In self-coaching, you are both: the coach and the coachee.</p>
+<p>The <a href="https://kneupner.de/visual/the-coaching-habit">best questions are straightforward</a>. They are open and don't judge. My favourite is "What else?".</p>
+<p>I tried self-coaching in my head, with moderate success: I still ended up in the rabbit hole. It got better once I had the questions and answers in front of me.</p>
+<h2 id="the-notation">The Notation</h2>
+<p>I use <a href="https://vithanco.com/notations/IBIS/index">IBIS</a> diagrams for this. They have four elements:</p>
+<ul>
+ <li><strong>Questions</strong></li>
+ <li><strong>Answers</strong> or ideas</li>
+ <li><strong>Pros</strong>, which support an answer</li>
+ <li><strong>Cons</strong>, which speak against an answer</li>
+</ul>
+<p>You can attach a question to any element. You can question a question ("Why is this relevant?"), an answer ("Is this realistic?") or a pro or con ("Do we have data for this?").</p>
+<p><a href="https://www.goodreads.com/book/show/325731.Dialogue_Mapping">Dialogue Mapping</a> uses the same four elements to capture the discussion of a whole group.</p>
+<p>Here is an example:</p>
+<figure class="vgl-render img-std"> 
+ <img src="https://vithanco.com/vgl-generated/self-coaching-ibis.svg" alt="An IBIS graph for the question How can I think difficult questions through, with four answers and their pros and cons" onclick="openLightbox(this)" /> 
+ <figcaption>
+  Four ways to think a difficult question through
+ </figcaption> 
+</figure> 
+<p>You don't need a tool for this. A text editor or a piece of paper is enough. Write one element per line, indent it under the element it belongs to, end questions with a question mark and start pros and cons with "+" or "-". This is a part of the same example:</p>
+<pre><code class="language-text">How can I think difficult questions through?
+    Work with a coach
+        + Excellent if you have a good coach
+        - A coach is not always available
+    Write it down as text
+        + We are all used to this from school
+        - Text is very linear
+            Why is that an issue?
+                It is difficult to follow many layers of questions and answers
+</code></pre>
+<h2 id="the-method">The Method</h2>
+<p>Adapt these steps to your needs.</p>
+<ol>
+ <li><strong>Write everything down.</strong> Start with the question you want to answer, the root question. Add the answers you already have, their obvious pros and cons, and any follow-on questions.</li>
+ <li><strong>Review your questions.</strong> Change them or add new ones where it helps.</li>
+ <li><strong>Review your pros and cons.</strong> Check the ones you have and look for others.</li>
+ <li><strong>Add more answers.</strong> Ask yourself: "What else?"</li>
+</ol>
+<p>Repeat steps 2 to 4 until your inner coach has no more questions. Then you can decide, knowing that you did a reasonably good job.</p>
+<p>These checks help when you review your questions:</p>
+<ul>
+ <li>Is this the right question? Especially the root question might not be aligned with your goals.</li>
+ <li>Is it open? Closed, rhetorical or leading questions limit the answers. Reformulate them.</li>
+ <li>Are all terms clear? If somebody could define a term differently, add a question about it.</li>
+</ul>
+<p>And these when you review your pros and cons:</p>
+<ul>
+ <li>Are they valid? Can you trust the data behind them?</li>
+ <li>Based on which criteria do you like or dislike an answer? Add the criteria to the diagram.</li>
+ <li>Which other pros and cons do you see?</li>
+</ul>
+<p>It also helps to show the diagram to somebody else. They can follow your thoughts easily, and they will see things that you missed. The same is true for yourself: you can come back years later and still understand why you decided the way you did.</p>
+<h2 id="two-more-thoughts">Two More Thoughts</h2>
+<ul>
+ <li><strong>Self-coaching doesn't replace a coach.</strong> You will not challenge all of your own assumptions, as it takes training to even see them. In a critical situation, a coach is always a good idea. The diagram then helps you to explain your thoughts quickly.</li>
+ <li><strong>Have more than two options.</strong> This is one of the lessons I took from the book <a href="https://www.goodreads.com/book/show/15798078-decisive">Decisive</a> by the Heath brothers, and the reason why I like "What else?" so much. This <a href="https://www.youtube.com/watch?v=eY3ivHv7J7s">video</a> is a good summary.</li>
+</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/methods/5Whys</guid><title>Find the Root Cause with the 5 Whys</title><description>How to use the 5 Whys method</description><link>https://vithanco.com/methods/5Whys</link><pubDate>Sat, 26 Dec 2026 08:04:09 +0100</pubDate><content:encoded><![CDATA[<p>Today, we are looking at the <a href="https://en.wikipedia.org/wiki/Five_whys">5 Whys</a>, a simple method to find the root cause of an issue. It uses the same notation as <a href="https://vithanco.com/methods/self-coaching-with-ibis">self-coaching with IBIS</a>, but with only one question: "Why?"</p>
 <h2 id="example-the-car-doesn-t-start">Example: The Car Doesn't Start</h2>
 <p>Imagine your car doesn't start one morning. Why? The battery is dead. You could stop here, get a new battery and carry on. But would that solve the issue?</p>
 <p>So, you keep asking:</p>
@@ -4257,60 +4323,7 @@ vgraph.engineVersion();               // "1.3.0"
 <p>What to do? Turn it around! If you identified the benefit owners early on, you must work with them throughout the project. Keep the benefits owners informed during the process and double-check whether the proposed solution fits the problems. Make changes to the solution if needed. Adjust benefit size if required. But ensure throughout the process that you have the goodwill of the benefit owner (and still a viable project). Without them, the benefit will not be realised. You will need the full buy-in at the time the solution is ready. Or you could provide them with more but more minor changes, already testing the impact of later steps. This will provide you with significant insights for the rest of the project.</p>
 <p>So, as project manager, just set up regular meetings with your benefit owners and discuss where you are. We suggest a minimum of every three months. It doesn't have to be a long meeting, but they need to know what the project will bring. And the project manager will need to adjust the project to the needs of the benefit.</p>
 <h2 id="read-more">Read More</h2>
-<p>You can read more about benefit realisation in this <a href="https://www.researchgate.net/publication/42795451_Managing_the_realization_of_business_benefits_from_IT_investments">article</a>.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/methods/self-coaching-with-ibis</guid><title>Harness the Power of Self-Coaching to Tackle Complex Issues</title><description></description><link>https://vithanco.com/methods/self-coaching-with-ibis</link><pubDate>Fri, 14 Aug 2026 21:11:41 +0200</pubDate><content:encoded><![CDATA[<p>When we try to understand a complex issue in our heads, we often end up in “rabbit holes”: <em> We follow a chain of questions until we forget how we came to this particular follow-on question. </em> We need to maintain the context of the question and look at a minor aspect of the issue - without even realising that it is insignificant. * We cannot see whether we worked on the most critical subquestion. In short, we can only think about a complex issue partially through in our heads. And this is not surprising, as study after study shows that we can only keep a few “chunks” of information in our brain at the same time (see, for example <a href="https://en.wikipedia.org/wiki/The_Magical_Number_Seven,_Plus_or_Minus_Two">Magical Number Seven, Plus or Minus Two</a>).</p>
-<p>Over time we might work complex issues out in our brains, but there is no guarantee that we see all options and that we don’t already start looking for evidence instead of searching for new aspects (see, for example: <a href="https://en.wikipedia.org/wiki/Confirmation_bias">Confirmation Bias</a>).</p>
-<p>This post might help you, too. The topic is “self-coaching”.</p>
-<h2 id="what-is-self-coaching">What is Self-Coaching?</h2>
-<p>Self Coaching is a term that describes methods that apply two-party coaching methods to a single party. In short, you become a coach and coachee in one person. Type “self-coaching” into your browser’s search bar, and Google will tell you it has about 348 million hits (May 15th, 2023). So, it seems to be a big thing.</p>
-<p>As a coach, you generally don’t give advice; you listen and ask. The coachee needs to deliver all answers to themself. The clue is to ask the right questions and let the coachee find the way forward. Questions should be void of judgement and open up new ways of thinking for the coachee. Often enough, the <a href="https://kneupner.de/visual/the-coaching-habit">best questions are straightforward</a>. My favourite is “What else?”, a simple question to trigger more answers.</p>
-<p>I tried self-coaching in my head, with moderate success, as I tend to end up in the rabbit hole, as I already mentioned. But having a visual representation of the questions and relevant answers did help me to overcome this and other issues.</p>
-<h2 id="the-notation">The Notation</h2>
-<p>I am drawing IBIS diagrams (see example) to support my self-coaching. IBIS diagrams consist of 4 elements:</p>
-<ul>
- <li>Questions</li>
- <li>Answers or Ideas</li>
- <li>Pros (comments supporting an answer or idea)</li>
- <li>Cons (comments that show opposing sides of answers or ideas)</li>
-</ul>
-<p>Answers/solutions answer questions; answers/solutions can have Pros and Cons. In addition, questions can be attached to any element. You can question a question (“Why is this relevant?”), or an idea (“Is this realistic?) or pros and cons (“Do we have data for this?”). These four elements are used by a method called <a href="https://www.goodreads.com/book/show/325731.Dialogue_Mapping">Dialogue Mapping</a> to map out full dialogues between a group of people. See IBIS Domain for more details on how Vithanco supports self-coaching, and read the example graph below for a quick understanding of IBIS.</p>
-<figure class="img-std"> 
- <img src="https://vithanco.com/methods/self-coaching-with-ibis/Self-coaching-with-IBIS.jpg" alt="Example of an IBIS diagram" onclick="openLightbox(this)" /> 
- <figcaption>
-  Use visuals to help you during self-coaching
- </figcaption> 
-</figure>
-<p>There is also a simple way to use IBIS without any visuals. You simply use a text editor and write one “box” per line. <em> Questions end with a questions mark </em> Answers are indented under the question <em> Pros and cons are further indented, starting with “+” or “-“. </em> Further questions add to the indention. With these rules, the above diagram will look like this: ￼</p>
-<figure class="img-std"> 
- <img src="https://vithanco.com/methods/self-coaching-with-ibis/Self-coaching-as-text.png" alt="Same content as before, just as text" onclick="openLightbox(this)" /> 
- <figcaption>
-  Same content as in previous picture, but expressed as text instead of visuals
- </figcaption> 
-</figure>
-<p>Please note how the structure of the thoughts is expressed via increasing indent. This simple format can help you to structure your thoughts even on a piece of paper.</p>
-<h2 id="the-method">The Method</h2>
-<p>Just follow this simple process. Adapt it to your needs wherever you think it would be good.</p>
-<ol>
- <li>Brain Dump: Start by noting down the Question you want to get answered (the root question). Provide a first set of answers/solutions. In the next step, you add obvious Pros and Cons. If you already have relevant follow on questions, just add them potentially with answers.</li>
- <li>Review your questions: Now, you step back and start reviewing your questions and add additional questions to the right node if they add value. Some suggested review questions are:
-  <ul>
-   <li>Are these the right questions? Especially the root question could be easily not aligned with your goals. If you are unsure, add a “Is this question aligned with xxx?” to the diagram.</li>
-   <li>What are the evaluation criteria? Based on what criteria do you prefer one answer over the other? Add the criteria as well to the diagram.</li>
-   <li>Are the questions open? Closed questions are narrowing possible answers. Try to reformulate</li>
-   <li>Are the questions rhetorical or leading? Make the question more open. If needed, then add the hidden evaluation in the criteria for answers (see above).</li>
-   <li>Are all terms clear? Similar to the criteria, sometimes it is required to define a term on the fly. Add the question if you think that a different definition is possible and that a different definition can impact the evaluation of answers. 3. Review your Pros &amp; Cons:</li>
-   <li>Are the Pros &amp; Cons valid? Feel free to add questions about sources for the data or whether you can trust the data.</li>
-   <li>Are the Pros &amp; Cons lack criteria? If you like/dislike an answer, based on what criteria do you think that answer is good?</li>
-   <li>What other Pros &amp; Cons do you see 4. Add more answers:</li>
-   <li>Just ask yourself the magic question: “What else?”</li>
-  </ul></li>
-</ol>
-<p>Iterate points 2 - 4 until you are happy with the outcome. Eventually, you will have reflected enough, and your inner coach will stop asking questions. You will conclude the matter and can be sure that you did a reasonably good job. Clearly, sometimes you will want to review your IBIS graph with others. You will find that others are easily able to trace your thoughts if presented with an IBIS graph. And, of course, external input can add important thoughts, leading to further iterations.</p>
-<p>An added advantage of this method is its longevity. You can revisit your IBIS diagram years later and still understand the logic behind your past decisions. This can be a powerful tool for learning and growth.</p>
-<h2 id="bonus-thoughts">Bonus Thoughts</h2>
-<ul>
- <li>It is impossible always to request an outsider’s opinion. You will likely not challenge all your assumptions. It takes training even to see a few of your premises. Hence, a coach is always a good idea in a critical situation. But the diagram lets you quickly shore up your train of thought with the coach.</li>
- <li>No article should be written touching the topic of decision-making without mentioning the book “Decisive” by the Heath brothers (<a href="https://www.goodreads.com/book/show/15798078-decisive">https://www.goodreads.com/book/show/15798078-decisive</a>). One of the lessons I took from that book was always to have more than two options to choose from - hence “the What else?". Try this <a href="https://www.youtube.com/watch?v=eY3ivHv7J7s">video</a> as a summary.</li>
-</ul>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/methods/learning-with-concept-maps</guid><title>Learning with Concept Maps</title><description>Use Concept Maps to learn and understand new domains. The act of deciding how concepts relate to each other is where real understanding happens.</description><link>https://vithanco.com/methods/learning-with-concept-maps</link><pubDate>Fri, 14 Aug 2026 21:11:41 +0200</pubDate><content:encoded><![CDATA[<p>When you need to learn a new domain, whether it's a client's business, a technology stack, or a scientific topic, where do you start? Most people read articles, take notes, and hope it sticks. But there's a better way.</p>
+<p>You can read more about benefit realisation in this <a href="https://www.researchgate.net/publication/42795451_Managing_the_realization_of_business_benefits_from_IT_investments">article</a>.</p>]]></content:encoded></item><item><guid isPermaLink="true">https://vithanco.com/methods/learning-with-concept-maps</guid><title>Learning with Concept Maps</title><description>Use Concept Maps to learn and understand new domains. The act of deciding how concepts relate to each other is where real understanding happens.</description><link>https://vithanco.com/methods/learning-with-concept-maps</link><pubDate>Fri, 14 Aug 2026 21:11:41 +0200</pubDate><content:encoded><![CDATA[<p>When you need to learn a new domain, whether it's a client's business, a technology stack, or a scientific topic, where do you start? Most people read articles, take notes, and hope it sticks. But there's a better way.</p>
 <p>Concept Maps turn passive reading into active understanding. By creating a Concept Map, you force yourself to answer the hardest question in learning: "How does this relate to that?" And it's precisely this question that transforms scattered facts into real understanding.</p>
 <h2 id="why-concept-maps-work-for-learning">Why Concept Maps Work for Learning</h2>
 <p>Joseph D. Novak, who <a href="https://cmap.ihmc.us/docs/theory-of-concept-maps">developed Concept Maps</a> in the 1970s, built them on a key insight from learning science: <strong>meaningful learning happens when you actively connect new knowledge to what you already know</strong>. Simply memorising facts doesn't create understanding. Forming relationships between concepts does.</p>
