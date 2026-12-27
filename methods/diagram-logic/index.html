@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta property="og:site_name" content="Vithanco"/>
+        <link rel="canonical" href="https://vithanco.com/methods/diagram-logic"/>
+        <meta name="twitter:url" content="https://vithanco.com/methods/diagram-logic"/>
+        <meta property="og:url" content="https://vithanco.com/methods/diagram-logic"/>
+        <title>Diagram Logic: Sufficient Cause and Necessary Condition | Vithanco</title>
+        <meta name="twitter:title" content="Diagram Logic: Sufficient Cause and Necessary Condition | Vithanco"/>
+        <meta property="og:title" content="Diagram Logic: Sufficient Cause and Necessary Condition | Vithanco"/>
+        <meta name="description" content="What a connection between two boxes means - "if A, then B" or "to have B, we must have A"."/>
+        <meta name="twitter:description" content="What a connection between two boxes means - "if A, then B" or "to have B, we must have A"."/>
+        <meta property="og:description" content="What a connection between two boxes means - "if A, then B" or "to have B, we must have A"."/>
+        <meta name="twitter:card" content="summary"/>
+        <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link rel="shortcut icon" href="/logo.png" type="image/png"/>
+        <link rel="alternate" href="/feed.rss" type="application/rss+xml" title="Subscribe to Vithanco"/>
+        <meta name="twitter:image" content="https://vithanco.com/logo.png"/>
+        <meta property="og:image" content="https://vithanco.com/logo.png"/>
+        <style>    #lightbox {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0,0,0,0.9);
+        justify-content: center;
+        align-items: center;
+    }
+    #lightbox img {
+        max-width: 90%;
+        max-height: 90%;
+        border-radius: 5px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }</style>
+        <script>    function openLightbox(img) {
+        var lightbox = document.getElementById('lightbox');
+        if (!lightbox) {
+            lightbox = document.createElement('div');
+            lightbox.id = 'lightbox';
+            lightbox.onclick = function() { lightbox.style.display = 'none'; };
+            document.body.appendChild(lightbox);
+        }
+        lightbox.innerHTML = '';
+        var newImg = document.createElement('img');
+        newImg.src = img.src;
+        lightbox.appendChild(newImg);
+        lightbox.style.display = 'flex';
+    }</script>
+        <script>    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('phc_5Cyj6ACFJq02Ews6GFYzP8ONYXNXoHcmY1k21kacuam',{api_host:'https://eu.posthog.com'})</script>
+    </head>
+    <body class="item-page">
+        <header>
+            <div class="header-wrapper">
+                <a href="/" class="site-name">
+                    <img src="/logo.png" height="20" width="20"/>
+                    <p>Vithanco</p></a>
+                <nav>
+                    <ul>
+                        <li>
+                            <a href="/methods" class="selected">Methods</a></li>
+                        <li>
+                            <a href="/notations">Notations</a></li>
+                        <li>
+                            <a href="/tools">Use Vithanco</a></li>
+                        <li>
+                            <a href="/developers">Developers</a></li>
+                        <li>
+                            <a href="/services">Services</a></li></ul></nav></div></header>
+        <div class="item-wrapper">
+            <article>
+                <div class="breadcrumbs">                    <a href="/" class="breadcrumb-home">                        <img src="/logo.png" class="breadcrumb-icon"/>
+Home</a>
+                    <span class="breadcrumb-separator"> / </span>
+                    <a href="/methods">Methods</a>
+                    <span class="breadcrumb-separator"> / </span>
+Diagram Logic: Sufficient Cause and Necessary Condition</div>
+                <h1>Diagram Logic: Sufficient Cause and Necessary Condition</h1>
+                <div class="reading-time-container">
+                    <span class="fa fa-clock-o"></span>
+                    <p>Estimated reading time: 1 minutes.</p></div>
+                <div class="content"><p>What does an arrow from A to B mean? In a logical diagram, there are two answers. You should know which one your diagram uses, as it changes how you read it and how you check it.</p>
+<table>
+ <thead>
+  <tr>
+   <th>Logic</th>
+   <th>How to read it</th>
+   <th>Notations</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td>Sufficient Cause</td>
+   <td>"If A, then B."</td>
+   <td><a href="/notations/TOC/current-reality-tree">Current Reality Tree</a>, <a href="/notations/TOC/future-reality-tree">Future Reality Tree</a>, <a href="/notations/TOC/transition-tree">Transition Tree</a></td>
+  </tr>
+  <tr>
+   <td>Necessary Condition</td>
+   <td>"In order to have B, we must have A."</td>
+   <td><a href="/notations/TOC/evaporating-cloud">Evaporating Cloud</a>, <a href="/notations/TOC/prerequisite-tree">Prerequisite Tree</a>, <a href="/notations/TOC/goal-tree">Goal Tree</a>, <a href="/notations/Change/benefit-breakdown-structure">Benefit Breakdown Structure</a></td>
+  </tr>
+ </tbody>
+</table>
+<p>Many other notations, such as <a href="/notations/concept-maps">Concept Maps</a> or <a href="/notations/IBIS/index">IBIS</a>, have no such logic.</p>
+<h2 id="sufficient-cause">Sufficient Cause</h2>
+<p>A is enough to cause B:</p>
+<figure class="vgl-render img-std"> 
+ <img src="/vgl-generated/logic-sufficient-cause.svg" alt="I eat leads to I am less hungry than before" onclick="openLightbox(this)" /> 
+ <figcaption>
+  If I eat, then I am less hungry than before
+ </figcaption> 
+</figure> 
+<p>If I eat, then I am less hungry than before. Preparing food is not enough, as I can prepare food and not eat it.</p>
+<p>If several arrows point to the same box, each of them is enough on its own. If you need all of them together, connect them with an AND.</p>
+<h2 id="necessary-condition">Necessary Condition</h2>
+<p>A is needed for B, but it might not be enough:</p>
+<figure class="vgl-render img-std"> 
+ <img src="/vgl-generated/logic-necessary-condition.svg" alt="I am 18 years old and I am registered are both needed for I can vote" onclick="openLightbox(this)" /> 
+ <figcaption>
+  In order to vote, I must be 18 years old and I must be registered
+ </figcaption> 
+</figure> 
+<p>In order to vote, I must be 18 years old, and I must be registered. One of them is not enough. The diagram also doesn't tell you whether something is missing, such as living in a democracy.</p>
+<p>If several arrows point to the same box, you need all of them.</p>
+<h2 id="how-to-use-this">How to Use This</h2>
+<p>Read each connection aloud, with the sentence that fits the logic. If the sentence sounds wrong, the connection is probably wrong, too. The <a href="/methods/8clrs">eight Categories of Legitimate Reservation</a> help you to find out why.</p></div></article>
+            <aside class="side-content">
+                <div class="relationships-section"></div>
+                <div class="preview__article-details">
+                    <p class="tag-list-title">Tagged with:</p>
+                    <ul class="preview__article-tags">
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/theory-of-constraints">Theory of Constraints</a></div></li>
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/method">Method</a></div></li></ul></div>
+                <div class="newsletter" height="350" width="250">
+                    <img src="/socialmedia-icons/SubstackWordmarkSmall.svg" alt="Newsletter Wordmark" width="250"/>
+                    <p>See how you can combine your brain power with structured visual and achieve better results.</p>
+                    <a href="https://newsletter.vithanco.com">Subscribe to my newsletter</a></div>
+                <div></div></aside></div>
+        <footer>
+            <div>
+                <p class="footer-title">                    <img src="/logo.png" width="16px" class="content_logo"/>
+Vithanco Home </p>
+                <nav>
+                    <p>Dr. Ing. Klaus Kneupner, MBA</p>
+                    <ul>
+                        <li>
+                            <a href="https://linkedIn.com/in/Kneupner">
+                                <img src="/socialmedia-icons/linkedin.svg" alt="LinkedIn"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://bsky.app/profile/vithanco.bsky.social">
+                                <img src="/socialmedia-icons/bluesky.svg" alt="Bluesky"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://mastodon.social/@vithanco">
+                                <img src="/socialmedia-icons/mastodon.svg" alt="Mastodon"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/feed.rss">
+                                <img src="/socialmedia-icons/rss.svg" alt="RSS"/>
+                            </a>
+                        </li>
+                    </ul>
+                    <p>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a>
+                    </p></nav></div></footer></body>
+</html>

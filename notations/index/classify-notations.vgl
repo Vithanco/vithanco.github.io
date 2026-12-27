@@ -16,6 +16,7 @@ vgraph classifyNotations: NotationClassification "A classification of Vithanco N
     node cld: Notation "Causal Loop Diagram";
     node cm: Notation "Concept Map";
     node ibis: Notation "IBIS";
+    node mm: Notation "Mind Map";
     node timeline: Notation "Timeline";
 
     group toc "Theory of Constraints" {
@@ -43,6 +44,7 @@ vgraph classifyNotations: NotationClassification "A classification of Vithanco N
     node cldFor: Purpose "Analyse complex system behaviour";
     node cmFor: Purpose "Define shared vocabulary";
     node ibisFor: Purpose "Answer questions, by self-coaching or dialogue mapping";
+    node mmFor: Purpose "Collect ideas around one topic";
     node timelineFor: Purpose "Lay out events on parallel tracks";
     node dtFor: Purpose "Document a decision-finding process";
     node imFor: Purpose "Prioritise features";
@@ -53,6 +55,7 @@ vgraph classifyNotations: NotationClassification "A classification of Vithanco N
     edge listen -> cld;
     edge listen -> cm;
     edge listen -> ibis;
+    edge listen -> mm;
     edge listen -> timeline;
     edge listen -> ec;
     edge listen -> crt;
@@ -70,6 +73,7 @@ vgraph classifyNotations: NotationClassification "A classification of Vithanco N
     edge cld -> cldFor;
     edge cm -> cmFor;
     edge ibis -> ibisFor;
+    edge mm -> mmFor;
     edge timeline -> timelineFor;
     edge ec -> ecFor;
     edge crt -> crtFor;

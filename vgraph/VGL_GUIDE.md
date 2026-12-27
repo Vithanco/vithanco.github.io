@@ -110,7 +110,9 @@ vview containers "Containers" [layoutDirection: leftToRight] {
 ```
 
 A view sets presentation attributes on `node`/`group` ids or, spelled with a
-colon, on a type (`node type: Container`). It cannot type, label or add members.
+colon, on a type (`node type: Container`). An edge has no id, so its ends name it:
+`edge web -> db [weight: 3]` stands for every edge from `web` to `db`. A view
+cannot type, label or add members.
 A value equal to what the model already gives is dropped on export, so a view
 follows the model rather than pinning it. A view naming something the model
 lacks is kept and affects nothing.
@@ -118,7 +120,9 @@ lacks is kept and affects nothing.
 A view also chooses *what* it shows, with rules applied in order. `include` and
 `exclude` take a selector — `node`/`group` ids, `node type:`/`group type:`
 names, or `*` — optionally widened by `+n` (n neighbourhoods either way),
-`downstream n` or `upstream n`; `expand n` widens the result so far. A
+`downstream n` or `upstream n`; `expand n` widens the result so far. Writing
+`all` for n goes as far as the edges go: `upstream all` is everything that
+leads to the start, however far back. A
 neighbourhood is what hovering a node lights, so a claim is never cut in half:
 `downstream 1` from one input of an AND also brings its other inputs. A view whose
 first rule is `include` starts empty, any other starts with everything.
@@ -151,12 +155,21 @@ group body.
 | Applies to | Attributes |
 |---|---|
 | Node | `backgroundColor`, `fontColor`, `fontsize`, `shape`, `url`, `alignGroup` (nodes sharing a value are placed at the same rank) |
-| Edge | `style` (`solid`/`dashed`/`dotted`), `color`, `weight`, `label`, `fontsize` (of the label), `url` |
+| Edge | `style` (`solid`/`dashed`/`dotted`), `color`, `weight`, `label`, `fontsize` (of the label), `url`, `backLink` (`true` in a CRT, FRT or TRT: draw this link as the one that closes its loop; without it Vithanco picks one) |
 | Group | `style` (`filled`/`dashed`/`dotted`), `backgroundColor`, `label`, `url` |
-| Graph | `layoutDirection` (`topToBottom`/`leftToRight`/`bottomToTop`/`rightToLeft`), `fontColor`, `labeljust` (`l`/`r`/`c`), `loopMarkers` (`all`/`independent`/`none`, Causal Loop Diagrams: which loops get an R/B marker), `watermark` (`true` by default; `false` leaves the Vithanco mark off the exported image) |
+| Graph | `layoutDirection` (`topToBottom`/`leftToRight`/`bottomToTop`/`rightToLeft`/`bothSides`/`radial`), `fontColor`, `labeljust` (`l`/`r`/`c`), `loopMarkers` (`all`/`independent`/`none`, Causal Loop Diagrams: which loops get an R/B marker; `all`/`none`, CRT, FRT and TRT: whether loops are numbered and tinted), `watermark` (`true` by default; `false` leaves the Vithanco mark off the exported image) |
 
 **Direction.** `layoutDirection` is the same key in a document, in a view's
 header and in a `vnotation`.
+
+Two directions put the root in the middle, which suits trees: `bothSides` draws
+half of its branches to the left, `radial` spreads them all around. The root is
+a node of the type that nothing may lead into, such as a Mind Map's Topic. Without
+one, it is a node nothing leads into. If there are several, it is the one with
+the largest tree.
+With `bothSides`, lines without arrowheads or labels are drawn as even curves;
+`radial` curves every line. Setting `splines`, as in `splines: "line";` for
+straight ones, turns either off.
 
 **Given twice.** Keys are read in any case, and a saved file spells them as this
 guide does. An attribute given twice to one element — in one statement, or again
@@ -185,6 +198,51 @@ quality warning, not a silent no-op, and the node is drawn as if it had no
 colour of its own. A name you write is kept as you
 wrote it when the document is exported; it is never derived back from a colour,
 since `grey` and `gray` are the same value.
+
+### Reservations
+
+A CRT, FRT or TRT can keep what a review with the eight Categories of Legitimate
+Reservation brought up. Each category is an attribute that holds a list of
+hunches, and each hunch has its own state:
+
+```vgl
+edge time -> progress [causeSufficiency: (
+    accepted "Too much to do",
+    open "Working on the wrong things",
+    dismissed "Too many interruptions" because "Hardly any since we moved"
+)];
+```
+
+| On a node | On an edge |
+|---|---|
+| `clarity`, `entityExistence`, `additionalCause` | `clarity`, `causalityExistence`, `causeSufficiency`, `causeEffectReversal`, `predictedEffectExistence`, `tautology` |
+
+| State | Meaning |
+|---|---|
+| `open` | nobody has decided yet; `open` alone is a doubt nobody can explain yet |
+| `accepted` | it is right, and the tree still has to be fixed; delete it once it is |
+| `answered` | a fair doubt, but the tree is right; `because` says why |
+| `dismissed` | not relevant; kept so that it is not raised again |
+
+Causes joined by an `AndJunctor` make one statement, so its reservations go on
+the edge from the junctor to the result. On an edge into a junctor, or in another
+notation, they are a quality warning.
+
+`reviewed` holds the wording a person last looked at. When it no longer says the
+same as the diagram, that part needs another look:
+
+```vgl
+node tired: UndesirableEffect "I am exhausted" [
+    reviewed: ("I am exhausted", from "I work long hours" and "I need rest", from "I sleep badly")
+];
+edge j -> tired [reviewed: (if "I work long hours" and "I need rest", then "I am exhausted")];
+```
+
+A box lists its text and then every cause that leads into it, one `from` each. An
+AND within an OR goes in brackets: `if "A" or ("B" and "C")`. The order of causes
+and a full stop at the end make no difference.
+
+`vgraph-cli report review --input tree.vgl` prints all of it as a Markdown report.
 
 ### Links
 
@@ -279,6 +337,7 @@ and a complete worked example.
 | [**Timeline**](#timeline) | events across multiple tracks on a shared time axis |
 | [**C4**](#c4) | software architecture across four levels of zoom |
 | [**Arithmetic**](#arithmetic) | simple equations, checked as they are built |
+| [**MindMap**](#mind-map) | collecting thoughts around one topic |
 
 You can also render a notation's own structure as a diagram with a `metagraph`
 declaration — see [Metagraph](#metagraph-visualising-a-notation).
@@ -304,7 +363,7 @@ together"; in necessary-condition ones (EC, PRT, GoalTree) declare an
 `OrJunctor` only for "any one of these alternatives". Adding the implicit
 junctor raises a `redundantJunctor` warning, since direct edges already say the
 same thing with less noise. The same applies to notations you declare with
-`vnotation`.
+`vnotation`, if it [names its junctor so](#user-defined-notations-vnotation).
 
 ### Quality checks
 
@@ -318,6 +377,10 @@ thresholds are fixed, so they are worth knowing before you argue with one.
 **Shared by most notations:** `noParallelEdges` — *error* — two edges between
 the same two nodes in the same direction. The editor does not offer to draw the
 second one. C4 and Arithmetic do without it.
+
+**CRT, FRT and TRT**, all *warning* — `junctorsJoinSeveral`, an `AndJunctor` with
+fewer than two inputs; `nodesHaveText`, a node that shows only its id;
+`noRepeatedText`, two nodes with the same text.
 
 The notation-specific checks below were current when written; there may be more
 by now.
@@ -361,6 +424,10 @@ by now.
 
 **CLD**
 - *warning* — more loops than can be marked; only the shortest get a marker.
+
+**MindMap**
+- *error* — no `Topic`, or more than one. Exactly one is required.
+- *warning* — a `Node` that hangs on nothing, or on more than one node.
 
 **Arithmetic**
 - *warning* — a division by zero, which cannot be evaluated.
@@ -657,6 +724,11 @@ names every edge type explicitly, including the `EmphasizedConcept` pair.
 Root cause analysis (Theory of Constraints), showing how causes lead to
 undesirable effects. Sufficient-cause logic, so multiple unjoined causes feeding
 one effect are implicitly OR; only AND is explicit.
+
+The quality report names the root cause that accounts for the most undesirable
+effects. A loop that keeps itself going without any root cause counts as one, as a
+whole. What a loop needs from outside must therefore join it through an
+`AndJunctor`: a cause that enters it without one only adds to it.
 
 **Node types**
 - `UndesirableEffect` — an unwanted outcome requiring investigation
@@ -1056,8 +1128,8 @@ branches.
 - `NecessaryCondition` — indispensable prerequisite tasks supporting CSFs, which
   can cascade into more specific sub-conditions
 
-**Edge types** — flowing top-to-bottom, each edge reading "in order to achieve
-[upper], we must have [lower]".
+**Edge types** — pointing up to the Goal at the top, each edge reading "in order
+to achieve [upper], we must have [lower]".
 - `csf_to_goal` — CriticalSuccessFactor → Goal
 - `nc_to_csf` — NecessaryCondition → CriticalSuccessFactor
 - `nc_to_nc` — a sub-condition supporting its parent
@@ -1472,6 +1544,65 @@ vgraph arithmeticRightAndWrong: Arithmetic "Right and Wrong" {
 
 The editor's *Arithmetic — Right and Wrong* adds subtraction and division.
 
+### Mind Map
+
+Thoughts around one topic, as a tree that branches as far as you like. A line
+says only that one thought belongs to another.
+
+**Node types**
+- `Topic` — what the Mind Map is about; there is exactly one
+- `Node` — any thought. Each Node on the Topic starts a branch.
+
+**Edge types**
+- `topic_to_node` — Topic → Node (a major idea)
+- `node_to_node` — Node → Node (a detail of another thought)
+
+Every branch has a colour of its own, in the order the branches are written in;
+after eight they start again. A `backgroundColor` or `fontColor` on a node, or a
+`color` or `penwidth` on an edge, replaces what the branch gives that one element.
+
+The Topic is in the middle, with the first half of its branches on the right and
+the rest on the left. `layoutDirection: radial;` spreads them all around it:
+
+```vgl
+vgraph porto: MindMap "A Week in Porto" {
+    node trip: Topic "A week in Porto";
+
+    // Drawn on the right
+    node go: Node "Getting there";
+    node train: Node "Night train to Lisbon";
+    node flight: Node "Direct flight";
+    node stay: Node "Where to stay";
+    node foz: Node "Foz, near the sea";
+    node quiet: Node "Quiet and cheap";
+    node bonfim: Node "Bonfim";
+    node gaia: Node "Vila Nova de Gaia";
+
+    // Drawn on the left
+    node see: Node "What to see";
+    node lello: Node "Livraria Lello";
+    node douro: Node "Douro valley by boat";
+    node before: Node "Before we leave";
+    node cat: Node "Book the cat sitter";
+    node passports: Node "Renew the passports";
+
+    edge trip -> go;
+    edge go -> train;
+    edge go -> flight;
+    edge trip -> stay;
+    edge stay -> foz;
+    edge stay -> quiet;
+    edge quiet -> bonfim;
+    edge quiet -> gaia;
+    edge trip -> see;
+    edge see -> lello;
+    edge see -> douro;
+    edge trip -> before;
+    edge before -> cat;
+    edge before -> passports;
+}
+```
+
 ## User-defined notations (`vnotation`)
 
 `vnotation` defines a notation schema inline in a VGL file, with no Swift
@@ -1480,7 +1611,7 @@ layout direction — can be expressed this way.
 
 ```
 vnotation <Name> [extends <BuiltinNotation>] {
-    layoutDirection: <topToBottom | leftToRight | rightToLeft | bottomToTop>
+    layoutDirection: <topToBottom | leftToRight | rightToLeft | bottomToTop | bothSides | radial>
 
     icon      <IconName>   [viewBox: "<minX minY width height>", path: "<svg path data>"]
     node type: <TypeName>  [nodeStyle: <name>, backgroundColor: "#hex", icon: "<IconName>", ...]
@@ -1518,6 +1649,10 @@ further, for a node that is part of how a claim is written rather than a thing:
   so hovering a concept lights exactly the propositions it is part of.
 
 Without the key, the highlight stops at the node.
+
+**Junctors.** A node type named `AndJunctor` or `OrJunctor` (or `AND`, `OR`) is a
+junctor: what leads into it is read as one, and `redundantJunctor` and
+`junctorsJoinSeveral` judge it. Under any other name it is an ordinary box.
 
 A `vgraph` then references it by name exactly like a built-in notation.
 **`vnotation` blocks must appear before any `vgraph` or `metagraph` that
@@ -1721,14 +1856,17 @@ file         ::= vnotation* (document | metagraph) view*
 view         ::= "vview" identifier label? attributes? "{" (view_rule | view_statement)* "}"
 
 view_rule    ::= ("include" | "exclude") selector ";"?
-               | "expand" number ";"?
+               | "expand" distance ";"?
 
 selector     ::= ("*" | ("node" | "group") ("type" ":")? identifier ("," identifier)*) reach?
 
-reach        ::= "+" number | "downstream" number | "upstream" number
+reach        ::= "+" distance | "downstream" distance | "upstream" distance
+
+distance     ::= number | "all"
 
 view_statement ::= "folded"? ("node" | "group") ("type" ":")? identifier ("," identifier)*
                    attributes? ";"?
+                 | "edge" identifier "->" identifier attributes? ";"?
 
 document     ::= "vgraph" identifier ":" notation ("," extension)* label? "{" statement* "}"
 
@@ -1753,7 +1891,7 @@ type_attributes ::= "[" ((attribute | detailed_by) (";" | ",")?)* "]"
 
 detailed_by  ::= "detailedBy" ":" "(" identifier ("," identifier)* ")"
 
-layout_dir   ::= "topToBottom" | "leftToRight" | "bottomToTop" | "rightToLeft"
+layout_dir   ::= "topToBottom" | "leftToRight" | "bottomToTop" | "rightToLeft" | "bothSides" | "radial"
 
 extension    ::= identifier            // available: Annotation
 
@@ -1766,7 +1904,12 @@ node         ::= "node" identifier ":" identifier label? attributes? ";"?
 
 edge         ::= "edge" identifier "->" identifier (":" identifier)? label? attributes? ";"?
 
-attribute    ::= identifier ":" value ";"?
+attribute    ::= identifier ":" (value | list) ";"?
+
+list         ::= "(" (list_entry ("," list_entry)* ","?)? ")"
+                 // only where the attribute holds one, see Reservations
+
+list_entry   ::= (identifier | quoted_string | "(" list_entry ")")+
 
 attributes   ::= "[" (attribute (";" | ",")?)* "]"
 

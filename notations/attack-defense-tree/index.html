@@ -9,13 +9,13 @@
         <title>The Attack-Defense Tree (ADTree) Notation | Vithanco</title>
         <meta name="twitter:title" content="The Attack-Defense Tree (ADTree) Notation | Vithanco"/>
         <meta property="og:title" content="The Attack-Defense Tree (ADTree) Notation | Vithanco"/>
-        <meta name="description" content="Attack-Defense Trees model security scenarios as a two-player game between attacker and defender."/>
-        <meta name="twitter:description" content="Attack-Defense Trees model security scenarios as a two-player game between attacker and defender."/>
-        <meta property="og:description" content="Attack-Defense Trees model security scenarios as a two-player game between attacker and defender."/>
+        <meta name="description" content="An Attack-Defense Tree shows how somebody could attack a system, what you can do against it, and how the attacker might get around that."/>
+        <meta name="twitter:description" content="An Attack-Defense Tree shows how somebody could attack a system, what you can do against it, and how the attacker might get around that."/>
+        <meta property="og:description" content="An Attack-Defense Tree shows how somebody could attack a system, what you can do against it, and how the attacker might get around that."/>
         <meta name="twitter:card" content="summary"/>
         <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <link rel="shortcut icon" href="/images/favicon.png" type="image/png"/>
+        <link rel="shortcut icon" href="/logo.png" type="image/png"/>
         <link rel="alternate" href="/feed.rss" type="application/rss+xml" title="Subscribe to Vithanco"/>
         <meta name="twitter:image" content="https://vithanco.com/logo.png"/>
         <meta property="og:image" content="https://vithanco.com/logo.png"/>
@@ -77,38 +77,37 @@
                 <div class="breadcrumbs">                    <a href="/" class="breadcrumb-home">                        <img src="/logo.png" class="breadcrumb-icon"/>
 Home</a>
                     <span class="breadcrumb-separator"> / </span>
-                    <a href="/notations">Explore Vithanco's Rich Library of Notations</a>
+                    <a href="/notations">The Notations in Vithanco</a>
                     <span class="breadcrumb-separator"> / </span>
 The Attack-Defense Tree (ADTree) Notation</div>
                 <h1>The Attack-Defense Tree (ADTree) Notation</h1>
                 <div class="reading-time-container">
                     <span class="fa fa-clock-o"></span>
-                    <p>Estimated reading time: 5 minutes.</p></div>
-                <div class="content"><h2 id="why-use-attack-defense-trees-adtrees">Why Use Attack-Defense Trees (ADTrees)?</h2>
-<p>Attack-Defence Trees (ADTrees) model security scenarios as a two-player game: an attacker trying to compromise a system and a defender trying to protect it, with their strategies and countermeasures interacting at every level of the tree.</p>
-<p>Classic attack trees, popularised by Bruce Schneier in 1999, model attack scenarios as tree-like structures where the root represents an attacker's goal and the leaves are the individual actions to achieve it. However, attack trees cannot capture the interplay between attacks and defenses. ADTrees overcome this limitation by introducing defense nodes as countermeasures to attacks, allowing you to model the arms race between attacker and defender in a single diagram.</p>
-<p>ADTrees have two key structural features:</p>
+                    <p>Estimated reading time: 3 minutes.</p></div>
+                <div class="content"><h2 id="why-use-attack-defense-trees-adtrees">Why use Attack-Defense Trees (ADTrees)?</h2>
+<p>Imagine you protect your data with a password. An attacker can try all the words in a dictionary. So, you ask for strong passwords. But nobody can remember them, so people write them on a note, and the attacker finds the note.</p>
+<p>This is what an ADTree shows, attacks in red and defences in green:</p>
+<figure class="vgl-render img-std"> 
+ <img src="/vgl-generated/password-adtree.svg" alt="A small ADTree about passwords" onclick="openLightbox(this)" /> 
+ <figcaption>
+  A small ADTree about passwords
+ </figcaption> 
+</figure> 
+<p>Use an ADTree to:</p>
 <ul>
- <li><strong>Refinements</strong>: Every node may have one or more children of the same type representing sub-goals. Refinement is either disjunctive (any one child suffices) or conjunctive (all children are required, modelled using an And Junctor).</li>
- <li><strong>Countermeasures</strong>: Every node may also have one child of the opposite type. An attack node can have a defense child representing a countermeasure, and vice versa. This alternation between attack and defense can continue to any depth.</li>
+ <li><strong>find the weak spots of a system.</strong> An attack without a defence is easy to see.</li>
+ <li><strong>plan the security of a new system.</strong> For each defence, ask how an attacker could get around it. Then ask what you can do about that.</li>
+ <li><strong>explain the risks to others.</strong> You don't need to be a security expert to read it.</li>
 </ul>
-<p>The root of an ADTree determines whether the proponent is the attacker or the defender. When the root is a defense node, the overall goal is to protect the system, and attacks appear as threats to be countered. When the root is an attack node, the goal is to compromise the system, and defenses appear as obstacles.</p>
-<h3 id="when-to-use-adtrees">When to Use ADTrees</h3>
-<p>Use ADTrees when you need to model the back-and-forth between attacker and defender. That's their defining advantage over plain attack trees or risk matrices. Specifically, ADTrees shine when:</p>
-<ul>
- <li><strong>You're assessing the security of a system and want to evaluate defences alongside threats.</strong> Rather than listing attacks in one document and defences in another, ADTrees show the countermeasure relationship directly — "this defence counters that attack, but this attack can circumvent that defence."</li>
- <li><strong>You need to communicate security trade-offs to stakeholders.</strong> The visual red/green attack/defence distinction makes it immediately readable for non-technical audiences. A CTO can look at an ADTree and see where defences are thin.</li>
- <li><strong>You're doing threat modelling during design.</strong> Before building a system, you can map out anticipated attacks, plan defences, and then stress-test those defences by asking "how could an attacker get around this?" — the tree naturally supports this recursive thinking.</li>
- <li><strong>Your security scenario has depth.</strong> ADTrees handle arbitrary nesting: an attack can be countered by a defence, which can be circumvented by another attack, which can be countered by yet another defence. If your scenario has this layered quality, ADTrees capture it naturally.</li>
-</ul>
-<h3 id="when-not-to-use-adtrees">When NOT to Use ADTrees</h3>
-<ul>
- <li>If you only care about attacks (no defences), a plain attack tree suffices.</li>
- <li>If you're doing root cause analysis of operational problems, use a <a href="/notations/TOC/current-reality-tree">CRT</a> instead.</li>
- <li>If you need to model temporal sequences (attack step 1, then step 2), ADTrees are not ideal — they model goal decomposition, not workflows.</li>
-</ul>
+<p>If you want to know why something goes wrong without an attacker, use a <a href="/notations/TOC/current-reality-tree">Current Reality Tree</a>. And an ADTree doesn't show in which order things happen.</p>
 <h2 id="adtree-notation-description">ADTree Notation Description</h2>
-<p>ADTrees use two primary node types — Attack and Defense — plus an And Junctor for conjunctive refinement. Edges between nodes of the same type represent refinement (breaking a goal into sub-goals), while edges between nodes of opposite types represent countermeasures.</p>
+<p>There are two main Node Types, Attack and Defense. The meaning of a connection depends on what you connect:</p>
+<ul>
+ <li><strong>The same type</strong>: a part of it. "Bribe" is one way to "Defeat Guard".</li>
+ <li><strong>The opposite type</strong>: an answer to it. "Security Guard" is a defence against "Break In".</li>
+</ul>
+<p>If a node has several parts, one of them is enough. If all of them are needed, connect them with an And Junctor.</p>
+<p>The node at the top decides whose view you take. If it is a Defense, you want to protect something. If it is an Attack, you think like the attacker.</p>
 <figure class="vgl-render img-std"> 
  <img src="/vgl-generated/meta-ADTree.svg" alt="The ADTree Notation Structure" onclick="openLightbox(this)" /> 
  <figcaption>
@@ -138,25 +137,8 @@ The Attack-Defense Tree (ADTree) Notation</div>
   </tr>
  </tbody>
 </table>
-<p>The edges in an ADTree carry two distinct meanings depending on the types they connect:</p>
-<ul>
- <li><strong>Same-type edges</strong> (Attack to Attack, or Defense to Defense): Represent refinement of a goal into sub-goals.</li>
- <li><strong>Cross-type edges</strong> (Defense to Attack, or Attack to Defense): Represent countermeasures — the child node counters the parent.</li>
-</ul>
-<h2 id="background-information">Background Information</h2>
-<p>Attack-Defense Trees were formalised by Barbara Kordy, Sjouke Mauw, Saša Radomirović, and Patrick Schweitzer in their paper "Attack-defense trees" published in the Journal of Logic and Computation (2014, DOI: <a href="https://academic.oup.com/logcom/article-abstract/24/1/55/1077264">10.1093/logcom/exs029</a>). The paper is also available on <a href="https://www.researchgate.net/publication/268018467_Attack-defense_trees">ResearchGate</a>.</p>
-<p>ADTrees build on Bruce Schneier's original attack trees (1999), which provided a systematic way to evaluate the security of complex systems. By adding defense nodes, ADTrees generalise and unify existing approaches to extending attack trees, making them a more complete tool for security analysis.</p>
-<h2 id="what-vithanco-checks">What Vithanco checks</h2>
-<ul>
- <li>Two nodes are joined at most once in each direction. <a class="see-it-flagged" href="/editor/#vgl=vgraph%20accounts%3A%20ADTree%20%22Customer%20accounts%22%20%7B%0A%20%20%20%20node%20private%3A%20Defense%20%22Customer%20data%20stays%20private%22%0A%20%20%20%20node%20phishing%3A%20Attack%20%22Phishing%20email%22%0A%20%20%20%20edge%20phishing%20-%3E%20private%0A%20%20%20%20edge%20phishing%20-%3E%20private%0A%7D" target="_blank" rel="noopener">See it flagged</a></li>
-</ul>
-<p>The checks every notation runs are listed on <a href="/notations/#checks-every-notation-runs">the notations overview</a>.</p>
-<h2 id="try-adtree-yourself">Try ADTree Yourself</h2>
-<p>Create and visualise your own Attack-Defense Tree diagram right here in your browser. Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see your diagram:</p>
-<p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
 <h2 id="example">Example</h2>
-<p>This example models data confidentiality in a hosting centre, based on the paper by Kordy et al. The root is a Defense node ("Data Confidentiality"), so the diagram tells the story from the defender's perspective.</p>
+<p>This bigger example is about a hosting centre that needs to keep its data confidential. It is based on the paper by Kordy et al. (see below). You can change it in the editor under the picture:</p>
 <figure class="vgl-render img-std"> 
  <img src="/vgl-generated/adtree-data-confidentiality.svg" alt="An ADTree for protecting data confidentiality" onclick="openLightbox(this)" /> 
  <figcaption>
@@ -164,7 +146,15 @@ The Attack-Defense Tree (ADTree) Notation</div>
  </figcaption> 
 </figure> 
 <iframe src="/vgraph/index.html?src=/notations/attack-defense-tree/adtree-data-confidentiality.vgl" height="600" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph editor: An ADTree for protecting data confidentiality" loading="lazy"></iframe>
-<p>Reading from the top: Data Confidentiality requires both Network Security and Physical Security (linked through an And Junctor). Each defense is then challenged by attacks — for example, Passwords can be attacked via Dictionary Attack, which is countered by the defense Strong Passwords, which in turn faces its own attacks (Find Note, Same Password Different Account). Follow any branch downward and you'll see this recurring pattern of defense, counter-attack, and counter-defense — exactly the layered arms race that ADTrees are designed to capture.</p></div></article>
+<p>Start at the top: Data Confidentiality needs both Network Security and Physical Security, so they are connected with an And Junctor. Then follow any branch down, and you see how attacks and defences take turns. You can also find the passwords from above.</p>
+<p>The text is written in VGL, the Vithanco Graph Language. The <a href="/developers/vgl">VGL Guide</a> explains it.</p>
+<h2 id="what-vithanco-checks">What Vithanco checks</h2>
+<ul>
+ <li>Two nodes are joined at most once in each direction. <a class="see-it-flagged" href="/editor/#vgl=vgraph%20accounts%3A%20ADTree%20%22Customer%20accounts%22%20%7B%0A%20%20%20%20node%20private%3A%20Defense%20%22Customer%20data%20stays%20private%22%0A%20%20%20%20node%20phishing%3A%20Attack%20%22Phishing%20email%22%0A%20%20%20%20edge%20phishing%20-%3E%20private%0A%20%20%20%20edge%20phishing%20-%3E%20private%0A%7D" target="_blank" rel="noopener">See it flagged</a></li>
+</ul>
+<p>The checks every notation runs are listed on <a href="/notations/#checks-every-notation-runs">the notations overview</a>.</p>
+<h2 id="background-information">Background Information</h2>
+<p>Bruce Schneier made attack trees popular in 1999. They only show the attacks. Barbara Kordy, Sjouke Mauw, Saša Radomirović and Patrick Schweitzer added the defences and described the result in their paper "Attack-defense trees" in the <a href="https://academic.oup.com/logcom/article-abstract/24/1/55/1077264">Journal of Logic and Computation</a> (2014). You can also find it on <a href="https://www.researchgate.net/publication/268018467_Attack-defense_trees">ResearchGate</a>.</p></div></article>
             <aside class="side-content">
                 <div class="relationships-section"></div>
                 <div class="preview__article-details">
@@ -213,7 +203,6 @@ Vithanco Home </p>
                         </li>
                     </ul>
                     <p>
-                        <a href="https://newsletter.vithanco.com">Newsletter</a> · 
-                        <a href="/tools/tigrinya-keyboard/">Tigrinya keyboard</a>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a>
                     </p></nav></div></footer></body>
 </html>

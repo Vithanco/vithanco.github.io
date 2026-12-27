@@ -1,4 +1,6 @@
 vgraph companyStrategy: GoalTree "Increase Profitability" {
+    layoutDirection: bottomToTop;
+
     node goal: Goal "Make more money, now and in the future";
 
     node csf1: CriticalSuccessFactor "Maximize Throughput";

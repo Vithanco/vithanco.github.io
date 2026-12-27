@@ -9,13 +9,13 @@
         <title>Vithanco in Your Editor and Your AI Assistant | Vithanco</title>
         <meta name="twitter:title" content="Vithanco in Your Editor and Your AI Assistant | Vithanco"/>
         <meta property="og:title" content="Vithanco in Your Editor and Your AI Assistant | Vithanco"/>
-        <meta name="description" content="Five ways to use Vithanco diagrams beyond the browser editor — Obsidian, VS Code, and a plugin and two MCP servers for AI assistants."/>
-        <meta name="twitter:description" content="Five ways to use Vithanco diagrams beyond the browser editor — Obsidian, VS Code, and a plugin and two MCP servers for AI assistants."/>
-        <meta property="og:description" content="Five ways to use Vithanco diagrams beyond the browser editor — Obsidian, VS Code, and a plugin and two MCP servers for AI assistants."/>
+        <meta name="description" content="Use Vithanco in Obsidian, in VS Code, or let your AI assistant draw the diagrams."/>
+        <meta name="twitter:description" content="Use Vithanco in Obsidian, in VS Code, or let your AI assistant draw the diagrams."/>
+        <meta property="og:description" content="Use Vithanco in Obsidian, in VS Code, or let your AI assistant draw the diagrams."/>
         <meta name="twitter:card" content="summary"/>
         <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <link rel="shortcut icon" href="/images/favicon.png" type="image/png"/>
+        <link rel="shortcut icon" href="/logo.png" type="image/png"/>
         <link rel="alternate" href="/feed.rss" type="application/rss+xml" title="Subscribe to Vithanco"/>
         <meta name="twitter:image" content="https://vithanco.com/logo.png"/>
         <meta property="og:image" content="https://vithanco.com/logo.png"/>
@@ -83,35 +83,31 @@ Vithanco in Your Editor and Your AI Assistant</div>
                 <h1>Vithanco in Your Editor and Your AI Assistant</h1>
                 <div class="reading-time-container">
                     <span class="fa fa-clock-o"></span>
-                    <p>Estimated reading time: 2 minutes.</p></div>
-                <div class="content"><p>The engine behind the <a href="/editor/">editor</a> — the one that reads VGL, enforces each notation's rules, lays the graph out and draws it — is compiled to WebAssembly and also ships in five other places: two editor extensions, a plugin that teaches AI assistants the methods, and two servers that let an assistant draw diagrams for you.</p>
-<p>They all produce identical diagrams, because they are all the same engine. And like the editor, each is free.</p>
+                    <p>Estimated reading time: 1 minutes.</p></div>
+                <div class="content"><p>You don't need to come to this website to draw a diagram. You can also use Vithanco in your notes, next to your code, or together with your AI assistant.</p>
+<p>It is always the same engine, so you always get the same diagram. And it is free, like the <a href="/editor/">editor</a>.</p>
 <figure class="vgl-render img-std"> 
  <img src="/vgl-generated/vithanco-integrations.svg" alt="A Concept Map of how the Vithanco engine reaches editors and AI assistants" onclick="openLightbox(this)" /> 
  <figcaption>
-  One engine, five surfaces
+  One engine in five places
  </figcaption> 
 </figure> 
 <h2 id="in-your-notes">In your notes</h2>
-<p>A fenced code block tagged <code>vgl</code> becomes a rendered diagram. Your note keeps the text; the reader sees the picture.</p>
+<p>Write the diagram as text in a code block and mark it with <code>vgl</code>. You then see the diagram instead of the text:</p>
 <ul>
- <li><strong><a href="/tools/integrations/obsidian/">Obsidian</a></strong> — rendered in reading view.</li>
- <li><strong><a href="/tools/integrations/vscode/">Visual Studio Code</a></strong> — rendered in the built-in Markdown preview.</li>
+ <li><a href="/tools/integrations/obsidian/">Obsidian</a> shows it in the reading view.</li>
+ <li><a href="/tools/integrations/vscode/">Visual Studio Code</a> shows it in the Markdown preview.</li>
 </ul>
-<p>Both work the same way and share three properties worth knowing:</p>
-<p><strong>Every notation.</strong> IBIS, Concept Map, Causal Loop Diagram, Timeline, Decision Tree, Goal Tree, Impact Mapping, Benefit Breakdown Structure, Attack-Defense Tree, and the full Theory of Constraints set — Current Reality Tree, Evaporating Cloud, Future Reality Tree, Prerequisite Tree, Transition Tree.</p>
-<p><strong>The rules, enforced.</strong> Each notation defines which node types may exist and which edges are legal between them. An invalid diagram is reported, not quietly drawn.</p>
-<p><strong>Nothing leaves your machine.</strong> The engine is embedded in the extension as WebAssembly. No server, no CDN, no network call, no "allow content" prompt — and it works on a plane.</p>
-<h2 id="from-your-ai-assistant">From your AI assistant</h2>
-<p><strong><a href="/tools/integrations/ai-assistants/">AI assistants</a></strong> — ask Claude, Gemini or another assistant to map a decision, and you get the diagram back, not a description of one.</p>
-<p>Assistants that install plugins — Claude Code, Gemini CLI, Codex, Cursor, Copilot — take the <a href="https://github.com/Vithanco/mapping-skills">mapping-skills</a> plugin: skills that teach the methods, and the engine to draw them as SVG on your machine. Those that only take a server use the MCP server, locally or hosted.</p>
-<p>Either way the assistant learns the notation rather than guessing at it, and every diagram comes back with a critique it can act on.</p>
-<h2 id="where-to-go-next">Where to go next</h2>
+<p>You can use all <a href="/notations/">notations</a>, and Vithanco tells you if a diagram breaks the rules. Everything runs on your computer. Nothing is sent anywhere, and it works on a plane, too.</p>
+<h2 id="with-your-ai-assistant">With your AI assistant</h2>
+<p>Ask Claude, Gemini or <a href="/tools/integrations/ai-assistants/">another assistant</a> to map a decision, and you get a diagram. The assistant also gets the rules of the notation and a report on what could be better.</p>
+<p>There are two ways to set it up:</p>
 <ul>
- <li><strong><a href="/developers/vgl/">VGL Syntax Guide</a></strong> — the language all of these read.</li>
- <li><strong><a href="/notations/">Notations</a></strong> — what each diagram type is for.</li>
- <li><strong><a href="/editor/">The editor</a></strong> — try VGL in the browser, nothing to install.</li>
-</ul></div></article>
+ <li><strong>A plugin</strong>, for assistants such as Claude Code, Gemini CLI, Codex, Cursor or Copilot. It also teaches the assistant the methods.</li>
+ <li><strong>An MCP server</strong>, for all others. You can run it on your computer or use ours.</li>
+</ul>
+<h2 id="learn-vgl">Learn VGL</h2>
+<p>All of them read VGL, the Vithanco Graph Language. The <a href="/developers/vgl/">VGL Guide</a> explains it, and you can try it in the <a href="/editor/">editor</a>.</p></div></article>
             <aside class="side-content">
                 <div class="toc-list">
                     <p class="aside-title">Table of Contents</p>
@@ -194,7 +190,6 @@ Vithanco Home </p>
                         </li>
                     </ul>
                     <p>
-                        <a href="https://newsletter.vithanco.com">Newsletter</a> · 
-                        <a href="/tools/tigrinya-keyboard/">Tigrinya keyboard</a>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a>
                     </p></nav></div></footer></body>
 </html>

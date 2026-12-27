@@ -9,13 +9,13 @@
         <title>Vithanco for Visual Studio Code | Vithanco</title>
         <meta name="twitter:title" content="Vithanco for Visual Studio Code | Vithanco"/>
         <meta property="og:title" content="Vithanco for Visual Studio Code | Vithanco"/>
-        <meta name="description" content="Render VGL diagrams inside VS Code's built-in Markdown preview, with no CDN and no content prompts."/>
-        <meta name="twitter:description" content="Render VGL diagrams inside VS Code's built-in Markdown preview, with no CDN and no content prompts."/>
-        <meta property="og:description" content="Render VGL diagrams inside VS Code's built-in Markdown preview, with no CDN and no content prompts."/>
+        <meta name="description" content="See your VGL diagrams in the Markdown preview of VS Code."/>
+        <meta name="twitter:description" content="See your VGL diagrams in the Markdown preview of VS Code."/>
+        <meta property="og:description" content="See your VGL diagrams in the Markdown preview of VS Code."/>
         <meta name="twitter:card" content="summary"/>
         <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <link rel="shortcut icon" href="/images/favicon.png" type="image/png"/>
+        <link rel="shortcut icon" href="/logo.png" type="image/png"/>
         <link rel="alternate" href="/feed.rss" type="application/rss+xml" title="Subscribe to Vithanco"/>
         <meta name="twitter:image" content="https://vithanco.com/logo.png"/>
         <meta property="og:image" content="https://vithanco.com/logo.png"/>
@@ -84,7 +84,7 @@ Vithanco for Visual Studio Code</div>
                 <div class="reading-time-container">
                     <span class="fa fa-clock-o"></span>
                     <p>Estimated reading time: 1 minutes.</p></div>
-                <div class="content"><p>Any fenced block tagged <code>vgl</code> is replaced with the rendered diagram when you open VS Code's Markdown preview. There is no custom viewer to learn and no separate panel to arrange.</p>
+                <div class="content"><p>Write a diagram as text in a Markdown file and mark the block with <code>vgl</code>. When you open the normal Markdown preview of VS Code, you see the diagram:</p>
 <pre><code class="language-markdown">```vgl
 vgraph decision: IBIS "Should we ship?" {
   node q1: Question "Should we ship?";
@@ -98,19 +98,17 @@ vgraph decision: IBIS "Should we ship?" {
 ```
 </code></pre>
 <h2 id="install">Install</h2>
-<p>From the <a href="https://marketplace.visualstudio.com/items?itemName=vithanco.vithanco">Visual Studio Marketplace</a>, or search for <strong>Vithanco</strong> in the Extensions view.</p>
-<h2 id="vgl-files">VGL files</h2>
-<p>Files ending <code>.vgl</code> are recognised as their own language, so a diagram can live beside the code it documents rather than inside a Markdown file.</p>
-<h2 id="self-contained">Self-contained</h2>
-<p>The engine and the layout engine are both bundled into the extension — no CDN, no downloads at render time, and <strong>no per-document "allow content" prompt</strong>, which is the usual friction with diagram extensions in VS Code.</p>
-<p>That also means it works with no network at all, and that your diagrams are never sent anywhere to be rendered.</p>
-<h2 id="diagrams-in-code-review">Diagrams in code review</h2>
-<p>Because the source is a text block, a diagram changes in a pull request the way code does: a readable diff, reviewable line by line, with the rendered result one preview away.</p>
-<h2 id="see-also">See also</h2>
+<p>Install it from the <a href="https://marketplace.visualstudio.com/items?itemName=vithanco.vithanco">Visual Studio Marketplace</a>, or search for <strong>Vithanco</strong> in the Extensions view.</p>
+<h2 id="diagrams-next-to-your-code">Diagrams next to your code</h2>
+<p>You can put a diagram into your README or into a file of its own that ends in <code>.vgl</code>.</p>
+<p>As it is text, you can review a diagram like code. A pull request shows you which lines have changed.</p>
+<h2 id="works-offline">Works offline</h2>
+<p>Everything is part of the extension. It doesn't download anything, and it doesn't send your diagrams anywhere. VS Code also doesn't ask you to allow content for each document, as it does with some other diagram extensions.</p>
+<h2 id="read-more">Read More</h2>
 <ul>
- <li><a href="/developers/vgl/">VGL Syntax Guide</a> — the language</li>
- <li><a href="/notations/">Notations</a> — what each diagram type is for</li>
- <li><a href="/tools/integrations/">All integrations</a></li>
+ <li>The <a href="/developers/vgl/">VGL Guide</a> explains the language.</li>
+ <li>The <a href="/notations/">Notations</a> page helps you to choose the right diagram.</li>
+ <li>There are <a href="/tools/integrations/">more integrations</a>, for example for Obsidian.</li>
 </ul></div></article>
             <aside class="side-content">
                 <div class="relationships-section"></div>
@@ -160,7 +158,6 @@ Vithanco Home </p>
                         </li>
                     </ul>
                     <p>
-                        <a href="https://newsletter.vithanco.com">Newsletter</a> · 
-                        <a href="/tools/tigrinya-keyboard/">Tigrinya keyboard</a>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a>
                     </p></nav></div></footer></body>
 </html>

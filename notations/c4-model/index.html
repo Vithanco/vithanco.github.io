@@ -9,13 +9,13 @@
         <title>The C4 Model Notation | Vithanco</title>
         <meta name="twitter:title" content="The C4 Model Notation | Vithanco"/>
         <meta property="og:title" content="The C4 Model Notation | Vithanco"/>
-        <meta name="description" content="Draw software architecture with Simon Brown's C4 model — and move between System Context, Container and Component views by folding a group, not by drawing four diagrams."/>
-        <meta name="twitter:description" content="Draw software architecture with Simon Brown's C4 model — and move between System Context, Container and Component views by folding a group, not by drawing four diagrams."/>
-        <meta property="og:description" content="Draw software architecture with Simon Brown's C4 model — and move between System Context, Container and Component views by folding a group, not by drawing four diagrams."/>
+        <meta name="description" content="Draw software architecture with Simon Brown's C4 model. You draw one diagram and look at it at four levels of zoom."/>
+        <meta name="twitter:description" content="Draw software architecture with Simon Brown's C4 model. You draw one diagram and look at it at four levels of zoom."/>
+        <meta property="og:description" content="Draw software architecture with Simon Brown's C4 model. You draw one diagram and look at it at four levels of zoom."/>
         <meta name="twitter:card" content="summary"/>
         <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <link rel="shortcut icon" href="/images/favicon.png" type="image/png"/>
+        <link rel="shortcut icon" href="/logo.png" type="image/png"/>
         <link rel="alternate" href="/feed.rss" type="application/rss+xml" title="Subscribe to Vithanco"/>
         <meta name="twitter:image" content="https://vithanco.com/logo.png"/>
         <meta property="og:image" content="https://vithanco.com/logo.png"/>
@@ -77,17 +77,15 @@
                 <div class="breadcrumbs">                    <a href="/" class="breadcrumb-home">                        <img src="/logo.png" class="breadcrumb-icon"/>
 Home</a>
                     <span class="breadcrumb-separator"> / </span>
-                    <a href="/notations">Explore Vithanco's Rich Library of Notations</a>
+                    <a href="/notations">The Notations in Vithanco</a>
                     <span class="breadcrumb-separator"> / </span>
 The C4 Model Notation</div>
                 <h1>The C4 Model Notation</h1>
                 <div class="reading-time-container">
                     <span class="fa fa-clock-o"></span>
-                    <p>Estimated reading time: 10 minutes.</p></div>
-                <div class="content"><p>The <strong>C4 model</strong> describes a software system at four levels of zoom, so that every audience — executives, architects, developers — sees the same architecture at the level of detail it needs. It is the most widely used way to draw software architecture that isn't UML, and Vithanco supports it as a built-in Notation.</p>
-<p>What Vithanco adds is this: the four levels are not four diagrams. They are <strong>one graph, drawn at different fold states</strong>. Collapse the group around a system and you are looking at the System Context view; open it and you are looking at the Container view. Nothing is duplicated, so nothing can drift out of step.</p>
-<h2 id="why-use-the-c4-model">Why use the C4 Model?</h2>
-<p>C4 answers the question every new joiner, reviewing architect and nervous stakeholder asks — <em>what is this thing, and how does it hang together?</em> — without demanding that they learn a modelling language first. It works because it fixes just two things: a small vocabulary of elements, and four levels of zoom.</p>
+                    <p>Estimated reading time: 7 minutes.</p></div>
+                <div class="content"><h2 id="why-use-the-c4-model">Why use the C4 Model?</h2>
+<p>"What is this system, and how does it fit together?" Everybody who joins a project asks this question. The C4 model by Simon Brown answers it with a few simple elements and four levels of zoom. It works like a map: first you see the country, then the city, then the street.</p>
 <table>
  <thead>
   <tr>
@@ -104,47 +102,45 @@ The C4 Model Notation</div>
   </tr>
   <tr>
    <td>2. Container</td>
-   <td>What applications and datastores make up the system?</td>
+   <td>Which applications and databases make up the system?</td>
    <td>Architects, developers, operations</td>
   </tr>
   <tr>
    <td>3. Component</td>
-   <td>What are the major building blocks inside one container?</td>
-   <td>Developers working in that container</td>
+   <td>What are the main parts of one container?</td>
+   <td>Developers who work on that container</td>
   </tr>
   <tr>
    <td>4. Code</td>
    <td>How is one component implemented?</td>
-   <td>Rarely drawn — see below</td>
+   <td>Rarely drawn, see below</td>
   </tr>
  </tbody>
 </table>
-<p>Use C4 when you need to explain a system's place in its environment, show the deployable pieces it is built from, or zoom into one of those pieces without losing the reader. It is particularly strong for onboarding, because a single map stays legible from the boardroom to the codebase.</p>
-<h2 id="when-not-to-use-c4">When NOT to use C4</h2>
-<p>C4 shows <strong>what</strong> you built. It never shows <strong>why</strong>. That is by design — and it is why C4 diagrams age badly on their own: a year later, nobody can remember which options were considered, or which constraint forced the odd-looking split between two containers.</p>
-<p>So reach for a different Notation when the question changes:</p>
+<p>Normally, you draw a separate diagram for each level. Then somebody renames a container in one of them and forgets the others. In Vithanco, you draw only one diagram. Fold the system, and you see the System Context. Open it, and you see the containers.</p>
+<h2 id="what-c4-doesn-t-show">What C4 doesn't show</h2>
+<p>C4 shows what you built, but not why. A year later, nobody remembers which options you had and why you decided against them. So, use another Notation for other questions:</p>
 <ul>
- <li><strong>Why is it built this way?</strong> Use an <a href="/notations/IBIS/index">IBIS Diagram</a> to capture the question, the options and the arguments for and against each one. C4 has no vocabulary for a rejected alternative; IBIS is made of them.</li>
- <li><strong>What do these words mean?</strong> Use a <a href="/notations/concept-maps">Concept Map</a> to pin down the domain vocabulary that the boxes are named after, before the same word ends up meaning three things in three containers.</li>
- <li><strong>What happens when this fails?</strong> Use a <a href="/notations/causal-loop-diagram">Causal Loop Diagram</a> to reason about how load, retries and queues feed back on each other. C4 is a structural picture, not a behavioural one.</li>
+ <li><strong>Why is it built this way?</strong> Use <a href="/notations/IBIS/index">IBIS</a> to write down the options with their pros and cons.</li>
+ <li><strong>What do these words mean?</strong> Use a <a href="/notations/concept-maps">Concept Map</a> to define the terms that you use in the boxes.</li>
+ <li><strong>What happens under load, or when something fails?</strong> Use a <a href="/notations/causal-loop-diagram">Causal Loop Diagram</a> to see how load, retries and queues influence each other.</li>
 </ul>
-<p>For the small stuff, you do not have to leave the diagram at all. The <code>Annotation</code> extension works with C4, so you can hang a note on any element:</p>
+<p>For a short remark, you can stay in the diagram. Add the <code>Annotation</code> extension, and you can attach a note to any element:</p>
 <pre><code class="language-vgl">vgraph banking: C4, Annotation "Internet Banking System" {
     node api: SoftwareSystem "Payments API";
     node note: Annotation "Split from the web app in 2024 — see ADR-14";
     edge api -&gt; note;
 }
 </code></pre>
-<p>That is the right home for a passing remark. When the remark grows into an argument, move it to IBIS.</p>
 <h2 id="the-c4-notation-in-vithanco">The C4 Notation in Vithanco</h2>
-<p>The diagram below shows every element type at once, with the name you type in <a href="/developers/vgl">VGL</a> as its label. The visual language does most of the work: blue gets lighter as you zoom in, a cylinder means datastore, and a notch on top means person. An element you do not own is just a colour on the node — grey here.</p>
+<p>This diagram shows all element types. The label is the name that you use in <a href="/developers/vgl">VGL</a>. The blue gets lighter when you zoom in, a cylinder is a database, and the shape with a head is a person:</p>
 <figure class="vgl-render img-std"> 
  <img src="/vgl-generated/c4-element-key.svg" alt="The element types of the C4 Notation" onclick="openLightbox(this)" /> 
  <figcaption>
   Every C4 element type, labelled with the name you type in VGL. Systems, containers and components are shown opened up, with their details inside.
  </figcaption> 
 </figure> 
-<p>The meta model shows how the types fit together. A dashed arrow means <em>detailed by</em>: open a system and you find its containers and databases, open a container and you find its components. A solid arrow is a relationship between elements on the same level. A relationship may also reach into another element's details, so a person who uses a system may use its containers and components too.</p>
+<p>The next diagram shows how the types belong together. A dashed arrow means "detailed by": a system has containers and databases, and a container has components. A solid arrow is a relationship between two elements.</p>
 <figure class="vgl-render img-std"> 
  <img src="/vgl-generated/meta-C4.svg" alt="The C4 Notation Structure" onclick="openLightbox(this)" /> 
  <figcaption>
@@ -185,23 +181,23 @@ The C4 Model Notation</div>
   </tr>
  </tbody>
 </table>
-<p>C4 also distinguishes <em>external</em> elements — the people and systems you do not own or control. Vithanco does not make that a type of its own: write the element as usual and colour it, for example <code>node cbs: SoftwareSystem "Core Banking System" [backgroundColor: "#e8710a"];</code>.</p>
-<p>A note on level 4: C4 itself treats the Code level as optional, and Simon Brown advises against drawing it by hand, since an IDE or a documentation generator produces it more accurately and keeps it current. <code>CodeElement</code> exists for when you want it, and the last view below shows what it looks like.</p>
+<p>Some systems and people are external, which means that they are not yours. There is no special type for them. Just give them another colour, for example <code>node cbs: SoftwareSystem "Core Banking System" [backgroundColor: "#e8710a"];</code>.</p>
 <h3 id="relationships">Relationships</h3>
-<p>A relationship is a directed edge, and its label carries the meaning — <em>"Uses"</em>, <em>"Reads from and writes to"</em>, <em>"Makes API requests to"</em>, <em>"Sends e-mails to"</em>. There is no taxonomy of edge types to memorise, and a file never names one: the pair of element types already says which relationship it is.</p>
+<p>A relationship is an arrow with a label, such as "Uses" or "Reads from and writes to". You don't need to choose a type, the label is enough:</p>
 <pre><code class="language-vgl">edge backend -&gt; database "Reads from and writes to";
 </code></pre>
-<p>Read the label together with the direction, and each edge becomes a sentence: <em>the Backend reads from and writes to the Database.</em> If a relationship needs a paragraph rather than a phrase, that is a signal it belongs in an <a href="/notations/IBIS/index">IBIS Diagram</a>, not on the arrow.</p>
-<p>One rule is worth knowing: <strong>edges join elements, never boundaries.</strong> A relationship of a system starts at one of its details — a container or a component. Fold the system and its relationships gather onto its card, shown as <code>×3</code> when three meet.</p>
-<h2 id="two-words-worth-getting-straight">Two words worth getting straight</h2>
-<p>C4's vocabulary has one trap in it, and the rest of this page depends on avoiding it.</p>
+<p>You can read it as a sentence: the Backend reads from and writes to the Database. If you need more than a short phrase, then it is probably a discussion, and IBIS is the better place for it.</p>
+<p>If you have opened up a system, connect the containers or components inside, and not the box around them. When you fold the system, Vithanco moves the arrows to the system. If three arrows become one, it is marked with <code>x3</code>.</p>
+<h3 id="container-or-group">Container or Group?</h3>
+<p>These two are easy to mix up:</p>
 <ul>
- <li><strong>Container</strong> is an <em>element</em> — a deployable unit like a web application or a service. It is <strong>not</strong> the box drawn around things. This catches people who arrive from the Docker sense of the word, and it catches people who assume the biggest box on the diagram must be the container.</li>
- <li><strong>Group</strong> is the box around things. In VGL you write <code>group</code>, exactly as in every other Notation. Give the group the type of the element it stands for — <code>group ibs: SoftwareSystem "Internet Banking System" { … }</code> — and you have a <em>detailed</em> element: folded, it is the element's card; unfolded, it is a dashed boundary around its details. A plain <code>Organisation</code> group draws the boundary around the people and systems an organisation owns.</li>
+ <li>A <strong>Container</strong> is something that you can deploy, such as a web application or a service. It doesn't have to be a Docker container, and it is not the box around other things.</li>
+ <li>A <strong>Group</strong> is the box around other things, as in every other Notation.</li>
 </ul>
-<p>So the same words, <code>group backend: Container "Backend"</code>, are the container <em>and</em> the box around its components. That is the whole trick behind the zoom levels.</p>
-<h2 id="one-model-four-views">One model, four views</h2>
-<p>Here is the whole architecture — Simon Brown's Internet Banking System, the canonical C4 example, adapted from <a href="https://c4model.com">c4model.com</a> and modelled all the way down to the code. It is written once. Its skeleton looks like this:</p>
+<p>You can combine them. <code>group backend: Container "Backend"</code> is a container with its components inside. If it is folded, you see a normal container. If it is open, you see a dashed box with the components. This is how the zoom works.</p>
+<p>There is one group that is only a box: an <code>Organisation</code> shows which people and systems belong to a company.</p>
+<h2 id="example-one-diagram-four-views">Example: One Diagram, Four Views</h2>
+<p>This is Simon Brown's own example, an Internet Banking System, adapted from <a href="https://c4model.com">c4model.com</a>. It has all four levels in one file. This is a short version of it:</p>
 <pre><code class="language-vgl">vgraph banking: C4 "Internet Banking System" {
     node customer: Person "Personal Banking Customer";
 
@@ -227,47 +223,47 @@ The C4 Model Notation</div>
     edge securityComponent -&gt; database "Reads from and writes to";
 }
 </code></pre>
-<p>Each of the four C4 diagrams is a <code>vview</code> of that one file. A view decides what to show — which group to focus on, and which element type to fold. The Context view, for example, is:</p>
+<p>For each level, there is a view (<code>vview</code>). It says which part to show and what to fold. This is the view for the System Context:</p>
 <pre><code class="language-vgl">vview context "System Context View: Internet Banking System" [derivedEdges: false] {
     include group ibs;
     expand 1;
     folded node type: SoftwareSystem;
 }
 </code></pre>
-<p><code>folded node type: SoftwareSystem</code> means <em>draw every software system as a single card</em>. Change it to <code>Container</code> and you are one level lower. Nothing is drawn twice, so nothing can drift.</p>
-<h3 id="level-1-the-system-context-view">Level 1 — the System Context view</h3>
+<p>The line <code>folded node type: SoftwareSystem</code> folds all systems. If you write <code>Container</code> instead, you are one level lower.</p>
+<h3 id="level-1-system-context">Level 1: System Context</h3>
 <figure class="vgl-render img-std"> 
  <img src="/vgl-generated/c4-context-view.svg" alt="The Internet Banking System drawn as a C4 System Context view" onclick="openLightbox(this)" /> 
  <figcaption>
-  Level 1 — the System Context view. Every software system is a single card, and the relationships of its containers now point at that card.
+  Level 1, the System Context view. Every software system is a single card, and the relationships of its containers now point at that card.
  </figcaption> 
 </figure> 
-<p>The system, the people who use it and the systems it depends on — nothing more. The relationships that used to start at individual containers and components now start at the Internet Banking System as a whole.</p>
-<h3 id="level-2-the-container-view">Level 2 — the Container view</h3>
+<p>You see the system, the people who use it, and the other systems it needs.</p>
+<h3 id="level-2-containers">Level 2: Containers</h3>
 <figure class="vgl-render img-std"> 
  <img src="/vgl-generated/c4-container-view.svg" alt="The Internet Banking System drawn as a C4 Container view" onclick="openLightbox(this)" /> 
  <figcaption>
-  Level 2 — the Container view. The Backend is folded, so it draws as a single container card.
+  Level 2, the Container view. The Backend is folded, so it draws as a single container card.
  </figcaption> 
 </figure> 
-<p>Fold containers instead of systems, and the system opens: the UI, the static content, the datastores and the backend appear, with the relationships between them.</p>
-<h3 id="level-3-the-component-view">Level 3 — the Component view</h3>
+<p>The system is open now. You see the UI, the databases and the backend, and how they are connected.</p>
+<h3 id="level-3-components">Level 3: Components</h3>
 <figure class="vgl-render img-std"> 
  <img src="/vgl-generated/c4-component-view.svg" alt="The Backend drawn as a C4 Component view" onclick="openLightbox(this)" /> 
  <figcaption>
-  Level 3 — the Component view. The Backend is opened up to show its components.
+  Level 3, the Component view. The Backend is opened up to show its components.
  </figcaption> 
 </figure> 
-<p>Focus on the Backend and fold components, and you see the building blocks inside it and who calls whom. The relationships did not have to be redrawn; they were always between these components, and the view was simply hiding them.</p>
-<h3 id="level-4-the-code-view">Level 4 — the Code view</h3>
+<p>Now the Backend is open, too, and you see its components.</p>
+<h3 id="level-4-code">Level 4: Code</h3>
 <figure class="vgl-render img-std"> 
  <img src="/vgl-generated/c4-code-view.svg" alt="The Core Banking System Adapter drawn as a C4 Code view" onclick="openLightbox(this)" /> 
  <figcaption>
-  Level 4 — the Code view. One component, opened up to the classes and interfaces that implement it.
+  Level 4, the Code view. One component, opened up to the classes and interfaces that implement it.
  </figcaption> 
 </figure> 
-<p>As advised above, you would rarely draw this by hand — but when you do want one component explained down to its classes, the model already holds them. A further view, <code>landscape</code>, shows every software system at once.</p>
-<p>Four levels, four views, one source of truth. Change a container's name once and all of them agree, because there is only one place where the name is written down.</p>
+<p>You will rarely need this level. Simon Brown advises against drawing it by hand, as your IDE can do it better and it is always up to date. But if you want to explain a single component, you can.</p>
+<p>If you change the name of a container, it changes in all views, because the name is only written down once.</p>
 <h2 id="what-vithanco-checks">What Vithanco checks</h2>
 <ul>
  <li>Every relationship has a label saying what it is for. <a class="see-it-flagged" href="/editor/#vgl=vgraph%20shop%3A%20C4%20%22Online%20shop%22%20%7B%0A%20%20%20%20node%20customer%3A%20Person%20%22Customer%22%3B%0A%20%20%20%20node%20shop%3A%20SoftwareSystem%20%22Online%20Shop%22%3B%0A%20%20%20%20node%20payments%3A%20SoftwareSystem%20%22Payment%20Provider%22%3B%0A%20%20%20%20edge%20customer%20-%3E%20shop%20%22Places%20orders%20using%22%3B%0A%20%20%20%20edge%20shop%20-%3E%20payments%3B%0A%7D" target="_blank" rel="noopener">See it flagged</a></li>
@@ -277,17 +273,15 @@ The C4 Model Notation</div>
  <li>A Database belongs inside a Software System.</li>
 </ul>
 <p>The checks every notation runs are listed on <a href="/notations/#checks-every-notation-runs">the notations overview</a>.</p>
-<p>You can see the nesting check for yourself in the editor below: move the <code>node database: Database "Database";</code> line out of the <code>group ibs</code> block and render, and the database is flagged in the source.</p>
-<h2 id="try-c4-yourself">Try C4 yourself</h2>
-<p>The editor below is seeded with the full Internet Banking model and its views. Fold and unfold a group in place, or change what a view folds: in the <code>containers</code> view, replace <code>folded node type: Container;</code> with <code>folded node type: SoftwareSystem;</code> and you are looking at the System Context.</p>
+<h2 id="try-c4-yourself">Try C4 Yourself</h2>
+<p>This is the complete example with all its views. Fold and unfold a group, or change a view. For example, go to the view <code>containers</code>, replace <code>folded node type: Container;</code> with <code>folded node type: SoftwareSystem;</code>, and you get the System Context.</p>
+<p>You can also see one of the checks: move the line <code>node database: Database "Database";</code> out of <code>group ibs</code> and click "Render". Vithanco then marks the database.</p>
 <iframe src="/vgraph/index.html?src=/notations/c4-model/banking.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive C4 Editor"></iframe>
-<p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported Notations.</p>
+<p>The text is written in VGL, the Vithanco Graph Language. The <a href="/developers/vgl">VGL Guide</a> explains it.</p>
 <h2 id="background">Background</h2>
-<p>The C4 model was created by <strong>Simon Brown</strong> in the 2010s as a lightweight, notation-independent way to describe software architecture, distilling ideas from UML and Philippe Kruchten's "4+1" architectural view model into four simple levels. The name comes from those levels: <strong>C</strong>ontext, <strong>C</strong>ontainers, <strong>C</strong>omponents, <strong>C</strong>ode.</p>
-<p>The Internet Banking System used throughout this page is Brown's own teaching example, adapted here to VGL.</p>
+<p>Simon Brown created the C4 model as a simple way to describe software architecture. The name comes from the four levels: Context, Containers, Components and Code.</p>
 <ul>
- <li><a href="https://c4model.com">The C4 model for visualising software architecture</a> — the official site</li>
+ <li><a href="https://c4model.com">The C4 model for visualising software architecture</a>, the official site</li>
  <li><a href="https://en.wikipedia.org/wiki/C4_model">C4 model</a> on Wikipedia</li>
 </ul></div></article>
             <aside class="side-content">
@@ -338,7 +332,6 @@ Vithanco Home </p>
                         </li>
                     </ul>
                     <p>
-                        <a href="https://newsletter.vithanco.com">Newsletter</a> · 
-                        <a href="/tools/tigrinya-keyboard/">Tigrinya keyboard</a>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a>
                     </p></nav></div></footer></body>
 </html>

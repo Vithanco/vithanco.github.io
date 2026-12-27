@@ -9,13 +9,13 @@
         <title>Decision Tree (DT) Notation | Vithanco</title>
         <meta name="twitter:title" content="Decision Tree (DT) Notation | Vithanco"/>
         <meta property="og:title" content="Decision Tree (DT) Notation | Vithanco"/>
-        <meta name="description" content="Use Visual Thinking to Improve Your Decision Making and Problem Solving Skills."/>
-        <meta name="twitter:description" content="Use Visual Thinking to Improve Your Decision Making and Problem Solving Skills."/>
-        <meta property="og:description" content="Use Visual Thinking to Improve Your Decision Making and Problem Solving Skills."/>
+        <meta name="description" content="A Decision Tree shows the questions you need to answer to come to a decision."/>
+        <meta name="twitter:description" content="A Decision Tree shows the questions you need to answer to come to a decision."/>
+        <meta property="og:description" content="A Decision Tree shows the questions you need to answer to come to a decision."/>
         <meta name="twitter:card" content="summary"/>
         <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <link rel="shortcut icon" href="/images/favicon.png" type="image/png"/>
+        <link rel="shortcut icon" href="/logo.png" type="image/png"/>
         <link rel="alternate" href="/feed.rss" type="application/rss+xml" title="Subscribe to Vithanco"/>
         <meta name="twitter:image" content="https://vithanco.com/logo.png"/>
         <meta property="og:image" content="https://vithanco.com/logo.png"/>
@@ -77,7 +77,7 @@
                 <div class="breadcrumbs">                    <a href="/" class="breadcrumb-home">                        <img src="/logo.png" class="breadcrumb-icon"/>
 Home</a>
                     <span class="breadcrumb-separator"> / </span>
-                    <a href="/notations">Explore Vithanco's Rich Library of Notations</a>
+                    <a href="/notations">The Notations in Vithanco</a>
                     <span class="breadcrumb-separator"> / </span>
 Decision Tree (DT) Notation</div>
                 <h1>Decision Tree (DT) Notation</h1>
@@ -85,17 +85,16 @@ Decision Tree (DT) Notation</div>
                     <span class="fa fa-clock-o"></span>
                     <p>Estimated reading time: 1 minutes.</p></div>
                 <div class="content"><h2 id="why-use-decision-trees-dts">Why use Decision Trees (DTs)?</h2>
-<p>A Decision Tree in Vithanco allows you to store the set of questions that you need to ask to come to a decision. Decision Trees are very useful to write down the decision points of a business process.</p>
-<p>Vithanco allows to execute the DTs. If you hover over a question Choice Node a "Play" symbol is shown in the middle of the node which will run through the DT from the node used for start.</p>
+<p>A Decision Tree shows the questions that you need to answer to come to a decision. You can use it, for example, to write down the decision points of a business process, so that everyone decides in the same way.</p>
 <h2 id="dt-notation-description">DT Notation Description</h2>
-<p>The diagram below shows the simple structure of DTs. The starting point is always a question. Each question can have 2 or more choices, each with either questions or an outcome.</p>
+<p>A DT always starts with a question. Each question has two or more choices. Each choice leads to the next question or to an outcome.</p>
 <figure class="vgl-render img-std"> 
  <img src="/vgl-generated/meta-DecisionTree.svg" alt="The DT Notation" onclick="openLightbox(this)" /> 
  <figcaption>
   The DT Notation
  </figcaption> 
 </figure> 
-<p>The Node Types in detail.</p>
+<p>The Node Types in detail:</p>
 <table>
  <thead>
   <tr>
@@ -118,21 +117,14 @@ Decision Tree (DT) Notation</div>
   </tr>
  </tbody>
 </table>
-<h2 id="evaluating-the-decision-tree">Evaluating the Decision Tree</h2>
-<p>Decision Trees come with an extra feature. They can be executed. As an example here is a DT.</p>
+<h2 id="example">Example</h2>
+<p>This DT helps you to choose a Vithanco notation. Start with the question at the top and follow your answers.</p>
 <figure class="vgl-render img-std"> 
- <img src="/vgl-generated/dt-which-vithanco-notation.svg" alt="A Decision Tree to decide on your next Vithanco Diagram" onclick="openLightbox(this)" /> 
+ <img src="/vgl-generated/dt-which-vithanco-notation.svg" alt="A Decision Tree to choose a Vithanco notation" onclick="openLightbox(this)" /> 
  <figcaption>
-  A Decision Tree to decide on your next Vithanco Diagram
+  A Decision Tree to choose a Vithanco notation
  </figcaption> 
 </figure> 
-<p>Hoover the mouse over the top node will reveal in the middle of the node a little "play" icon. Pressing that icon will Vithanco present this dialogue.</p>
-<img src="/notations/decision-tree/2019-03-23_15-35-06.png" alt="2019 03 23 15 35 06" onclick="openLightbox(this)" />
-<p>Please note that the Choice in the middle has an annotation which is added as an explanation.</p>
-<p>Pressing the "Start and plan a project" Choice will lead to the second dialogue.</p>
-<img src="/notations/decision-tree/2019-03-23_15-39-37.png" alt="2019 03 23 15 39 37" onclick="openLightbox(this)" />
-<p>Pressing "Clarify Terminology" will then present the Decision Outcome.</p>
-<img src="/notations/decision-tree/2019-03-23_15-42-16.png" alt="2019 03 23 15 42 16" onclick="openLightbox(this)" />
 <h2 id="what-vithanco-checks">What Vithanco checks</h2>
 <ul>
  <li>Two nodes are joined at most once in each direction. <a class="see-it-flagged" href="/editor/#vgl=vgraph%20umbrella%3A%20DecisionTree%20%22Umbrella%22%20%7B%0A%20%20%20%20node%20rain%3A%20DecisionPoint%20%22Is%20rain%20forecast%3F%22%3B%0A%20%20%20%20node%20yes%3A%20Choice%20%22Yes%22%3B%0A%20%20%20%20node%20no%3A%20Choice%20%22No%22%3B%0A%20%20%20%20node%20take%3A%20Outcome%20%22Take%20the%20umbrella%22%3B%0A%20%20%20%20node%20leave%3A%20Outcome%20%22Leave%20it%20at%20home%22%3B%0A%20%20%20%20edge%20rain%20-%3E%20yes%3A%20decision_to_choice%3B%0A%20%20%20%20edge%20rain%20-%3E%20no%3A%20decision_to_choice%3B%0A%20%20%20%20edge%20yes%20-%3E%20take%3A%20choice_to_outcome%3B%0A%20%20%20%20edge%20yes%20-%3E%20take%3A%20choice_to_outcome%3B%0A%20%20%20%20edge%20no%20-%3E%20leave%3A%20choice_to_outcome%3B%0A%7D" target="_blank" rel="noopener">See it flagged</a></li>
@@ -183,7 +175,6 @@ Vithanco Home </p>
                         </li>
                     </ul>
                     <p>
-                        <a href="https://newsletter.vithanco.com">Newsletter</a> · 
-                        <a href="/tools/tigrinya-keyboard/">Tigrinya keyboard</a>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a>
                     </p></nav></div></footer></body>
 </html>

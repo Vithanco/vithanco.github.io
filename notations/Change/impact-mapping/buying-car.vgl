@@ -1,0 +1,47 @@
+vgraph buyingCar: ImpactMapping "Buying a Family Car" {
+    node g: Goal "Have a family car available when we need it"
+
+    node a1: Actor "My spouse"
+    node a2: Actor "Friend"
+    node a3: Actor "Car comparison website"
+    node a4: Actor "Banks"
+    node a5: Actor "Car dealer (maybe more than one)"
+
+    node i1: Impact "Share requirements and wishes for a car"
+    node i2: Impact "Help to select a car"
+    node i3: Impact "Share experiences with their electric car"
+    node i4: Impact "Show the quality of cars"
+    node i5: Impact "Offer good loan or leasing options"
+    node i6: Impact "Provide advice"
+    node i7: Impact "Provide a discount"
+
+    node d1: Deliverable "Ask to prepare a list"
+    node d2: Deliverable "Discuss what we want from a car"
+    node d3: Deliverable "Call them"
+    node d4: Deliverable "Review repair statistics"
+    node d5: Deliverable "Google search"
+    node d6: Deliverable "Visit them"
+    node d7: Deliverable "Show slight interest in a particular car"
+
+    edge g -> a1: goal_to_actor
+    edge g -> a2: goal_to_actor
+    edge g -> a3: goal_to_actor
+    edge g -> a4: goal_to_actor
+    edge g -> a5: goal_to_actor
+
+    edge a1 -> i1: actor_to_impact
+    edge a1 -> i2: actor_to_impact
+    edge a2 -> i3: actor_to_impact
+    edge a3 -> i4: actor_to_impact
+    edge a4 -> i5: actor_to_impact
+    edge a5 -> i6: actor_to_impact
+    edge a5 -> i7: actor_to_impact
+
+    edge i1 -> d1: impact_to_deliverable
+    edge i2 -> d2: impact_to_deliverable
+    edge i3 -> d3: impact_to_deliverable
+    edge i4 -> d4: impact_to_deliverable
+    edge i5 -> d5: impact_to_deliverable
+    edge i6 -> d6: impact_to_deliverable
+    edge i7 -> d7: impact_to_deliverable
+}

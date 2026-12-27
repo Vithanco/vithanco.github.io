@@ -15,7 +15,7 @@
         <meta name="twitter:card" content="summary"/>
         <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <link rel="shortcut icon" href="/images/favicon.png" type="image/png"/>
+        <link rel="shortcut icon" href="/logo.png" type="image/png"/>
         <link rel="alternate" href="/feed.rss" type="application/rss+xml" title="Subscribe to Vithanco"/>
         <meta name="twitter:image" content="https://vithanco.com/logo.png"/>
         <meta property="og:image" content="https://vithanco.com/logo.png"/>
@@ -158,6 +158,10 @@ VGL Guide — Notations</div>
    <td><a href="/developers/vgl/notation-reference/arithmetic/"><strong>Arithmetic</strong></a></td>
    <td>simple equations, checked as they are built</td>
   </tr>
+  <tr>
+   <td><a href="/developers/vgl/notation-reference/mind-map/"><strong>MindMap</strong></a></td>
+   <td>collecting thoughts around one topic</td>
+  </tr>
  </tbody>
 </table>
 <p>You can also render a notation's own structure as a diagram with a <code>metagraph</code> declaration — see <a href="/developers/vgl/metagraph-visualising-a-notation/">Metagraph</a>.</p>
@@ -196,10 +200,12 @@ VGL Guide — Notations</div>
 </table>
 <p><strong>Add only the <em>exception</em> junctor for your logic.</strong> In sufficient-cause notations (CRT, FRT, TRT, ADTree) declare an <code>AndJunctor</code> only for "all of these together"; in necessary-condition ones (EC, PRT, GoalTree) declare an</p>
 <p><code>OrJunctor</code> only for "any one of these alternatives". Adding the implicit junctor raises a <code>redundantJunctor</code> warning, since direct edges already say the same thing with less noise. The same applies to notations you declare with</p>
-<p><code>vnotation</code>.</p>
+<p><code>vnotation</code>, if it <a href="/developers/vgl/user-defined-notations-vnotation/">names its junctor so</a>.</p>
 <h3 id="quality-checks">Quality checks</h3>
 <p>Separately from notation breaks, notations run <strong>quality checks</strong>: advisory analyses of the <em>shape</em> of a graph rather than its syntax. Each result carries a severity — <strong>info</strong>, <strong>warning</strong> or <strong>error</strong> — but none of them stops a document opening, and an error here means "this cannot be read as the notation intends", not "this failed to parse". Most are advice you can knowingly ignore; the thresholds are fixed, so they are worth knowing before you argue with one.</p>
 <p><strong>Shared by most notations:</strong> <code>noParallelEdges</code> — <em>error</em> — two edges between the same two nodes in the same direction. The editor does not offer to draw the second one. C4 and Arithmetic do without it.</p>
+<p><strong>CRT, FRT and TRT</strong>, all <em>warning</em> — <code>junctorsJoinSeveral</code>, an <code>AndJunctor</code> with fewer than two inputs; <code>nodesHaveText</code>, a node that shows only its id;</p>
+<p><code>noRepeatedText</code>, two nodes with the same text.</p>
 <p>The notation-specific checks below were current when written; there may be more by now.</p>
 <p><strong>IBIS</strong></p>
 <ul>
@@ -231,6 +237,11 @@ VGL Guide — Notations</div>
 <p><strong>CLD</strong></p>
 <ul>
  <li><em>warning</em> — more loops than can be marked; only the shortest get a marker.</li>
+</ul>
+<p><strong>MindMap</strong></p>
+<ul>
+ <li><em>error</em> — no <code>Topic</code>, or more than one. Exactly one is required.</li>
+ <li><em>warning</em> — a <code>Node</code> that hangs on nothing, or on more than one node.</li>
 </ul>
 <p><strong>Arithmetic</strong></p>
 <ul>
@@ -319,7 +330,6 @@ Vithanco Home </p>
                         </li>
                     </ul>
                     <p>
-                        <a href="https://newsletter.vithanco.com">Newsletter</a> · 
-                        <a href="/tools/tigrinya-keyboard/">Tigrinya keyboard</a>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a>
                     </p></nav></div></footer></body>
 </html>

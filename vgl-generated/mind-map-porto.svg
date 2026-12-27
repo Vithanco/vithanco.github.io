@@ -1,0 +1,124 @@
+<svg width="995.44" height="245.12" viewBox="-20.0 -20.0 995.44 245.12" xmlns="http://www.w3.org/2000/svg"><metadata><vithanco:vgl xmlns:vithanco="https://vithanco.com/ns/vgl" version="1"><![CDATA[vgraph porto: MindMap "A Week in Porto" {
+    node trip: Topic "A week in Porto";
+
+    node go: Node "Getting there";
+    node train: Node "Night train to Lisbon";
+    node flight: Node "Direct flight";
+    node stay: Node "Where to stay";
+    node foz: Node "Foz, near the sea";
+    node quiet: Node "Quiet and cheap";
+    node bonfim: Node "Bonfim";
+    node gaia: Node "Vila Nova de Gaia";
+
+    node see: Node "What to see";
+    node lello: Node "Livraria Lello";
+    node douro: Node "Douro valley by boat";
+    node before: Node "Before we leave";
+    node cat: Node "Book the cat sitter";
+    node passports: Node "Renew the passports";
+
+    edge trip -> go;
+    edge go -> train;
+    edge go -> flight;
+    edge trip -> stay;
+    edge stay -> foz;
+    edge stay -> quiet;
+    edge quiet -> bonfim;
+    edge quiet -> gaia;
+    edge trip -> see;
+    edge see -> lello;
+    edge see -> douro;
+    edge trip -> before;
+    edge before -> cat;
+    edge before -> passports;
+}
+
+vview radial "All around the Topic" [layoutDirection: radial] {
+}
+]]></vithanco:vgl></metadata><style>@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap');</style><style>.vgraph-node, .vgraph-edge, .vgraph-group > rect { transition: opacity 0.12s ease-out, filter 0.12s ease-out; }
+.vgraph-node, .vgraph-edge, .loop-indicator { cursor: pointer; }
+svg:has(.vgraph-node:hover, .vgraph-edge:hover, .loop-indicator:hover) .vgraph-node,
+svg:has(.vgraph-node:hover, .vgraph-edge:hover, .loop-indicator:hover) .vgraph-edge { opacity: 0.15; }
+.vgraph-node:hover, .vgraph-edge:hover { opacity: 1 !important; }
+.vgraph-node:hover { filter: drop-shadow(0 0 10px rgba(59,130,246,0.95)) drop-shadow(0 0 3px rgba(59,130,246,1)); }
+.vgraph-edge:hover { filter: drop-shadow(0 0 9px rgba(59,130,246,0.95)); }
+.vgraph-edge:hover path { stroke: #3b82f6; stroke-width: 4; }
+.vgraph-edge:hover polygon, .vgraph-edge:hover ellipse, .vgraph-edge:hover circle { fill: #3b82f6; stroke: #3b82f6; }
+.vgraph-edge:hover text { fill: #3b82f6; }
+.vgraph-group:hover > rect { filter: drop-shadow(0 0 8px rgba(59,130,246,0.85)); stroke: #3b82f6; }
+.vgraph-url-badge { cursor: pointer; }
+.vgraph-url-badge:hover { opacity: 0.75; }</style><defs><symbol id="vithanco-watermark" viewBox="0 0 162.12 162.0"><path d="M 121.68 34.67 L 94.40 81.89 L 81.07 104.96 L 101.28 139.95 L 114.61 116.88 L 162.12 34.67 Z" fill="#c8c4bc"/><path d="M 81.07 58.81 L 95.01 34.67 L 121.68 34.67 L 141.72 0 L 115.05 0 L 47.07 0 L 20.40 0 L 40.44 34.67 L 67.11 34.67 Z" fill="#c8c4bc"/><path d="M 40.44 34.67 L 0 34.67 L 47.51 116.88 L 60.84 139.96 L 81.07 104.96 L 67.73 81.89 Z" fill="#c8c4bc"/><text x="9.13" y="158.59" font-family="Arial" font-size="18.67" fill="#c8c4bc">VITHANCO.COM</text></symbol></defs><style>svg:has(#node-trip:hover) #edge-100002,svg:has(#node-trip:hover) #edge-100005,svg:has(#node-trip:hover) #edge-100010,svg:has(#node-trip:hover) #edge-100013,svg:has(#node-trip:hover) #node-go,svg:has(#node-trip:hover) #node-stay,svg:has(#node-trip:hover) #node-see,svg:has(#node-trip:hover) #node-before{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#node-trip:hover) #edge-100002 path,svg:has(#node-trip:hover) #edge-100005 path,svg:has(#node-trip:hover) #edge-100010 path,svg:has(#node-trip:hover) #edge-100013 path{stroke:#3b82f6;stroke-width:3;}
+svg:has(#node-trip:hover) #edge-100002 polygon,svg:has(#node-trip:hover) #edge-100002 ellipse,svg:has(#node-trip:hover) #edge-100002 circle,svg:has(#node-trip:hover) #edge-100005 polygon,svg:has(#node-trip:hover) #edge-100005 ellipse,svg:has(#node-trip:hover) #edge-100005 circle,svg:has(#node-trip:hover) #edge-100010 polygon,svg:has(#node-trip:hover) #edge-100010 ellipse,svg:has(#node-trip:hover) #edge-100010 circle,svg:has(#node-trip:hover) #edge-100013 polygon,svg:has(#node-trip:hover) #edge-100013 ellipse,svg:has(#node-trip:hover) #edge-100013 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-trip:hover) #edge-100002 text,svg:has(#node-trip:hover) #edge-100005 text,svg:has(#node-trip:hover) #edge-100010 text,svg:has(#node-trip:hover) #edge-100013 text{fill:#3b82f6;}
+svg:has(#node-go:hover) #edge-100002,svg:has(#node-go:hover) #edge-100003,svg:has(#node-go:hover) #edge-100004,svg:has(#node-go:hover) #node-trip,svg:has(#node-go:hover) #node-train,svg:has(#node-go:hover) #node-flight{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#node-go:hover) #edge-100002 path,svg:has(#node-go:hover) #edge-100003 path,svg:has(#node-go:hover) #edge-100004 path{stroke:#3b82f6;stroke-width:3;}
+svg:has(#node-go:hover) #edge-100002 polygon,svg:has(#node-go:hover) #edge-100002 ellipse,svg:has(#node-go:hover) #edge-100002 circle,svg:has(#node-go:hover) #edge-100003 polygon,svg:has(#node-go:hover) #edge-100003 ellipse,svg:has(#node-go:hover) #edge-100003 circle,svg:has(#node-go:hover) #edge-100004 polygon,svg:has(#node-go:hover) #edge-100004 ellipse,svg:has(#node-go:hover) #edge-100004 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-go:hover) #edge-100002 text,svg:has(#node-go:hover) #edge-100003 text,svg:has(#node-go:hover) #edge-100004 text{fill:#3b82f6;}
+svg:has(#node-train:hover) #edge-100003,svg:has(#node-train:hover) #node-go{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#node-train:hover) #edge-100003 path{stroke:#3b82f6;stroke-width:3;}
+svg:has(#node-train:hover) #edge-100003 polygon,svg:has(#node-train:hover) #edge-100003 ellipse,svg:has(#node-train:hover) #edge-100003 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-train:hover) #edge-100003 text{fill:#3b82f6;}
+svg:has(#node-flight:hover) #edge-100004,svg:has(#node-flight:hover) #node-go{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#node-flight:hover) #edge-100004 path{stroke:#3b82f6;stroke-width:3;}
+svg:has(#node-flight:hover) #edge-100004 polygon,svg:has(#node-flight:hover) #edge-100004 ellipse,svg:has(#node-flight:hover) #edge-100004 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-flight:hover) #edge-100004 text{fill:#3b82f6;}
+svg:has(#node-stay:hover) #edge-100005,svg:has(#node-stay:hover) #edge-100006,svg:has(#node-stay:hover) #edge-100007,svg:has(#node-stay:hover) #node-trip,svg:has(#node-stay:hover) #node-foz,svg:has(#node-stay:hover) #node-quiet{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#node-stay:hover) #edge-100005 path,svg:has(#node-stay:hover) #edge-100006 path,svg:has(#node-stay:hover) #edge-100007 path{stroke:#3b82f6;stroke-width:3;}
+svg:has(#node-stay:hover) #edge-100005 polygon,svg:has(#node-stay:hover) #edge-100005 ellipse,svg:has(#node-stay:hover) #edge-100005 circle,svg:has(#node-stay:hover) #edge-100006 polygon,svg:has(#node-stay:hover) #edge-100006 ellipse,svg:has(#node-stay:hover) #edge-100006 circle,svg:has(#node-stay:hover) #edge-100007 polygon,svg:has(#node-stay:hover) #edge-100007 ellipse,svg:has(#node-stay:hover) #edge-100007 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-stay:hover) #edge-100005 text,svg:has(#node-stay:hover) #edge-100006 text,svg:has(#node-stay:hover) #edge-100007 text{fill:#3b82f6;}
+svg:has(#node-foz:hover) #edge-100006,svg:has(#node-foz:hover) #node-stay{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#node-foz:hover) #edge-100006 path{stroke:#3b82f6;stroke-width:3;}
+svg:has(#node-foz:hover) #edge-100006 polygon,svg:has(#node-foz:hover) #edge-100006 ellipse,svg:has(#node-foz:hover) #edge-100006 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-foz:hover) #edge-100006 text{fill:#3b82f6;}
+svg:has(#node-quiet:hover) #edge-100007,svg:has(#node-quiet:hover) #edge-100008,svg:has(#node-quiet:hover) #edge-100009,svg:has(#node-quiet:hover) #node-stay,svg:has(#node-quiet:hover) #node-bonfim,svg:has(#node-quiet:hover) #node-gaia{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#node-quiet:hover) #edge-100007 path,svg:has(#node-quiet:hover) #edge-100008 path,svg:has(#node-quiet:hover) #edge-100009 path{stroke:#3b82f6;stroke-width:3;}
+svg:has(#node-quiet:hover) #edge-100007 polygon,svg:has(#node-quiet:hover) #edge-100007 ellipse,svg:has(#node-quiet:hover) #edge-100007 circle,svg:has(#node-quiet:hover) #edge-100008 polygon,svg:has(#node-quiet:hover) #edge-100008 ellipse,svg:has(#node-quiet:hover) #edge-100008 circle,svg:has(#node-quiet:hover) #edge-100009 polygon,svg:has(#node-quiet:hover) #edge-100009 ellipse,svg:has(#node-quiet:hover) #edge-100009 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-quiet:hover) #edge-100007 text,svg:has(#node-quiet:hover) #edge-100008 text,svg:has(#node-quiet:hover) #edge-100009 text{fill:#3b82f6;}
+svg:has(#node-bonfim:hover) #edge-100008,svg:has(#node-bonfim:hover) #node-quiet{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#node-bonfim:hover) #edge-100008 path{stroke:#3b82f6;stroke-width:3;}
+svg:has(#node-bonfim:hover) #edge-100008 polygon,svg:has(#node-bonfim:hover) #edge-100008 ellipse,svg:has(#node-bonfim:hover) #edge-100008 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-bonfim:hover) #edge-100008 text{fill:#3b82f6;}
+svg:has(#node-gaia:hover) #edge-100009,svg:has(#node-gaia:hover) #node-quiet{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#node-gaia:hover) #edge-100009 path{stroke:#3b82f6;stroke-width:3;}
+svg:has(#node-gaia:hover) #edge-100009 polygon,svg:has(#node-gaia:hover) #edge-100009 ellipse,svg:has(#node-gaia:hover) #edge-100009 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-gaia:hover) #edge-100009 text{fill:#3b82f6;}
+svg:has(#node-see:hover) #edge-100010,svg:has(#node-see:hover) #edge-100011,svg:has(#node-see:hover) #edge-100012,svg:has(#node-see:hover) #node-trip,svg:has(#node-see:hover) #node-lello,svg:has(#node-see:hover) #node-douro{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#node-see:hover) #edge-100010 path,svg:has(#node-see:hover) #edge-100011 path,svg:has(#node-see:hover) #edge-100012 path{stroke:#3b82f6;stroke-width:3;}
+svg:has(#node-see:hover) #edge-100010 polygon,svg:has(#node-see:hover) #edge-100010 ellipse,svg:has(#node-see:hover) #edge-100010 circle,svg:has(#node-see:hover) #edge-100011 polygon,svg:has(#node-see:hover) #edge-100011 ellipse,svg:has(#node-see:hover) #edge-100011 circle,svg:has(#node-see:hover) #edge-100012 polygon,svg:has(#node-see:hover) #edge-100012 ellipse,svg:has(#node-see:hover) #edge-100012 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-see:hover) #edge-100010 text,svg:has(#node-see:hover) #edge-100011 text,svg:has(#node-see:hover) #edge-100012 text{fill:#3b82f6;}
+svg:has(#node-lello:hover) #edge-100011,svg:has(#node-lello:hover) #node-see{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#node-lello:hover) #edge-100011 path{stroke:#3b82f6;stroke-width:3;}
+svg:has(#node-lello:hover) #edge-100011 polygon,svg:has(#node-lello:hover) #edge-100011 ellipse,svg:has(#node-lello:hover) #edge-100011 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-lello:hover) #edge-100011 text{fill:#3b82f6;}
+svg:has(#node-douro:hover) #edge-100012,svg:has(#node-douro:hover) #node-see{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#node-douro:hover) #edge-100012 path{stroke:#3b82f6;stroke-width:3;}
+svg:has(#node-douro:hover) #edge-100012 polygon,svg:has(#node-douro:hover) #edge-100012 ellipse,svg:has(#node-douro:hover) #edge-100012 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-douro:hover) #edge-100012 text{fill:#3b82f6;}
+svg:has(#node-before:hover) #edge-100013,svg:has(#node-before:hover) #edge-100014,svg:has(#node-before:hover) #edge-100015,svg:has(#node-before:hover) #node-trip,svg:has(#node-before:hover) #node-cat,svg:has(#node-before:hover) #node-passports{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#node-before:hover) #edge-100013 path,svg:has(#node-before:hover) #edge-100014 path,svg:has(#node-before:hover) #edge-100015 path{stroke:#3b82f6;stroke-width:3;}
+svg:has(#node-before:hover) #edge-100013 polygon,svg:has(#node-before:hover) #edge-100013 ellipse,svg:has(#node-before:hover) #edge-100013 circle,svg:has(#node-before:hover) #edge-100014 polygon,svg:has(#node-before:hover) #edge-100014 ellipse,svg:has(#node-before:hover) #edge-100014 circle,svg:has(#node-before:hover) #edge-100015 polygon,svg:has(#node-before:hover) #edge-100015 ellipse,svg:has(#node-before:hover) #edge-100015 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-before:hover) #edge-100013 text,svg:has(#node-before:hover) #edge-100014 text,svg:has(#node-before:hover) #edge-100015 text{fill:#3b82f6;}
+svg:has(#node-cat:hover) #edge-100014,svg:has(#node-cat:hover) #node-before{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#node-cat:hover) #edge-100014 path{stroke:#3b82f6;stroke-width:3;}
+svg:has(#node-cat:hover) #edge-100014 polygon,svg:has(#node-cat:hover) #edge-100014 ellipse,svg:has(#node-cat:hover) #edge-100014 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-cat:hover) #edge-100014 text{fill:#3b82f6;}
+svg:has(#node-passports:hover) #edge-100015,svg:has(#node-passports:hover) #node-before{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#node-passports:hover) #edge-100015 path{stroke:#3b82f6;stroke-width:3;}
+svg:has(#node-passports:hover) #edge-100015 polygon,svg:has(#node-passports:hover) #edge-100015 ellipse,svg:has(#node-passports:hover) #edge-100015 circle{fill:#3b82f6;stroke:#3b82f6;}
+svg:has(#node-passports:hover) #edge-100015 text{fill:#3b82f6;}
+svg:has(#edge-100002:hover) #node-trip,svg:has(#edge-100002:hover) #node-go{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#edge-100005:hover) #node-trip,svg:has(#edge-100005:hover) #node-stay{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#edge-100010:hover) #node-trip,svg:has(#edge-100010:hover) #node-see{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#edge-100013:hover) #node-trip,svg:has(#edge-100013:hover) #node-before{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#edge-100003:hover) #node-go,svg:has(#edge-100003:hover) #node-train{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#edge-100004:hover) #node-go,svg:has(#edge-100004:hover) #node-flight{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#edge-100006:hover) #node-stay,svg:has(#edge-100006:hover) #node-foz{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#edge-100007:hover) #node-stay,svg:has(#edge-100007:hover) #node-quiet{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#edge-100008:hover) #node-quiet,svg:has(#edge-100008:hover) #node-bonfim{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#edge-100009:hover) #node-quiet,svg:has(#edge-100009:hover) #node-gaia{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#edge-100011:hover) #node-see,svg:has(#edge-100011:hover) #node-lello{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#edge-100012:hover) #node-see,svg:has(#edge-100012:hover) #node-douro{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#edge-100014:hover) #node-before,svg:has(#edge-100014:hover) #node-cat{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+svg:has(#edge-100015:hover) #node-before,svg:has(#edge-100015:hover) #node-passports{opacity:1;filter:drop-shadow(0 0 8px rgba(59,130,246,0.9));}
+</style><g id="edge-100002" class="vgraph-edge"><path d="M 488.93700000000007 73.16000000000003 C 500.94200000000006 57.826666666666696, 512.947 50.160000000000025, 524.952 50.160000000000025" fill="none" stroke="#2858d0" stroke-width="3"/></g><g id="edge-100005" class="vgraph-edge"><path d="M 488.93700000000007 73.16000000000003 C 500.94200000000006 87.82666666666667, 512.947 95.16, 524.952 95.16" fill="none" stroke="#209858" stroke-width="3"/></g><g id="edge-100010" class="vgraph-edge"><path d="M 330.42300000000006 73.16000000000003 C 318.4561666666667 57.826666666666696, 306.4893333333333 50.160000000000025, 294.5225 50.160000000000025" fill="none" stroke="#7038d0" stroke-width="3"/></g><g id="edge-100013" class="vgraph-edge"><path d="M 330.42300000000006 73.16000000000003 C 318.4561666666667 87.82666666666667, 306.4893333333333 95.16, 294.5225 95.16" fill="none" stroke="#c87820" stroke-width="3"/></g><g id="edge-100003" class="vgraph-edge"><path d="M 631.528 50.160000000000025 C 644.9398333333334 30.99333333333336, 658.3516666666667 21.410000000000025, 671.7635 21.410000000000025" fill="none" stroke="#2858d0" stroke-width="1.5"/></g><g id="edge-100004" class="vgraph-edge"><path d="M 631.528 50.160000000000025 C 644.9398333333334 57.660000000000025, 658.3516666666667 61.410000000000025, 671.7635 61.410000000000025" fill="none" stroke="#2858d0" stroke-width="1.5"/></g><g id="edge-100006" class="vgraph-edge"><path d="M 635.688 95.16 C 647.7131666666667 100.66, 659.7383333333333 103.41, 671.7635 103.41" fill="none" stroke="#209858" stroke-width="1.5"/></g><g id="edge-100007" class="vgraph-edge"><path d="M 635.688 95.16 C 647.7131666666667 127.3266666666667, 659.7383333333333 143.41000000000005, 671.7635 143.41000000000005" fill="none" stroke="#209858" stroke-width="1.5"/></g><g id="edge-100008" class="vgraph-edge"><path d="M 781.9805 143.41000000000005 C 801.3620000000001 130.07666666666668, 820.7435 123.41, 840.125 123.41" fill="none" stroke="#209858" stroke-width="1.5"/></g><g id="edge-100009" class="vgraph-edge"><path d="M 781.9805 143.41000000000005 C 801.3620000000001 156.7433333333334, 820.7435 163.41000000000005, 840.125 163.41000000000005" fill="none" stroke="#209858" stroke-width="1.5"/></g><g id="edge-100011" class="vgraph-edge"><path d="M 196.1755 50.160000000000025 C 176.58416666666668 30.99333333333336, 156.99283333333332 21.410000000000025, 137.4015 21.410000000000025" fill="none" stroke="#7038d0" stroke-width="1.5"/></g><g id="edge-100012" class="vgraph-edge"><path d="M 196.1755 50.160000000000025 C 176.58416666666668 57.660000000000025, 156.99283333333332 61.410000000000025, 137.4015 61.410000000000025" fill="none" stroke="#7038d0" stroke-width="1.5"/></g><g id="edge-100014" class="vgraph-edge"><path d="M 173.47749999999996 95.16 C 161.45216666666664 100.66, 149.42683333333332 103.41, 137.4015 103.41" fill="none" stroke="#c87820" stroke-width="1.5"/></g><g id="edge-100015" class="vgraph-edge"><path d="M 173.47749999999996 95.16 C 161.45216666666664 127.3266666666667, 149.42683333333332 143.41000000000005, 137.4015 143.41000000000005" fill="none" stroke="#c87820" stroke-width="1.5"/></g><g id="node-trip" class="vgraph-node"><g transform="translate(330.42300000000006,57.160000000000025)"><rect x="0" y="0" width="158.514" height="32" rx="9" fill="#2a357f"/><text x="79.257" y="22.3" text-anchor="middle" fill="#f7f8ff" font-size="18" font-family="'DM Sans', Helvetica, sans-serif" font-weight="600">A week in Porto</text></g></g><g id="node-go" class="vgraph-node"><g transform="translate(524.952,36.660000000000025)"><rect x="0" y="0" width="106.576" height="27" rx="9" fill="#e8f0ff"/><text x="53.288" y="18.05" text-anchor="middle" fill="#0a2878" font-size="13" font-family="'DM Sans', Helvetica, sans-serif" font-weight="500">Getting there</text></g></g><g id="node-train" class="vgraph-node"><g transform="translate(671.7635,0.16000000000002323)"><rect x="0" y="20.5" width="132.473" height="1.5" fill="#2858d0"/><text x="66.2365" y="15.05" text-anchor="middle" fill="#0a2878" font-size="13" font-family="'DM Sans', Helvetica, sans-serif">Night train to Lisbon</text></g></g><g id="node-flight" class="vgraph-node"><g transform="translate(671.7635,40.160000000000025)"><rect x="0" y="20.5" width="80.512" height="1.5" fill="#2858d0"/><text x="40.256" y="15.05" text-anchor="middle" fill="#0a2878" font-size="13" font-family="'DM Sans', Helvetica, sans-serif">Direct flight</text></g></g><g id="node-stay" class="vgraph-node"><g transform="translate(524.952,81.66)"><rect x="0" y="0" width="110.736" height="27" rx="9" fill="#ebfdf2"/><text x="55.368" y="18.05" text-anchor="middle" fill="#0a5028" font-size="13" font-family="'DM Sans', Helvetica, sans-serif" font-weight="500">Where to stay</text></g></g><g id="node-foz" class="vgraph-node"><g transform="translate(671.7635,82.16)"><rect x="0" y="20.5" width="111.023" height="1.5" fill="#209858"/><text x="55.5115" y="15.05" text-anchor="middle" fill="#0a5028" font-size="13" font-family="'DM Sans', Helvetica, sans-serif">Foz, near the sea</text></g></g><g id="node-quiet" class="vgraph-node"><g transform="translate(671.7635,122.16000000000005)"><rect x="0" y="20.5" width="110.217" height="1.5" fill="#209858"/><text x="55.1085" y="15.05" text-anchor="middle" fill="#0a5028" font-size="13" font-family="'DM Sans', Helvetica, sans-serif">Quiet and cheap</text></g></g><g id="node-bonfim" class="vgraph-node"><g transform="translate(840.125,102.16)"><rect x="0" y="20.5" width="52.133" height="1.5" fill="#209858"/><text x="26.0665" y="15.05" text-anchor="middle" fill="#0a5028" font-size="13" font-family="'DM Sans', Helvetica, sans-serif">Bonfim</text></g></g><g id="node-gaia" class="vgraph-node"><g transform="translate(840.125,142.16000000000005)"><rect x="0" y="20.5" width="115.43" height="1.5" fill="#209858"/><text x="57.715" y="15.05" text-anchor="middle" fill="#0a5028" font-size="13" font-family="'DM Sans', Helvetica, sans-serif">Vila Nova de Gaia</text></g></g><g id="node-see" class="vgraph-node"><g transform="translate(196.1755,36.660000000000025)"><rect x="0" y="0" width="98.347" height="27" rx="9" fill="#f0ebff"/><text x="49.1735" y="18.05" text-anchor="middle" fill="#3a1878" font-size="13" font-family="'DM Sans', Helvetica, sans-serif" font-weight="500">What to see</text></g></g><g id="node-lello" class="vgraph-node"><g transform="translate(52.49549999999999,0.16000000000002323)"><rect x="0" y="20.5" width="84.906" height="1.5" fill="#7038d0"/><text x="42.453" y="15.05" text-anchor="middle" fill="#3a1878" font-size="13" font-family="'DM Sans', Helvetica, sans-serif">Livraria Lello</text></g></g><g id="node-douro" class="vgraph-node"><g transform="translate(2.6924999999999955,40.160000000000025)"><rect x="0" y="20.5" width="134.709" height="1.5" fill="#7038d0"/><text x="67.3545" y="15.05" text-anchor="middle" fill="#3a1878" font-size="13" font-family="'DM Sans', Helvetica, sans-serif">Douro valley by boat</text></g></g><g id="node-before" class="vgraph-node"><g transform="translate(173.4775,81.66)"><rect x="0" y="0" width="121.045" height="27" rx="9" fill="#fff4e5"/><text x="60.5225" y="18.05" text-anchor="middle" fill="#6a3c08" font-size="13" font-family="'DM Sans', Helvetica, sans-serif" font-weight="500">Before we leave</text></g></g><g id="node-cat" class="vgraph-node"><g transform="translate(15.627499999999998,82.16)"><rect x="0" y="20.5" width="121.774" height="1.5" fill="#c87820"/><text x="60.887" y="15.05" text-anchor="middle" fill="#6a3c08" font-size="13" font-family="'DM Sans', Helvetica, sans-serif">Book the cat sitter</text></g></g><g id="node-passports" class="vgraph-node"><g transform="translate(0.11849999999998317,122.16000000000005)"><rect x="0" y="20.5" width="137.28300000000002" height="1.5" fill="#c87820"/><text x="68.64150000000001" y="15.05" text-anchor="middle" fill="#6a3c08" font-size="13" font-family="'DM Sans', Helvetica, sans-serif">Renew the passports</text></g></g><text x="477.72" y="197.62" text-anchor="middle" fill="#505048" font-size="14" font-family="'DM Sans', Helvetica, sans-serif">A Week in Porto</text><use href="#vithanco-watermark" x="3.0768000000000004" y="171.29797424130274" width="30.768" height="30.745225758697263"/></svg>

@@ -9,13 +9,13 @@
         <title>The Arithmetic Notation | Vithanco</title>
         <meta name="twitter:title" content="The Arithmetic Notation | Vithanco"/>
         <meta property="og:title" content="The Arithmetic Notation | Vithanco"/>
-        <meta name="description" content="Draw a simple equation as a graph — numbers, the four operators, and an Equals node that checks the answer and turns green or red"/>
-        <meta name="twitter:description" content="Draw a simple equation as a graph — numbers, the four operators, and an Equals node that checks the answer and turns green or red"/>
-        <meta property="og:description" content="Draw a simple equation as a graph — numbers, the four operators, and an Equals node that checks the answer and turns green or red"/>
+        <meta name="description" content="Draw a simple equation as a diagram. The Equals node turns green if it is right and red if it is wrong."/>
+        <meta name="twitter:description" content="Draw a simple equation as a diagram. The Equals node turns green if it is right and red if it is wrong."/>
+        <meta property="og:description" content="Draw a simple equation as a diagram. The Equals node turns green if it is right and red if it is wrong."/>
         <meta name="twitter:card" content="summary"/>
         <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <link rel="shortcut icon" href="/images/favicon.png" type="image/png"/>
+        <link rel="shortcut icon" href="/logo.png" type="image/png"/>
         <link rel="alternate" href="/feed.rss" type="application/rss+xml" title="Subscribe to Vithanco"/>
         <meta name="twitter:image" content="https://vithanco.com/logo.png"/>
         <meta property="og:image" content="https://vithanco.com/logo.png"/>
@@ -77,32 +77,75 @@
                 <div class="breadcrumbs">                    <a href="/" class="breadcrumb-home">                        <img src="/logo.png" class="breadcrumb-icon"/>
 Home</a>
                     <span class="breadcrumb-separator"> / </span>
-                    <a href="/notations">Explore Vithanco's Rich Library of Notations</a>
+                    <a href="/notations">The Notations in Vithanco</a>
                     <span class="breadcrumb-separator"> / </span>
 The Arithmetic Notation</div>
                 <h1>The Arithmetic Notation</h1>
                 <div class="reading-time-container">
                     <span class="fa fa-clock-o"></span>
-                    <p>Estimated reading time: 6 minutes.</p></div>
+                    <p>Estimated reading time: 4 minutes.</p></div>
                 <div class="content"><h2 id="why-use-arithmetic">Why use Arithmetic?</h2>
-<p>Most Vithanco Notations help you structure an argument, a plan or a system. Arithmetic is different: it is a <strong>small, complete notation for a single equation</strong>, built for a kids' maths game. Numbers are nodes, the four operators are nodes, and an <code>=</code> node asserts that everything meeting there has the same value — and tells you whether it does.</p>
-<p>It is deliberately tiny. There is no chaining of operators, no brackets and no algebraic variables. Just numbers, one operator at a time, and equality.</p>
-<p>Use it for:</p>
+<p>Arithmetic is different from the other Notations. It is made for a maths game for kids. You draw a simple equation, and Vithanco tells you whether it is right.</p>
+<figure class="vgl-render img-std"> 
+ <img src="/vgl-generated/arithmetic-first-equation.svg" alt="2 + 5 = 7 drawn in the Arithmetic notation" onclick="openLightbox(this)" /> 
+ <figcaption>
+  2 + 5 = 7 is right, so the Equals node is green
+ </figcaption> 
+</figure> 
+<p>It is small on purpose: numbers, plus, minus, times, divided by, and equals. There are no brackets and no variables, and you can't put the result of one calculation into the next one.</p>
+<p>You can use it to:</p>
 <ul>
- <li>Building a simple equation as a diagram: two operands, one operator, one result.</li>
- <li>A puzzle where one connection is missing and a value must be chosen to complete it correctly.</li>
- <li>Asserting that two expressions are equal — for example <code>7 − 4 = 2 + 1</code> — without naming which side is "the answer".</li>
+ <li>draw a simple equation</li>
+ <li>create a puzzle, where a number or a connection is missing</li>
+ <li>show that two calculations have the same result, such as <code>7 − 4 = 2 + 1</code></li>
 </ul>
-<h2 id="how-it-works">How it Works</h2>
-<p>Arithmetic rests on one idea that is unusual if you are used to writing equations as text: <strong><code>=</code> is a node, not a symbol between two halves.</strong> It works like the AND junctor in an <a href="/notations/attack-defense-tree">Attack-Defense Tree</a> or the OR junctor in a <a href="/notations/TOC/current-reality-tree">Current Reality Tree</a> — a place where several things meet and something is asserted about all of them at once. Here the assertion is <em>these are all the same number</em>.</p>
-<p>That is what lets <code>7 − 4 = 2 + 1</code> be drawn with no answer node at all: two operators, one Equals, nothing privileged as "the result".</p>
+<p>This is the text for the equation above:</p>
+<pre><code>vgraph arithmeticFirstEquation: Arithmetic "2 + 5 = 7" {
+    node two: Number "2";
+    node five: Number "5";
+    node plusOp: Plus;
+    node eq: Equals "7";
+
+    edge two -&gt; plusOp: plus_first_operand;
+    edge five -&gt; plusOp: plus_second_operand;
+    edge plusOp -&gt; eq: plus_result;
+}
+</code></pre>
+<p>The number in the Equals node is the answer that you expect.</p>
+<h2 id="right-or-wrong">Right or Wrong</h2>
+<p>The Equals node has three colours:</p>
+<ul>
+ <li><strong>Grey</strong>: something is still missing. If you gave an answer, you see it, such as <code>= 7</code>.</li>
+ <li><strong>Green</strong>: it is right, and you see the number.</li>
+ <li><strong>Red</strong>: it is wrong. You see a <code>≠</code>, but not the right answer.</li>
+</ul>
+<p>Here are four equations, two right and two wrong. In the editor under the picture, you can change an answer and see how the colour changes:</p>
+<figure class="vgl-render img-std"> 
+ <img src="/vgl-generated/arithmetic-right-and-wrong.svg" alt="Four equations in the Arithmetic notation, two correct and two incorrect" onclick="openLightbox(this)" /> 
+ <figcaption>
+  Two equations are right and two are wrong
+ </figcaption> 
+</figure> 
+<iframe src="/vgraph/index.html?src=/notations/arithmetic/arithmetic-right-and-wrong.vgl" height="600" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph editor: Four equations in the Arithmetic notation, two correct and two incorrect" loading="lazy"></iframe>
+<p>You can use a number more than once. <code>three</code> and <code>four</code> are both used twice here.</p>
+<p>The text is written in VGL, the Vithanco Graph Language. The <a href="/developers/vgl">VGL Guide</a> explains it.</p>
+<h2 id="without-an-answer">Without an Answer</h2>
+<p>You can also connect two calculations to the same Equals node, and leave the answer empty:</p>
+<figure class="vgl-render img-std"> 
+ <img src="/vgl-generated/arithmetic-both-sides.svg" alt="7 − 4 = 2 + 1 drawn with two operators meeting at one Equals node" onclick="openLightbox(this)" /> 
+ <figcaption>
+  7 − 4 = 2 + 1, with two operators and one Equals node
+ </figcaption> 
+</figure> 
+<p>Both sides are 3, so the node is green and shows <code>= 3</code>. If they were different, the node would be red and show <code>≠</code>.</p>
+<h2 id="arithmetic-notation-description">Arithmetic Notation Description</h2>
 <figure class="vgl-render img-std"> 
  <img src="/vgl-generated/meta-Arithmetic.svg" alt="The Arithmetic Notation Structure" onclick="openLightbox(this)" /> 
  <figcaption>
   The Arithmetic Notation Structure
  </figcaption> 
 </figure> 
-<h3 id="the-building-blocks">The Building Blocks</h3>
+<p>The Node Types in detail:</p>
 <table>
  <thead>
   <tr>
@@ -137,8 +180,7 @@ The Arithmetic Notation</div>
   </tr>
  </tbody>
 </table>
-<p>The operators are drawn as coloured glyph circles (<code>+</code>, <code>−</code>, <code>×</code>, <code>:</code>) rather than boxes, because there is no prose in them to frame. For the same reason you cannot rename an operator by double-clicking it: it has no user text.</p>
-<p>Each operator has three edge types — a first operand, a second operand, and a result:</p>
+<p>Each operator has a first number, a second number and a result:</p>
 <table>
  <thead>
   <tr>
@@ -157,7 +199,7 @@ The Arithmetic Notation</div>
   </tr>
   <tr>
    <td><code>plus_result</code></td>
-   <td>The sum, asserted equal at the Equals node.</td>
+   <td>The sum.</td>
    <td>Plus</td>
    <td>Equals</td>
   </tr>
@@ -175,7 +217,7 @@ The Arithmetic Notation</div>
   </tr>
   <tr>
    <td><code>minus_result</code></td>
-   <td>The difference, asserted equal at the Equals node.</td>
+   <td>The difference.</td>
    <td>Minus</td>
    <td>Equals</td>
   </tr>
@@ -187,82 +229,36 @@ The Arithmetic Notation</div>
   </tr>
   <tr>
    <td><code>times_result</code></td>
-   <td>The product, asserted equal at the Equals node.</td>
+   <td>The product.</td>
    <td>Times</td>
    <td>Equals</td>
   </tr>
   <tr>
    <td><code>divide_first_operand</code></td>
-   <td>The dividend.</td>
+   <td>The number that is divided.</td>
    <td>Number</td>
    <td>Divide</td>
   </tr>
   <tr>
    <td><code>divide_second_operand</code></td>
-   <td>The divisor.</td>
+   <td>The number you divide by.</td>
    <td>Number</td>
    <td>Divide</td>
   </tr>
   <tr>
    <td><code>divide_result</code></td>
-   <td>The quotient, asserted equal at the Equals node.</td>
+   <td>The quotient.</td>
    <td>Divide</td>
    <td>Equals</td>
   </tr>
  </tbody>
 </table>
-<p>An operator accepts <strong>at most one</strong> first operand and one second operand, and produces <strong>at most one</strong> result. Nothing bounds what arrives at an Equals node, and nothing is required: an incomplete puzzle is the normal mid-play state, and several results meeting at one Equals is precisely what the node is for.</p>
-<h3 id="naming-the-operand-edges">Naming the Operand Edges</h3>
-<p>Everywhere else in <a href="/developers/vgl">VGL</a> you can usually leave the edge type out and let it be inferred from the node types at each end. Arithmetic is the exception on the operand side: <code>Number → Plus</code> matches <em>two</em> edge types, so VGL cannot tell a first operand from a second one.</p>
-<pre><code>edge two -&gt; plusOp;                       // ambiguous — rejected
-edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
+<p>Each operator can have only one of each. An Equals node can have as many results as you like.</p>
+<p>For the numbers, you need to write down the type of the connection. Otherwise, Vithanco doesn't know which number comes first, and <code>7 − 4</code> is not the same as <code>4 − 7</code>:</p>
+<pre><code>edge two -&gt; plusOp;                       // first or second? This is reported.
+edge two -&gt; plusOp: plus_first_operand;   // this works
 </code></pre>
-<p>Result edges are unambiguous (<code>Plus → Equals</code> has only one type), so <code>edge plusOp -&gt; eq;</code> works. Writing it out in full is still clearer.</p>
-<h2 id="a-first-equation">A First Equation</h2>
-<p>The <code>Equals</code> node carries the <strong>expected answer as its own label</strong>. Type into it to set the target.</p>
-<figure class="vgl-render img-std"> 
- <img src="/vgl-generated/arithmetic-first-equation.svg" alt="2 + 5 = 7 drawn in the Arithmetic notation" onclick="openLightbox(this)" /> 
- <figcaption>
-  2 + 5 = 7 — the operator agrees with the expected answer, so the Equals node is green
- </figcaption> 
-</figure> 
-<pre><code>vgraph arithmeticFirstEquation: Arithmetic "2 + 5 = 7" {
-    node two: Number "2";
-    node five: Number "5";
-    node plusOp: Plus;
-    node eq: Equals "7";
-
-    edge two -&gt; plusOp: plus_first_operand;
-    edge five -&gt; plusOp: plus_second_operand;
-    edge plusOp -&gt; eq: plus_result;
-}
-</code></pre>
-<p>Graphs flow <strong>left to right</strong>, so the diagram reads the way the equation does and ends on the <code>=</code>.</p>
-<h2 id="right-and-wrong">Right and Wrong</h2>
-<p>The Equals node is the feedback mechanism. It has three states:</p>
-<ul>
- <li><strong>Neutral</strong> (grey) — not enough is connected yet to judge. If it has its own expected value it shows it, as <code>= 7</code>.</li>
- <li><strong>Correct</strong> (green) — everything meeting there agrees. Shows the agreed value.</li>
- <li><strong>Incorrect</strong> (red) — they disagree. Shows <code>computed ≠ expected</code>, so the two numbers appear in a fixed, readable order rather than an arbitrary one.</li>
-</ul>
-<p>Here are all four operators, two right and two wrong:</p>
-<figure class="vgl-render img-std"> 
- <img src="/vgl-generated/arithmetic-right-and-wrong.svg" alt="Four equations in the Arithmetic notation, two correct and two incorrect" onclick="openLightbox(this)" /> 
- <figcaption>
-  Two correct equations in green, two incorrect ones in red showing computed ≠ expected
- </figcaption> 
-</figure> 
-<iframe src="/vgraph/index.html?src=/notations/arithmetic/arithmetic-right-and-wrong.vgl" height="600" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph editor: Four equations in the Arithmetic notation, two correct and two incorrect" loading="lazy"></iframe>
-<p>Note that a Number node can feed more than one operator — <code>three</code> and <code>four</code> are each used twice above.</p>
-<h2 id="equality-without-an-answer">Equality Without an Answer</h2>
-<p>Because <code>=</code> is a junctor rather than a separator, you can assert that two expressions are equal without deciding which one is the answer. Give the Equals node no label at all and connect two results to it:</p>
-<figure class="vgl-render img-std"> 
- <img src="/vgl-generated/arithmetic-both-sides.svg" alt="7 − 4 = 2 + 1 drawn with two operators meeting at one Equals node" onclick="openLightbox(this)" /> 
- <figcaption>
-  7 − 4 = 2 + 1 — two operators meet at one Equals node, and neither side is 'the answer'
- </figcaption> 
-</figure> 
-<p>Both sides evaluate to 3, so the node turns green and shows <code>= 3</code>. Had they disagreed, it would have shown the two computed values either side of a <code>≠</code>.</p>
+<p>For the result, you can leave it out: <code>edge plusOp -&gt; eq;</code> is enough.</p>
 <h2 id="what-vithanco-checks">What Vithanco checks</h2>
 <ul>
  <li>A Divide never divides by zero. <a class="see-it-flagged" href="/editor/#vgl=vgraph%20sweets%3A%20Arithmetic%20%22Sharing%20sweets%22%20%7B%0A%20%20%20%20node%20sweets%3A%20Number%20%2212%22%3B%0A%20%20%20%20node%20friends%3A%20Number%20%220%22%3B%0A%20%20%20%20node%20share%3A%20Divide%3B%0A%20%20%20%20node%20each%3A%20Equals%20%224%22%3B%0A%20%20%20%20edge%20sweets%20-%3E%20share%3A%20divide_first_operand%3B%0A%20%20%20%20edge%20friends%20-%3E%20share%3A%20divide_second_operand%3B%0A%20%20%20%20edge%20share%20-%3E%20each%3A%20divide_result%3B%0A%7D" target="_blank" rel="noopener">See it flagged</a></li>
@@ -271,11 +267,8 @@ edge two -&gt; plusOp: plus_first_operand;   // explicit — fine
  <li>A Times has at most one first operand, one second operand and one result.</li>
  <li>A Divide has at most one first operand, one second operand and one result.</li>
 </ul>
-<p>An operator that is simply missing an operand is <em>not</em> flagged: that is a puzzle mid-play, not a mistake. The checks every notation runs are listed on <a href="/notations/#checks-every-notation-runs">the notations overview</a>.</p>
-<h2 id="try-it-yourself">Try it Yourself</h2>
-<p>Edit the VGL below and click "Render". Try changing an expected answer to see a green node turn red, or delete an operand edge to watch the node go neutral:</p>
-<p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p></div></article>
+<p>If a number is missing, this is not a mistake. You might just not be done with the puzzle.</p>
+<p>The checks every notation runs are listed on <a href="/notations/#checks-every-notation-runs">the notations overview</a>.</p></div></article>
             <aside class="side-content">
                 <div class="relationships-section"></div>
                 <div class="preview__article-details">
@@ -321,7 +314,6 @@ Vithanco Home </p>
                         </li>
                     </ul>
                     <p>
-                        <a href="https://newsletter.vithanco.com">Newsletter</a> · 
-                        <a href="/tools/tigrinya-keyboard/">Tigrinya keyboard</a>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a>
                     </p></nav></div></footer></body>
 </html>

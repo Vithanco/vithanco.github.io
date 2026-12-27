@@ -44,7 +44,7 @@ export type Exports = {
      *
      * Restored: this export existed as `renderGraphWithQuality` until 99c8d5c,
      * where the Graphviz-decoupling refactor reused its body for a layout
-     * variant and dropped the quality half — leaving `App.renderGraphJSON`
+     * variant and dropped the quality half — leaving `App.renderGraphWrappedInJSON`
      * ("the shape JavaScript callers read") with no JavaScript caller.
      * `renderGraph` discards the report the editor already displays.
      *
@@ -65,6 +65,14 @@ export type Exports = {
      * needs first.
      */
     describeNotation(notation: string): string;
+    /**
+     * `{"text": …, "pictures": [{name, svg}]}` for the report called `name`
+     * (`review`, `findings`, `overview`, `details`), or `{"error": …}`. `nodeTypes`
+     * (`"Pro, Con"`) are for the last two and `reach` (`"upstream all"`) for the
+     * last. The pictures are named after `pictures`: `"plan"` gives `plan-1.svg`.
+     * `""` leaves any of the three out; without pictures nothing is laid out.
+     */
+    report(name: string, graph: string, nodeTypes: string, reach: string, pictures: string): string;
     engineVersion(): string;
     debugGraph(graph: string): string;
     /**

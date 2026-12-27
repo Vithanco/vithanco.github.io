@@ -1258,6 +1258,22 @@ export async function createInstantiator(options, swift) {
                     tmpRetString = undefined;
                     return ret;
                 },
+                report: function bjs_report(name, graph, nodeTypes, reach, pictures) {
+                    const nameBytes = textEncoder.encode(name);
+                    const nameId = swift.memory.retain(nameBytes);
+                    const graphBytes = textEncoder.encode(graph);
+                    const graphId = swift.memory.retain(graphBytes);
+                    const nodeTypesBytes = textEncoder.encode(nodeTypes);
+                    const nodeTypesId = swift.memory.retain(nodeTypesBytes);
+                    const reachBytes = textEncoder.encode(reach);
+                    const reachId = swift.memory.retain(reachBytes);
+                    const picturesBytes = textEncoder.encode(pictures);
+                    const picturesId = swift.memory.retain(picturesBytes);
+                    instance.exports.bjs_report(nameId, nameBytes.length, graphId, graphBytes.length, nodeTypesId, nodeTypesBytes.length, reachId, reachBytes.length, picturesId, picturesBytes.length);
+                    const ret = tmpRetString;
+                    tmpRetString = undefined;
+                    return ret;
+                },
                 engineVersion: function bjs_engineVersion() {
                     instance.exports.bjs_engineVersion();
                     const ret = tmpRetString;

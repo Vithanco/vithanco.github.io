@@ -15,7 +15,7 @@
         <meta name="twitter:card" content="summary"/>
         <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <link rel="shortcut icon" href="/images/favicon.png" type="image/png"/>
+        <link rel="shortcut icon" href="/logo.png" type="image/png"/>
         <link rel="alternate" href="/feed.rss" type="application/rss+xml" title="Subscribe to Vithanco"/>
         <meta name="twitter:image" content="https://vithanco.com/logo.png"/>
         <meta property="og:image" content="https://vithanco.com/logo.png"/>
@@ -77,7 +77,7 @@
                 <div class="breadcrumbs">                    <a href="/" class="breadcrumb-home">                        <img src="/logo.png" class="breadcrumb-icon"/>
 Home</a>
                     <span class="breadcrumb-separator"> / </span>
-                    <a href="/notations">Explore Vithanco's Rich Library of Notations</a>
+                    <a href="/notations">The Notations in Vithanco</a>
                     <span class="breadcrumb-separator"> / </span>
 The Benefit Breakdown Structure (BBS) Notation</div>
                 <h1>The Benefit Breakdown Structure (BBS) Notation</h1>
@@ -179,17 +179,16 @@ The Benefit Breakdown Structure (BBS) Notation</div>
   </tr>
  </tbody>
 </table>
-<p>BBS uses <a href="/tools/Help/Expert_Concepts/diagram-logic/index.html">Necessary Condition Logic</a>: a node needs everything that points to it.</p>
+<p>BBS uses <a href="/methods/diagram-logic">Necessary Condition Logic</a>: a node needs everything that points to it.</p>
 <h2 id="what-vithanco-checks">What Vithanco checks</h2>
 <ul>
  <li>Two nodes are joined at most once in each direction. <a class="see-it-flagged" href="/editor/#vgl=vgraph%20support%3A%20BBS%20%22Support%22%20%7B%0A%20%20%20%20node%20goal%3A%20InvestmentObjective%20%22Answer%20every%20customer%20within%20a%20day%22%3B%0A%20%20%20%20node%20faster%3A%20Benefit%20%22Faster%20replies%22%3B%0A%20%20%20%20edge%20faster%20-%3E%20goal%3A%20requires_benefit%3B%0A%20%20%20%20edge%20faster%20-%3E%20goal%3A%20requires_benefit%3B%0A%7D" target="_blank" rel="noopener">See it flagged</a></li>
 </ul>
 <p>The checks every notation runs are listed on <a href="/notations/#checks-every-notation-runs">the notations overview</a>.</p>
 <h2 id="try-bbs-yourself">Try BBS Yourself</h2>
-<p>Create and visualize your own Benefit Breakdown Structure diagram right here in your browser. Edit the VGL (Vithanco Graph Language) text on the left and click "Render" to see your diagram:</p>
+<p>Change the text on the left and click "Render" to see the new diagram:</p>
 <iframe src="/vgraph/index.html?src=/notations/Change/benefit-breakdown-structure/customer-satisfaction.vgl" height="750" style="display:block;box-sizing:border-box;position:relative;z-index:1;width:calc(min(100vw, 1300px) - 4rem);max-width:none;margin:20px 0;border:1px solid #e0e0e0;border-radius:8px;" title="VGraph Interactive BBS Editor"></iframe>
-<p><strong>Tip:</strong> Use Ctrl+Enter (or Cmd+Enter on Mac) to quickly render your graph while editing.</p>
-<p>Want to learn more about the VGL syntax? Check out the complete <strong><a href="/developers/vgl">VGL Guide</a></strong> for detailed documentation on creating graphs in text format, including syntax reference and examples for all supported notations.</p>
+<p>The text is written in VGL, the Vithanco Graph Language. The <a href="/developers/vgl">VGL Guide</a> explains it.</p>
 <h2 id="further-information">Further Information</h2>
 <ul>
  <li>You can read more about benefit realisation in this <a href="https://www.researchgate.net/publication/42795451_Managing_the_realization_of_business_benefits_from_IT_investments">article</a>.</li>
@@ -251,7 +250,6 @@ Vithanco Home </p>
                         </li>
                     </ul>
                     <p>
-                        <a href="https://newsletter.vithanco.com">Newsletter</a> · 
-                        <a href="/tools/tigrinya-keyboard/">Tigrinya keyboard</a>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a>
                     </p></nav></div></footer></body>
 </html>

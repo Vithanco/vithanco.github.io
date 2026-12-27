@@ -1,6 +1,5 @@
 vgraph agileTransition: TRT "Agile Transformation Implementation" {
     // Given conditions (the context we're working within)
-    node g1: Given "Company has 5 development teams";
     node g2: Given "Current waterfall process causes delays";
 
     // Changeable causes (actions we will take)

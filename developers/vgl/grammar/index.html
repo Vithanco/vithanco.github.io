@@ -15,7 +15,7 @@
         <meta name="twitter:card" content="summary"/>
         <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <link rel="shortcut icon" href="/images/favicon.png" type="image/png"/>
+        <link rel="shortcut icon" href="/logo.png" type="image/png"/>
         <link rel="alternate" href="/feed.rss" type="application/rss+xml" title="Subscribe to Vithanco"/>
         <meta name="twitter:image" content="https://vithanco.com/logo.png"/>
         <meta property="og:image" content="https://vithanco.com/logo.png"/>
@@ -91,14 +91,17 @@ VGL Guide — Grammar</div>
 view         ::= "vview" identifier label? attributes? "{" (view_rule | view_statement)* "}"
 
 view_rule    ::= ("include" | "exclude") selector ";"?
-               | "expand" number ";"?
+               | "expand" distance ";"?
 
 selector     ::= ("*" | ("node" | "group") ("type" ":")? identifier ("," identifier)*) reach?
 
-reach        ::= "+" number | "downstream" number | "upstream" number
+reach        ::= "+" distance | "downstream" distance | "upstream" distance
+
+distance     ::= number | "all"
 
 view_statement ::= "folded"? ("node" | "group") ("type" ":")? identifier ("," identifier)*
                    attributes? ";"?
+                 | "edge" identifier "-&gt;" identifier attributes? ";"?
 
 document     ::= "vgraph" identifier ":" notation ("," extension)* label? "{" statement* "}"
 
@@ -123,7 +126,7 @@ type_attributes ::= "[" ((attribute | detailed_by) (";" | ",")?)* "]"
 
 detailed_by  ::= "detailedBy" ":" "(" identifier ("," identifier)* ")"
 
-layout_dir   ::= "topToBottom" | "leftToRight" | "bottomToTop" | "rightToLeft"
+layout_dir   ::= "topToBottom" | "leftToRight" | "bottomToTop" | "rightToLeft" | "bothSides" | "radial"
 
 extension    ::= identifier            // available: Annotation
 
@@ -136,7 +139,12 @@ node         ::= "node" identifier ":" identifier label? attributes? ";"?
 
 edge         ::= "edge" identifier "-&gt;" identifier (":" identifier)? label? attributes? ";"?
 
-attribute    ::= identifier ":" value ";"?
+attribute    ::= identifier ":" (value | list) ";"?
+
+list         ::= "(" (list_entry ("," list_entry)* ","?)? ")"
+                 // only where the attribute holds one, see Reservations
+
+list_entry   ::= (identifier | quoted_string | "(" list_entry ")")+
 
 attributes   ::= "[" (attribute (";" | ",")?)* "]"
 
@@ -209,7 +217,6 @@ Vithanco Home </p>
                         </li>
                     </ul>
                     <p>
-                        <a href="https://newsletter.vithanco.com">Newsletter</a> · 
-                        <a href="/tools/tigrinya-keyboard/">Tigrinya keyboard</a>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a>
                     </p></nav></div></footer></body>
 </html>

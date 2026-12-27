@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta property="og:site_name" content="Vithanco"/>
+        <link rel="canonical" href="https://vithanco.com/developers/vgl/notation-reference/mind-map"/>
+        <meta name="twitter:url" content="https://vithanco.com/developers/vgl/notation-reference/mind-map"/>
+        <meta property="og:url" content="https://vithanco.com/developers/vgl/notation-reference/mind-map"/>
+        <title>VGL Guide — Mind Map | Vithanco</title>
+        <meta name="twitter:title" content="VGL Guide — Mind Map | Vithanco"/>
+        <meta property="og:title" content="VGL Guide — Mind Map | Vithanco"/>
+        <meta name="description" content="Thoughts around one topic, as a tree that branches as far as you like. A line"/>
+        <meta name="twitter:description" content="Thoughts around one topic, as a tree that branches as far as you like. A line"/>
+        <meta property="og:description" content="Thoughts around one topic, as a tree that branches as far as you like. A line"/>
+        <meta name="twitter:card" content="summary"/>
+        <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link rel="shortcut icon" href="/logo.png" type="image/png"/>
+        <link rel="alternate" href="/feed.rss" type="application/rss+xml" title="Subscribe to Vithanco"/>
+        <meta name="twitter:image" content="https://vithanco.com/logo.png"/>
+        <meta property="og:image" content="https://vithanco.com/logo.png"/>
+        <style>    #lightbox {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0,0,0,0.9);
+        justify-content: center;
+        align-items: center;
+    }
+    #lightbox img {
+        max-width: 90%;
+        max-height: 90%;
+        border-radius: 5px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }</style>
+        <script>    function openLightbox(img) {
+        var lightbox = document.getElementById('lightbox');
+        if (!lightbox) {
+            lightbox = document.createElement('div');
+            lightbox.id = 'lightbox';
+            lightbox.onclick = function() { lightbox.style.display = 'none'; };
+            document.body.appendChild(lightbox);
+        }
+        lightbox.innerHTML = '';
+        var newImg = document.createElement('img');
+        newImg.src = img.src;
+        lightbox.appendChild(newImg);
+        lightbox.style.display = 'flex';
+    }</script>
+        <script>    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('phc_5Cyj6ACFJq02Ews6GFYzP8ONYXNXoHcmY1k21kacuam',{api_host:'https://eu.posthog.com'})</script>
+    </head>
+    <body class="item-page">
+        <header>
+            <div class="header-wrapper">
+                <a href="/" class="site-name">
+                    <img src="/logo.png" height="20" width="20"/>
+                    <p>Vithanco</p></a>
+                <nav>
+                    <ul>
+                        <li>
+                            <a href="/methods">Methods</a></li>
+                        <li>
+                            <a href="/notations">Notations</a></li>
+                        <li>
+                            <a href="/tools">Use Vithanco</a></li>
+                        <li>
+                            <a href="/developers" class="selected">Developers</a></li>
+                        <li>
+                            <a href="/services">Services</a></li></ul></nav></div></header>
+        <div class="item-wrapper">
+            <article>
+                <div class="breadcrumbs">                    <a href="/" class="breadcrumb-home">                        <img src="/logo.png" class="breadcrumb-icon"/>
+Home</a>
+                    <span class="breadcrumb-separator"> / </span>
+                    <a href="/developers">Build on the Vithanco Engine</a>
+                    <span class="breadcrumb-separator"> / </span>
+VGL Guide — Mind Map</div>
+                <h1>VGL Guide — Mind Map</h1>
+                <div class="reading-time-container">
+                    <span class="fa fa-clock-o"></span>
+                    <p>Estimated reading time: 2 minutes.</p></div>
+                <div class="content"><h1 id="mind-map">Mind Map</h1>
+<p>Thoughts around one topic, as a tree that branches as far as you like. A line says only that one thought belongs to another.</p>
+<p><strong>Node types</strong></p>
+<ul>
+ <li><code>Topic</code> — what the Mind Map is about; there is exactly one</li>
+ <li><code>Node</code> — any thought. Each Node on the Topic starts a branch.</li>
+</ul>
+<p><strong>Edge types</strong></p>
+<ul>
+ <li><code>topic_to_node</code> — Topic → Node (a major idea)</li>
+ <li><code>node_to_node</code> — Node → Node (a detail of another thought)</li>
+</ul>
+<p>Every branch has a colour of its own, in the order the branches are written in; after eight they start again. A <code>backgroundColor</code> or <code>fontColor</code> on a node, or a</p>
+<p><code>color</code> or <code>penwidth</code> on an edge, replaces what the branch gives that one element.</p>
+<p>The Topic is in the middle, with the first half of its branches on the right and the rest on the left. <code>layoutDirection: radial;</code> spreads them all around it:</p>
+<pre><code class="language-vgl">vgraph porto: MindMap "A Week in Porto" {
+    node trip: Topic "A week in Porto";
+
+    // Drawn on the right
+    node go: Node "Getting there";
+    node train: Node "Night train to Lisbon";
+    node flight: Node "Direct flight";
+    node stay: Node "Where to stay";
+    node foz: Node "Foz, near the sea";
+    node quiet: Node "Quiet and cheap";
+    node bonfim: Node "Bonfim";
+    node gaia: Node "Vila Nova de Gaia";
+
+    // Drawn on the left
+    node see: Node "What to see";
+    node lello: Node "Livraria Lello";
+    node douro: Node "Douro valley by boat";
+    node before: Node "Before we leave";
+    node cat: Node "Book the cat sitter";
+    node passports: Node "Renew the passports";
+
+    edge trip -&gt; go;
+    edge go -&gt; train;
+    edge go -&gt; flight;
+    edge trip -&gt; stay;
+    edge stay -&gt; foz;
+    edge stay -&gt; quiet;
+    edge quiet -&gt; bonfim;
+    edge quiet -&gt; gaia;
+    edge trip -&gt; see;
+    edge see -&gt; lello;
+    edge see -&gt; douro;
+    edge trip -&gt; before;
+    edge before -&gt; cat;
+    edge before -&gt; passports;
+}
+</code></pre></div></article>
+            <aside class="side-content">
+                <div class="relationships-section"></div>
+                <div class="preview__article-details">
+                    <p class="tag-list-title">Tagged with:</p>
+                    <ul class="preview__article-tags">
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/vgl">VGL</a></div></li>
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/graph-language">Graph Language</a></div></li>
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/notation">Notation</a></div></li>
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/documentation">Documentation</a></div></li></ul></div>
+                <div class="newsletter" height="350" width="250">
+                    <img src="/socialmedia-icons/SubstackWordmarkSmall.svg" alt="Newsletter Wordmark" width="250"/>
+                    <p>See how you can combine your brain power with structured visual and achieve better results.</p>
+                    <a href="https://newsletter.vithanco.com">Subscribe to my newsletter</a></div>
+                <div></div></aside></div>
+        <footer>
+            <div>
+                <p class="footer-title">                    <img src="/logo.png" width="16px" class="content_logo"/>
+Vithanco Home </p>
+                <nav>
+                    <p>Dr. Ing. Klaus Kneupner, MBA</p>
+                    <ul>
+                        <li>
+                            <a href="https://linkedIn.com/in/Kneupner">
+                                <img src="/socialmedia-icons/linkedin.svg" alt="LinkedIn"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://bsky.app/profile/vithanco.bsky.social">
+                                <img src="/socialmedia-icons/bluesky.svg" alt="Bluesky"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://mastodon.social/@vithanco">
+                                <img src="/socialmedia-icons/mastodon.svg" alt="Mastodon"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/feed.rss">
+                                <img src="/socialmedia-icons/rss.svg" alt="RSS"/>
+                            </a>
+                        </li>
+                    </ul>
+                    <p>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a>
+                    </p></nav></div></footer></body>
+</html>

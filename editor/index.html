@@ -6,16 +6,16 @@
         <link rel="canonical" href="https://vithanco.com/editor"/>
         <meta name="twitter:url" content="https://vithanco.com/editor"/>
         <meta property="og:url" content="https://vithanco.com/editor"/>
-        <title>The VGraph Editor — draw diagrams by writing them | Vithanco</title>
-        <meta name="twitter:title" content="The VGraph Editor — draw diagrams by writing them | Vithanco"/>
-        <meta property="og:title" content="The VGraph Editor — draw diagrams by writing them | Vithanco"/>
-        <meta name="description" content="Write VGL on the left, watch the diagram render on the right. Runs entirely in your browser, nothing is uploaded."/>
-        <meta name="twitter:description" content="Write VGL on the left, watch the diagram render on the right. Runs entirely in your browser, nothing is uploaded."/>
-        <meta property="og:description" content="Write VGL on the left, watch the diagram render on the right. Runs entirely in your browser, nothing is uploaded."/>
+        <title>The VGraph Editor: Draw Diagrams by Writing Them | Vithanco</title>
+        <meta name="twitter:title" content="The VGraph Editor: Draw Diagrams by Writing Them | Vithanco"/>
+        <meta property="og:title" content="The VGraph Editor: Draw Diagrams by Writing Them | Vithanco"/>
+        <meta name="description" content="Write a few lines on the left and see the diagram on the right. It runs in your browser, and nothing is uploaded."/>
+        <meta name="twitter:description" content="Write a few lines on the left and see the diagram on the right. It runs in your browser, and nothing is uploaded."/>
+        <meta property="og:description" content="Write a few lines on the left and see the diagram on the right. It runs in your browser, and nothing is uploaded."/>
         <meta name="twitter:card" content="summary"/>
         <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <link rel="shortcut icon" href="/images/favicon.png" type="image/png"/>
+        <link rel="shortcut icon" href="/logo.png" type="image/png"/>
         <link rel="alternate" href="/feed.rss" type="application/rss+xml" title="Subscribe to Vithanco"/>
         <meta name="twitter:image" content="https://vithanco.com/logo.png"/>
         <meta property="og:image" content="https://vithanco.com/logo.png"/>
@@ -74,7 +74,7 @@
                             <a href="/services">Services</a></li></ul></nav></div></header>
         <div class="section-wrapper">
             <article>
-                <h1>The VGraph Editor — draw diagrams by writing them</h1>
+                <h1>The VGraph Editor: Draw Diagrams by Writing Them</h1>
                 <div class="content"><iframe id="vgraph-editor-frame" src="/vgraph/index.html" title="VGraph editor" style="display:block;box-sizing:border-box;width:100%;height:calc(100vh - 280px);min-height:620px;margin:0 0 28px;border:1px solid #e0e0e0;border-radius:8px;"></iframe>
 <script>
   // The editor reads `?vgl=` and `?src=` for itself, but it lives inside the
@@ -90,26 +90,30 @@
   })();
 </script>
 <h2 id="what-this-is">What this is</h2>
-<p>A diagram editor that takes text. You describe nodes, edges and groups in <strong><a href="/developers/vgl/">VGL</a></strong>, and the diagram lays itself out — no dragging boxes into place, no arrows to straighten. Each notation carries its own rules, so the editor will not let you draw something the notation forbids.</p>
-<p>It runs entirely in your browser. Nothing you type is uploaded, and there is no account to make. <strong>Save VGL</strong> gives you the source; <strong>Save SVG</strong> gives you a picture that is also a document — it carries its own VGL inside, so opening it here brings the diagram back, editable.</p>
-<h2 id="start-from-an-example">Start from an example</h2>
-<p>Each of these opens a diagram that lives on this site — edit it, and save your version; the original stays where it is.</p>
+<p>This is a diagram editor for people who like to write. You write down the nodes and how they are connected in <a href="/developers/vgl/">VGL</a>, and Vithanco does the layout. You don't need to move boxes or straighten arrows. You can also draw in the diagram, and the editor writes the VGL for you.</p>
+<p>Each notation has its own rules, and the editor tells you if your diagram breaks one of them.</p>
+<p>Everything runs in your browser. You don't need an account, and nothing that you type is uploaded. When you are done, save your work:</p>
 <ul>
- <li><a href="/editor/?src=/index/tired.vgl">Why am I always tired?</a> — a causal loop, small enough to read in one go</li>
- <li><a href="/editor/?src=/notations/concept-maps/learning-cm.vgl">How learning works</a> — a <a href="/notations/concept-maps/">concept map</a></li>
- <li><a href="/editor/?src=/notations/TOC/goal-tree/company-strategy.vgl">Increase profitability</a> — a <a href="/notations/TOC/goal-tree/">goal tree</a></li>
- <li><a href="/editor/?src=/notations/TOC/current-reality-tree/analysis.vgl">Sales decline</a> — a <a href="/notations/TOC/current-reality-tree/">current reality tree</a></li>
- <li><a href="/editor/?src=/notations/c4-model/banking.vgl">Internet banking</a> — a <a href="/notations/c4-model/">C4 model</a></li>
- <li><a href="/editor/?src=/notations/attack-defense-tree/adtree-data-confidentiality.vgl">Data confidentiality</a> — an <a href="/notations/attack-defense-tree/">attack-defense tree</a></li>
- <li><a href="/editor/?src=/notations/timeline/napoleonic-wars.vgl">The Napoleonic wars</a> — a <a href="/notations/timeline/">timeline</a>, on a notation defined inside the file itself</li>
+ <li><strong>Save VGL</strong> gives you the text.</li>
+ <li><strong>Save SVG</strong> gives you the picture. The text is inside, so you can open the picture here again and continue.</li>
 </ul>
-<p>Every diagram on this site is written in VGL, so the <strong><a href="/developers/vgl/notation-reference/">notation reference</a></strong> doubles as a gallery: each page shows what its notation is for, and what it refuses to draw.</p>
-<h2 id="where-to-go-next">Where to go next</h2>
+<h2 id="start-from-an-example">Start from an example</h2>
+<p>Pick one and change it as you like. You only change your own copy.</p>
 <ul>
- <li><strong><a href="/developers/vgl/concepts/">Concepts</a></strong> — nodes, edges, groups, attributes</li>
- <li><strong><a href="/developers/vgl/grammar/">Grammar</a></strong> — the formal syntax</li>
- <li><strong><a href="/developers/vgl/notation-reference/">Notation reference</a></strong> — every built-in notation, with runnable examples</li>
- <li><strong><a href="/developers/vgl/user-defined-notations-vnotation/">User-defined notations</a></strong> — when none of them fit</li>
+ <li><a href="/editor/?src=/index/tired.vgl">Why am I always tired?</a>, a small <a href="/notations/causal-loop-diagram/">causal loop diagram</a></li>
+ <li><a href="/editor/?src=/notations/concept-maps/learning-cm.vgl">How learning works</a>, a <a href="/notations/concept-maps/">concept map</a></li>
+ <li><a href="/editor/?src=/notations/TOC/goal-tree/company-strategy.vgl">Increase profitability</a>, a <a href="/notations/TOC/goal-tree/">goal tree</a></li>
+ <li><a href="/editor/?src=/notations/TOC/current-reality-tree/analysis.vgl">Sales decline</a>, a <a href="/notations/TOC/current-reality-tree/">current reality tree</a></li>
+ <li><a href="/editor/?src=/notations/c4-model/banking.vgl">Internet banking</a>, a <a href="/notations/c4-model/">C4 model</a></li>
+ <li><a href="/editor/?src=/notations/attack-defense-tree/adtree-data-confidentiality.vgl">Data confidentiality</a>, an <a href="/notations/attack-defense-tree/">attack-defense tree</a></li>
+ <li><a href="/editor/?src=/notations/timeline/napoleonic-wars.vgl">The Napoleonic wars</a>, a <a href="/notations/timeline/">timeline</a> with its own event types</li>
+</ul>
+<h2 id="learn-vgl">Learn VGL</h2>
+<ul>
+ <li><a href="/developers/vgl/concepts/">Concepts</a>: nodes, edges, groups and attributes</li>
+ <li><a href="/developers/vgl/notation-reference/">Notation reference</a>: every notation with an example</li>
+ <li><a href="/developers/vgl/user-defined-notations-vnotation/">User-defined notations</a>: create your own notation</li>
+ <li><a href="/developers/vgl/grammar/">Grammar</a>: the exact syntax</li>
 </ul></div></article>
             <aside class="side-content">
                 <div class="newsletter" height="350" width="250">
@@ -146,7 +150,6 @@ Vithanco Home </p>
                         </li>
                     </ul>
                     <p>
-                        <a href="https://newsletter.vithanco.com">Newsletter</a> · 
-                        <a href="/tools/tigrinya-keyboard/">Tigrinya keyboard</a>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a>
                     </p></nav></div></footer></body>
 </html>

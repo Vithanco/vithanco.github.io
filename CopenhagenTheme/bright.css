@@ -321,6 +321,16 @@ header {
   margin-top: 1em;
 }
 
+/* Margins add up in a flex column, so only text that follows text gets one:
+   headings, figures and tables bring their own. */
+.content > :is(p, ul, ol, pre) + :is(p, ul, ol, pre, table) {
+  margin-top: 1em;
+}
+
+.content > p + :is(ul, ol) {
+  margin-top: 0.5em;
+}
+
 .content li {
   margin-left: 1em;
   list-style: disc;
@@ -1329,6 +1339,14 @@ footer div nav ul li a {
   }
 
   p {
+    font-size: 14px;
+  }
+
+  .content :is(p, li, table) {
+    font-size: 16px;
+  }
+
+  .content :not(pre) > code {
     font-size: 14px;
   }
 }

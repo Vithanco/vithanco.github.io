@@ -15,7 +15,7 @@
         <meta name="twitter:card" content="summary"/>
         <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <link rel="shortcut icon" href="/images/favicon.png" type="image/png"/>
+        <link rel="shortcut icon" href="/logo.png" type="image/png"/>
         <link rel="alternate" href="/feed.rss" type="application/rss+xml" title="Subscribe to Vithanco"/>
         <meta name="twitter:image" content="https://vithanco.com/logo.png"/>
         <meta property="og:image" content="https://vithanco.com/logo.png"/>
@@ -83,7 +83,7 @@ VGL Guide — Concepts</div>
                 <h1>VGL Guide — Concepts</h1>
                 <div class="reading-time-container">
                     <span class="fa fa-clock-o"></span>
-                    <p>Estimated reading time: 7 minutes.</p></div>
+                    <p>Estimated reading time: 10 minutes.</p></div>
                 <div class="content"><h1 id="concepts">Concepts</h1>
 <h3 id="the-document">The document</h3>
 <p>Every VGL document declares a notation, which fixes the node and edge types available:</p>
@@ -138,10 +138,12 @@ vview containers "Containers" [layoutDirection: leftToRight] {
     node customer, web [fontsize: 16];
 }
 </code></pre>
-<p>A view sets presentation attributes on <code>node</code>/<code>group</code> ids or, spelled with a colon, on a type (<code>node type: Container</code>). It cannot type, label or add members. A value equal to what the model already gives is dropped on export, so a view follows the model rather than pinning it. A view naming something the model lacks is kept and affects nothing.</p>
+<p>A view sets presentation attributes on <code>node</code>/<code>group</code> ids or, spelled with a colon, on a type (<code>node type: Container</code>). An edge has no id, so its ends name it:</p>
+<p><code>edge web -&gt; db [weight: 3]</code> stands for every edge from <code>web</code> to <code>db</code>. A view cannot type, label or add members. A value equal to what the model already gives is dropped on export, so a view follows the model rather than pinning it. A view naming something the model lacks is kept and affects nothing.</p>
 <p>A view also chooses <em>what</em> it shows, with rules applied in order. <code>include</code> and</p>
 <p><code>exclude</code> take a selector — <code>node</code>/<code>group</code> ids, <code>node type:</code>/<code>group type:</code> names, or <code>*</code> — optionally widened by <code>+n</code> (n neighbourhoods either way),</p>
-<p><code>downstream n</code> or <code>upstream n</code>; <code>expand n</code> widens the result so far. A neighbourhood is what hovering a node lights, so a claim is never cut in half:</p>
+<p><code>downstream n</code> or <code>upstream n</code>; <code>expand n</code> widens the result so far. Writing</p>
+<p><code>all</code> for n goes as far as the edges go: <code>upstream all</code> is everything that leads to the start, however far back. A neighbourhood is what hovering a node lights, so a claim is never cut in half:</p>
 <p><code>downstream 1</code> from one input of an AND also brings its other inputs. A view whose first rule is <code>include</code> starts empty, any other starts with everything. Selectors always read the model, never what earlier rules left. Edges are never selected: one shows when both its ends do, and where a view hides the middle of a chain it draws a dotted derived edge instead (<code>derivedEdges: false</code> turns them off). A rule chooses elements and sets nothing. A rule naming a <code>node</code> or</p>
 <p><code>group</code> id the model lacks chooses nothing, and the quality report warns about it whenever that view is drawn, so a misspelt id does not go unnoticed.</p>
 <pre><code class="language-vgl">vview journey "Customer journey" {
@@ -168,7 +170,7 @@ vview containers "Containers" [layoutDirection: leftToRight] {
   </tr>
   <tr>
    <td>Edge</td>
-   <td><code>style</code> (<code>solid</code>/<code>dashed</code>/<code>dotted</code>), <code>color</code>, <code>weight</code>, <code>label</code>, <code>fontsize</code> (of the label), <code>url</code></td>
+   <td><code>style</code> (<code>solid</code>/<code>dashed</code>/<code>dotted</code>), <code>color</code>, <code>weight</code>, <code>label</code>, <code>fontsize</code> (of the label), <code>url</code>, <code>backLink</code> (<code>true</code> in a CRT, FRT or TRT: draw this link as the one that closes its loop; without it Vithanco picks one)</td>
   </tr>
   <tr>
    <td>Group</td>
@@ -176,11 +178,13 @@ vview containers "Containers" [layoutDirection: leftToRight] {
   </tr>
   <tr>
    <td>Graph</td>
-   <td><code>layoutDirection</code> (<code>topToBottom</code>/<code>leftToRight</code>/<code>bottomToTop</code>/<code>rightToLeft</code>), <code>fontColor</code>, <code>labeljust</code> (<code>l</code>/<code>r</code>/<code>c</code>), <code>loopMarkers</code> (<code>all</code>/<code>independent</code>/<code>none</code>, Causal Loop Diagrams: which loops get an R/B marker), <code>watermark</code> (<code>true</code> by default; <code>false</code> leaves the Vithanco mark off the exported image)</td>
+   <td><code>layoutDirection</code> (<code>topToBottom</code>/<code>leftToRight</code>/<code>bottomToTop</code>/<code>rightToLeft</code>/<code>bothSides</code>/<code>radial</code>), <code>fontColor</code>, <code>labeljust</code> (<code>l</code>/<code>r</code>/<code>c</code>), <code>loopMarkers</code> (<code>all</code>/<code>independent</code>/<code>none</code>, Causal Loop Diagrams: which loops get an R/B marker; <code>all</code>/<code>none</code>, CRT, FRT and TRT: whether loops are numbered and tinted), <code>watermark</code> (<code>true</code> by default; <code>false</code> leaves the Vithanco mark off the exported image)</td>
   </tr>
  </tbody>
 </table>
 <p><strong>Direction.</strong> <code>layoutDirection</code> is the same key in a document, in a view's header and in a <code>vnotation</code>.</p>
+<p>Two directions put the root in the middle, which suits trees: <code>bothSides</code> draws half of its branches to the left, <code>radial</code> spreads them all around. The root is a node of the type that nothing may lead into, such as a Mind Map's Topic. Without one, it is a node nothing leads into. If there are several, it is the one with the largest tree. With <code>bothSides</code>, lines without arrowheads or labels are drawn as even curves;</p>
+<p><code>radial</code> curves every line. Setting <code>splines</code>, as in <code>splines: "line";</code> for straight ones, turns either off.</p>
 <p><strong>Given twice.</strong> Keys are read in any case, and a saved file spells them as this guide does. An attribute given twice to one element — in one statement, or again in a group declared a second time — keeps the later value, or the one spelled as here, and a quality warning names both.</p>
 <p><strong>Colouring one node.</strong> <code>backgroundColor</code> sets a node's fill, overriding whatever its type says. <code>fontColor</code> sets the text on it; leave it out and the text is set to black or white for contrast, but only where it would otherwise stop being legible.</p>
 <pre><code class="language-vgl">node epBackend: Container "Equipment Pooling Backend" [backgroundColor: "#b6e6bd"];
@@ -189,6 +193,63 @@ node onApp: Container "ON App" [backgroundColor: "#ffe08a"; fontColor: "#5c3d00"
 <p>This is a per-node exception, not a second axis: the node keeps its type, so its shape, its stereotype line and every quality check still apply. Use it to mark what is new or changed in an otherwise ordinary diagram, and say what the colours mean somewhere the reader can see.</p>
 <p>Every colour in VGL — a node's, an edge's, a group's, a graph's <code>fontColor</code> — is a hex value or one of the 147 <strong>SVG colour keywords</strong> (<code>red</code>, <code>cornflowerblue</code>,</p>
 <p><code>whitesmoke</code>). Graphviz's larger X11 set is not accepted: <code>chartreuse3</code> is a quality warning, not a silent no-op, and the node is drawn as if it had no colour of its own. A name you write is kept as you wrote it when the document is exported; it is never derived back from a colour, since <code>grey</code> and <code>gray</code> are the same value.</p>
+<h3 id="reservations">Reservations</h3>
+<p>A CRT, FRT or TRT can keep what a review with the eight Categories of Legitimate Reservation brought up. Each category is an attribute that holds a list of hunches, and each hunch has its own state:</p>
+<pre><code class="language-vgl">edge time -&gt; progress [causeSufficiency: (
+    accepted "Too much to do",
+    open "Working on the wrong things",
+    dismissed "Too many interruptions" because "Hardly any since we moved"
+)];
+</code></pre>
+<table>
+ <thead>
+  <tr>
+   <th>On a node</th>
+   <th>On an edge</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td><code>clarity</code>, <code>entityExistence</code>, <code>additionalCause</code></td>
+   <td><code>clarity</code>, <code>causalityExistence</code>, <code>causeSufficiency</code>, <code>causeEffectReversal</code>, <code>predictedEffectExistence</code>, <code>tautology</code></td>
+  </tr>
+ </tbody>
+</table>
+<table>
+ <thead>
+  <tr>
+   <th>State</th>
+   <th>Meaning</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td><code>open</code></td>
+   <td>nobody has decided yet; <code>open</code> alone is a doubt nobody can explain yet</td>
+  </tr>
+  <tr>
+   <td><code>accepted</code></td>
+   <td>it is right, and the tree still has to be fixed; delete it once it is</td>
+  </tr>
+  <tr>
+   <td><code>answered</code></td>
+   <td>a fair doubt, but the tree is right; <code>because</code> says why</td>
+  </tr>
+  <tr>
+   <td><code>dismissed</code></td>
+   <td>not relevant; kept so that it is not raised again</td>
+  </tr>
+ </tbody>
+</table>
+<p>Causes joined by an <code>AndJunctor</code> make one statement, so its reservations go on the edge from the junctor to the result. On an edge into a junctor, or in another notation, they are a quality warning.</p>
+<p><code>reviewed</code> holds the wording a person last looked at. When it no longer says the same as the diagram, that part needs another look:</p>
+<pre><code class="language-vgl">node tired: UndesirableEffect "I am exhausted" [
+    reviewed: ("I am exhausted", from "I work long hours" and "I need rest", from "I sleep badly")
+];
+edge j -&gt; tired [reviewed: (if "I work long hours" and "I need rest", then "I am exhausted")];
+</code></pre>
+<p>A box lists its text and then every cause that leads into it, one <code>from</code> each. An AND within an OR goes in brackets: <code>if "A" or ("B" and "C")</code>. The order of causes and a full stop at the end make no difference.</p>
+<p><code>vgraph-cli report review --input tree.vgl</code> prints all of it as a Markdown report.</p>
 <h3 id="links">Links</h3>
 <p>Any node, edge or group may carry a <code>url</code> pointing at whatever the element stands for — a ticket, a repository, a wiki page:</p>
 <pre><code class="language-vgl">node q1: Question "Which datastore?" [url: "https://issues.example.com/ARCH-14"];
@@ -274,7 +335,6 @@ Vithanco Home </p>
                         </li>
                     </ul>
                     <p>
-                        <a href="https://newsletter.vithanco.com">Newsletter</a> · 
-                        <a href="/tools/tigrinya-keyboard/">Tigrinya keyboard</a>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a>
                     </p></nav></div></footer></body>
 </html>
