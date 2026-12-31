@@ -92,7 +92,7 @@ VGL Guide — C4</div>
 <p><strong>Relationships</strong> are labelled with how the elements collaborate. There is one type per level — <code>interacts_with</code> (Person → Person), <code>uses</code> (Person → Software System), <code>delivers_to</code> (Software System → Person), <code>depends_on</code> (Software System → Software System), <code>communicates_with</code> (Container → Container),</p>
 <p><code>reads_and_writes</code> (Container → Database), <code>calls</code> (Component → Component) and</p>
 <p><code>references</code> (Code Element → Code Element) — and each also holds with one end replaced by a detail at any depth, so a Person may use a Container and a Component may depend on a Software System. No pair is ambiguous, so a file never names a C4 edge type.</p>
-<p>Edges join elements, never boundaries: a detailed element's relationships start at its details, and folding it gathers them onto its card (<code>×3</code> when three meet). A label written for the system as a whole has no place to go, and neither do C4's descriptions and technologies yet.</p>
+<p>Edges join elements, never boundaries: a detailed element's relationships start at its details, and folding it gathers them onto its card (<code>×3</code> when three meet). A label written for the system as a whole has no place to go, and neither do C4's technologies yet. A <code>description</code> is listed in reports, not drawn on the card.</p>
 <p><strong>Organisations</strong> are plain groups, <code>group bank: Organisation "Big Bank" { … }</code>.</p>
 <pre><code class="language-vgl">vgraph banking: C4 "Internet Banking System" {
     node customer: Person "Personal Banking Customer";

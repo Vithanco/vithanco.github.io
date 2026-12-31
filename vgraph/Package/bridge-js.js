@@ -1182,6 +1182,39 @@ export async function createInstantiator(options, swift) {
                     const textId = swift.memory.retain(textBytes);
                     instance.exports.bjs_editorClipboardRead(textId, textBytes.length);
                 },
+                editorImageArrived: function bjs_editorImageArrived(name, bytes) {
+                    const nameBytes = textEncoder.encode(name);
+                    const nameId = swift.memory.retain(nameBytes);
+                    instance.exports.bjs_editorImageArrived(nameId, nameBytes.length, swift.memory.retain(bytes));
+                    const ret = tmpRetString;
+                    tmpRetString = undefined;
+                    return ret;
+                },
+                editorImageRecalled: function bjs_editorImageRecalled(name, bytes) {
+                    const nameBytes = textEncoder.encode(name);
+                    const nameId = swift.memory.retain(nameBytes);
+                    instance.exports.bjs_editorImageRecalled(nameId, nameBytes.length, swift.memory.retain(bytes));
+                },
+                editorImagesRecalled: function bjs_editorImagesRecalled() {
+                    instance.exports.bjs_editorImagesRecalled();
+                },
+                editorImageNotFound: function bjs_editorImageNotFound(url, node) {
+                    const urlBytes = textEncoder.encode(url);
+                    const urlId = swift.memory.retain(urlBytes);
+                    const nodeBytes = textEncoder.encode(node);
+                    const nodeId = swift.memory.retain(nodeBytes);
+                    instance.exports.bjs_editorImageNotFound(urlId, urlBytes.length, nodeId, nodeBytes.length);
+                },
+                editorImageRefused: function bjs_editorImageRefused(url, node) {
+                    const urlBytes = textEncoder.encode(url);
+                    const urlId = swift.memory.retain(urlBytes);
+                    const nodeBytes = textEncoder.encode(node);
+                    const nodeId = swift.memory.retain(nodeBytes);
+                    instance.exports.bjs_editorImageRefused(urlId, urlBytes.length, nodeId, nodeBytes.length);
+                },
+                editorImageOffline: function bjs_editorImageOffline() {
+                    instance.exports.bjs_editorImageOffline();
+                },
                 setEditorVGL: function bjs_setEditorVGL(text) {
                     const textBytes = textEncoder.encode(text);
                     const textId = swift.memory.retain(textBytes);
@@ -1193,6 +1226,12 @@ export async function createInstantiator(options, swift) {
                     const nameBytes = textEncoder.encode(name);
                     const nameId = swift.memory.retain(nameBytes);
                     const ret = instance.exports.bjs_openEditorDocument(textId, textBytes.length, nameId, nameBytes.length);
+                    return ret !== 0;
+                },
+                openEditorFile: function bjs_openEditorFile(bytes, name) {
+                    const nameBytes = textEncoder.encode(name);
+                    const nameId = swift.memory.retain(nameBytes);
+                    const ret = instance.exports.bjs_openEditorFile(swift.memory.retain(bytes), nameId, nameBytes.length);
                     return ret !== 0;
                 },
                 setEditorStatus: function bjs_setEditorStatus(text) {
@@ -1246,6 +1285,16 @@ export async function createInstantiator(options, swift) {
                     const graphBytes = textEncoder.encode(graph);
                     const graphId = swift.memory.retain(graphBytes);
                     instance.exports.bjs_listViews(graphId, graphBytes.length);
+                    const ret = tmpRetString;
+                    tmpRetString = undefined;
+                    return ret;
+                },
+                decompose: function bjs_decompose(graph, node) {
+                    const graphBytes = textEncoder.encode(graph);
+                    const graphId = swift.memory.retain(graphBytes);
+                    const nodeBytes = textEncoder.encode(node);
+                    const nodeId = swift.memory.retain(nodeBytes);
+                    instance.exports.bjs_decompose(graphId, graphBytes.length, nodeId, nodeBytes.length);
                     const ret = tmpRetString;
                     tmpRetString = undefined;
                     return ret;

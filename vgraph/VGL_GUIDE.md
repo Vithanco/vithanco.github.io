@@ -44,7 +44,8 @@ edge <from_id> -> <to_id>: <EdgeType> "<label>" [<attributes>];
 
 Both endpoints must be declared. **Omit the edge type and VGL infers it** from
 the node types, whenever that is unambiguous — which is most of the time, so
-most documents never name an edge type at all.
+most documents never name an edge type at all. Where a `vnotation` and the notation
+it extends both have a type that fits, the `vnotation`'s is meant.
 
 ```vgl
 edge q1 -> a1: answered_by "Initial solution";
@@ -87,7 +88,7 @@ folded. See [C4](#c4).
 **Detailed nodes.** When the type is a *node* type rather than a group type, the
 group is a detailed node: the node itself, with its details inside —
 `group ibs: SoftwareSystem "Internet Banking System" { … }`. It takes the node's
-attributes (`url`, `tooltip`, `backgroundColor`, …) in its body and in views; a
+attributes (`url`, `description`, `backgroundColor`, …) in its body and in views; a
 key that a node and a group share means the node's. It starts folded;
 `isFolded: false` in a view (or in its body) opens it, and the boundary it then
 draws comes from its node type. See ADR-0032.
@@ -144,7 +145,25 @@ A node type also stands for its detailed nodes: `include node type:
 SoftwareSystem` shows them with their details, and `folded node type:
 SoftwareSystem` folds them. `group type:` picks plain groups only.
 
-The model itself is the default view. Pick another by name:
+A diagram opens as the full model unless it names a view to open with:
+
+```vgl
+vgraph bank: C4 "Internet Banking" {
+    defaultView: context;
+    node customer: Person "Customer";
+    node banking: SoftwareSystem "Internet Banking";
+    node mail: SoftwareSystem "E-mail System";
+    edge customer -> banking "Views balances using";
+    edge banking -> mail "Sends e-mail using";
+}
+
+vview context "Around the customer" {
+    include node customer downstream 1;
+}
+```
+
+A code block in a note, the editor and `vgraph-cli svg` all follow it. A name
+no `vview` has is an error. To see another view, name it:
 `vgraph-cli svg --view context`.
 
 ### Attributes
@@ -154,10 +173,10 @@ group body.
 
 | Applies to | Attributes |
 |---|---|
-| Node | `backgroundColor`, `fontColor`, `fontsize`, `shape`, `url`, `alignGroup` (nodes sharing a value are placed at the same rank) |
+| Node | `position` (`"40,220"`: see **Manual layout**), `backgroundColor`, `fontColor`, `fontsize`, `shape`, `url`, `description` (more about the node than its label says: shown while the pointer rests on the node, and listed in the tables of a report), `alignGroup` (nodes sharing a value are placed at the same rank), `image` and `imageSize` (of an `Image` node: see **Extensions**) |
 | Edge | `style` (`solid`/`dashed`/`dotted`), `color`, `weight`, `label`, `fontsize` (of the label), `url`, `backLink` (`true` in a CRT, FRT or TRT: draw this link as the one that closes its loop; without it Vithanco picks one) |
 | Group | `style` (`filled`/`dashed`/`dotted`), `backgroundColor`, `label`, `url` |
-| Graph | `layoutDirection` (`topToBottom`/`leftToRight`/`bottomToTop`/`rightToLeft`/`bothSides`/`radial`), `fontColor`, `labeljust` (`l`/`r`/`c`), `loopMarkers` (`all`/`independent`/`none`, Causal Loop Diagrams: which loops get an R/B marker; `all`/`none`, CRT, FRT and TRT: whether loops are numbered and tinted), `watermark` (`true` by default; `false` leaves the Vithanco mark off the exported image) |
+| Graph | `layout` (`auto`/`manual`), `layoutDirection` (`topToBottom`/`leftToRight`/`bottomToTop`/`rightToLeft`/`bothSides`/`radial`), `fontColor`, `labeljust` (`l`/`r`/`c`), `loopMarkers` (`all`/`independent`/`none`, Causal Loop Diagrams: which loops get an R/B marker; `all`/`none`, CRT, FRT and TRT: whether loops are numbered and tinted), `defaultView` (the name of the `vview` to open with; without it, the full model), `watermark` (`true` by default; `false` leaves the Vithanco mark off the exported image) |
 
 **Direction.** `layoutDirection` is the same key in a document, in a view's
 header and in a `vnotation`.
@@ -170,6 +189,26 @@ the largest tree.
 With `bothSides`, lines without arrowheads or labels are drawn as even curves;
 `radial` curves every line. Setting `splines`, as in `splines: "line";` for
 straight ones, turns either off.
+
+**Manual layout.** Vithanco arranges a diagram anew after each edit. With
+`layout: manual;` it does not: every node stays at its `position`, which is its top
+left corner in points, counted right and down.
+
+```vgl
+vgraph offsite: IBIS "Team offsite" {
+    layout: manual;
+    node where: Question "Where should we hold the offsite?" [position: "300,0"];
+    node hut: Answer "In the hut" [position: "200,130"];
+    node city: Answer "In the city";
+    edge where -> hut;
+    edge where -> city;
+}
+```
+
+A node without a position, like `city`, goes to a free spot near the node it hangs
+on. The editor writes that spot into the document with the next change you make.
+A group has no position: its frame follows its nodes. A view cannot move a node, but
+it can say `[layout: auto]` to bring scattered nodes together.
 
 **Given twice.** Keys are read in any case, and a saved file spells them as this
 guide does. An attribute given twice to one element — in one statement, or again
@@ -243,6 +282,8 @@ AND within an OR goes in brackets: `if "A" or ("B" and "C")`. The order of cause
 and a full stop at the end make no difference.
 
 `vgraph-cli report review --input tree.vgl` prints all of it as a Markdown report.
+With `--output review.md` it also saves a picture of what is around each box and
+statement it comments on.
 
 ### Links
 
@@ -386,7 +427,7 @@ The notation-specific checks below were current when written; there may be more
 by now.
 
 **IBIS**
-- *warning* — a `Question` with no `Answer`.
+- *warning* — a `Question` with neither an `Answer` nor a `Decision`.
 - *warning* — any node with two or more incoming edges. This is a tree-shape
   check across every node type, so a Question raised by two separate `Pro` nodes
   trips it even though the map is legitimate.
@@ -457,7 +498,7 @@ comma-separated:
 vgraph myGraph: ConceptMap, Annotation "My Diagram" { ... }
 ```
 
-**Annotation** is the available extension: it adds two node types, `Annotation`
+**Annotation** adds two node types, `Annotation`
 for notes and clarifications and `Warning` for caveats, that can be connected
 *from* any node in the notation. Edge types to them are inferred, so these
 edges need no explicit type.
@@ -488,6 +529,32 @@ vgraph productMap: ConceptMap, Annotation "Product Strategy" {
 }
 ```
 
+**images** adds one node type, `Image`: a photo or drawing with its label as the
+caption. Any node can lead to an image, and nothing leads on from one.
+
+```vgl
+vgraph meeting: IBIS, images {
+    node who: Question "Who took part?"
+    node kc: Answer "KC Burgess Yakemovic"
+    node photo: Image "KCBY" [image: "photos/KCBY.jpg", imageSize: "160,160"]
+    edge who -> kc
+    edge kc -> photo
+}
+```
+
+- `image` names a file in the folder of the VGL or below it, or a web address that
+  starts with `https://`. JPEG, PNG, GIF, WebP and SVG are shown. The editor loads a
+  web address when you click its box, and warns if no image is found there.
+- To pass a diagram on together with its images, save it as SVG for looking at, or as
+  `.vglz` for editing: **Save VGL with images** in the editor, or `vgraph-cli vgl --input
+  meeting.vgl --output meeting.vglz`. A `.vglz` is a zip of the VGL and its images; the
+  editor and `vgraph-cli` open it as it is.
+- `imageSize` is the width and height it is drawn at, in points. Without it the image
+  is drawn at its own size. It is shown whole, never stretched.
+- An image that cannot be found is drawn as a dashed box with the file's name.
+- An exported SVG contains its images. Web addresses are loaded only in the editor,
+  when you click the box: `vgraph-cli` and the MCP servers leave the box.
+
 ## Notation reference
 
 One section per built-in notation: its node types, its edge types, and a
@@ -512,6 +579,8 @@ Decision-making and argumentation.
 - `Answer` — a proposed answer or solution
 - `Pro` — an argument supporting an answer
 - `Con` — an argument opposing an answer
+- `Decision` — the answer the group settled on. It links like an `Answer`, so change
+  the chosen answer's type and its pros and cons stay under it
 
 **Edge types**
 - `answered_by` — Question → Answer
@@ -519,6 +588,10 @@ Decision-making and argumentation.
 - `objects_to` — Answer → Con
 - `pro_questions_question` — Pro → Question
 - `con_questions_question` — Con → Question
+- `decided_by` — Question → Decision
+- `supports_decision` — Decision → Pro
+- `objects_to_decision` — Decision → Con
+- `decision_questions_question` — Decision → Question
 
 The example below also serves as the tour of groups, attributes and cross-group
 edges; for the smallest possible IBIS document see
@@ -621,6 +694,10 @@ vgraph customerSatisfaction: BBS "Customer Satisfaction Initiative" {
     edge enb1 -> enb2;
 }
 ```
+
+`vgraph-cli report --input plan.vgl --output plan.md` writes the diagram up for
+readers: the whole picture, a table of the benefits, then each benefit with
+everything it needs.
 
 ### Impact Mapping
 
@@ -1462,7 +1539,8 @@ names a C4 edge type.
 Edges join elements, never boundaries: a detailed element's relationships start
 at its details, and folding it gathers them onto its card (`×3` when three
 meet). A label written for the system as a whole has no place to go, and neither
-do C4's descriptions and technologies yet.
+do C4's technologies yet. A `description` is listed in reports, not drawn on the
+card.
 
 **Organisations** are plain groups, `group bank: Organisation "Big Bank" { … }`.
 
@@ -1721,7 +1799,7 @@ the host.
   the quality report, naming the node type and the icon. The rest of the diagram
   is untouched.
 
-Forty-eight icon names are built in, all drawn for VGraph; the design system's
+Fifty icon names are built in, all drawn for VGraph; the design system's
 Icons section holds the masters. A name says what the icon means, and several
 names share one drawing, so `need`, `answer` and `undesirable-effect` look alike.
 
@@ -1729,11 +1807,11 @@ names share one drawing, so `need`, `answer` and `undesirable-effect` look alike
 |---|---|
 | Whole node, with its own circle | `and`, `or` (the junctors), `conflict`, `default` (drawn when an icon style names no icon) |
 | Reality trees | `undesirable-effect`, `intermediate-effect`, `desirable-effect`, `given`, `changeable` |
-| Questions and decisions | `question`, `answer`, `pro`, `con`, `decision-point`, `choice`, `outcome`, `assumption` |
+| Questions and decisions | `question`, `answer`, `pro`, `con`, `decision`, `decision-point`, `choice`, `outcome`, `assumption` |
 | Goals and obstacles | `goal`, `objective`, `intermediate-objective`, `common-objective`, `investment-objective`, `critical-success-factor`, `necessary-condition`, `obstacle`, `need`, `want`, `solution` |
 | Change and delivery | `benefit`, `business-change`, `enabler`, `impact`, `actor`, `deliverable`, `event` |
 | Attack and defence | `attack`, `defense` |
-| General | `concept`, `variable`, `annotation`, `warning` |
+| General | `concept`, `variable`, `annotation`, `warning`, `image` |
 | Arithmetic | `plus`, `minus`, `times`, `divide`, `equals`, `not-equal` |
 | Brand | `vithanco` (the logo) |
 
@@ -1893,7 +1971,7 @@ detailed_by  ::= "detailedBy" ":" "(" identifier ("," identifier)* ")"
 
 layout_dir   ::= "topToBottom" | "leftToRight" | "bottomToTop" | "rightToLeft" | "bothSides" | "radial"
 
-extension    ::= identifier            // available: Annotation
+extension    ::= identifier            // available: Annotation, images
 
 statement    ::= group | node | edge | attribute
 

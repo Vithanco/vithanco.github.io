@@ -83,7 +83,7 @@ VGL Guide — IBIS</div>
                 <h1>VGL Guide — IBIS</h1>
                 <div class="reading-time-container">
                     <span class="fa fa-clock-o"></span>
-                    <p>Estimated reading time: 1 minutes.</p></div>
+                    <p>Estimated reading time: 2 minutes.</p></div>
                 <div class="content"><h1 id="ibis">IBIS</h1>
 <p>Decision-making and argumentation.</p>
 <p><strong>Node types</strong></p>
@@ -92,6 +92,7 @@ VGL Guide — IBIS</div>
  <li><code>Answer</code> — a proposed answer or solution</li>
  <li><code>Pro</code> — an argument supporting an answer</li>
  <li><code>Con</code> — an argument opposing an answer</li>
+ <li><code>Decision</code> — the answer the group settled on. It links like an <code>Answer</code>, so change the chosen answer's type and its pros and cons stay under it</li>
 </ul>
 <p><strong>Edge types</strong></p>
 <ul>
@@ -100,6 +101,10 @@ VGL Guide — IBIS</div>
  <li><code>objects_to</code> — Answer → Con</li>
  <li><code>pro_questions_question</code> — Pro → Question</li>
  <li><code>con_questions_question</code> — Con → Question</li>
+ <li><code>decided_by</code> — Question → Decision</li>
+ <li><code>supports_decision</code> — Decision → Pro</li>
+ <li><code>objects_to_decision</code> — Decision → Con</li>
+ <li><code>decision_questions_question</code> — Decision → Question</li>
 </ul>
 <p>The example below also serves as the tour of groups, attributes and cross-group edges; for the smallest possible IBIS document see <a href="/developers/vgl/concepts/#type-inference-and-minimal-syntax">Type inference and minimal syntax</a>.</p>
 <pre><code class="language-vgl">vgraph comprehensive: IBIS "Comprehensive Example" {

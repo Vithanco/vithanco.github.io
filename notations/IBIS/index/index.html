@@ -130,6 +130,11 @@ The IBIS Notation</div>
    <td></td>
    <td>An argument against an answer. Cons help evaluate and decide between competing answers.</td>
   </tr>
+  <tr>
+   <td>Decision</td>
+   <td></td>
+   <td>The answer the group settled on. An Answer that is chosen becomes the Decision, and keeps its pros and cons.</td>
+  </tr>
  </tbody>
 </table>
 <h2 id="what-is-the-ibis-notation">What is the IBIS Notation?</h2>
@@ -152,7 +157,7 @@ The IBIS Notation</div>
 <ul>
  <li>Two nodes are joined at most once in each direction. <a class="see-it-flagged" href="/editor/#vgl=vgraph%20offsite%3A%20IBIS%20%22Team%20offsite%22%20%7B%0A%20%20%20%20node%20where%3A%20Question%20%22Where%20should%20we%20hold%20the%20offsite%3F%22%3B%0A%20%20%20%20node%20mountains%3A%20Answer%20%22A%20lodge%20in%20the%20mountains%22%3B%0A%20%20%20%20edge%20where%20-%3E%20mountains%3B%0A%20%20%20%20edge%20where%20-%3E%20mountains%3B%0A%7D" target="_blank" rel="noopener">See it flagged</a></li>
  <li>The diagram is a tree: every node has at most one parent. <a class="see-it-flagged" href="/editor/#vgl=vgraph%20laptops%3A%20IBIS%20%22Laptops%22%20%7B%0A%20%20%20%20node%20hires%3A%20Question%20%22Which%20laptop%20do%20new%20hires%20get%3F%22%3B%0A%20%20%20%20node%20contractors%3A%20Question%20%22Which%20laptop%20do%20contractors%20get%3F%22%3B%0A%20%20%20%20node%20small%3A%20Answer%20%22The%2014-inch%20model%22%3B%0A%20%20%20%20edge%20hires%20-%3E%20small%3B%0A%20%20%20%20edge%20contractors%20-%3E%20small%3B%0A%7D" target="_blank" rel="noopener">See it flagged</a></li>
- <li>Every Question has at least one Answer. <a class="see-it-flagged" href="/editor/#vgl=vgraph%20release%3A%20IBIS%20%22Release%20risk%22%20%7B%0A%20%20%20%20node%20risk%3A%20Question%20%22How%20do%20we%20make%20Friday%20releases%20safer%3F%22%3B%0A%20%20%20%20node%20staging%3A%20Answer%20%22Add%20a%20staging%20week%22%3B%0A%20%20%20%20node%20who%3A%20Question%20%22Who%20runs%20the%20staging%20tests%3F%22%3B%0A%20%20%20%20edge%20risk%20-%3E%20staging%3B%0A%20%20%20%20edge%20staging%20-%3E%20who%3B%0A%7D" target="_blank" rel="noopener">See it flagged</a></li>
+ <li>Every Question has at least one Answer or a Decision. <a class="see-it-flagged" href="/editor/#vgl=vgraph%20release%3A%20IBIS%20%22Release%20risk%22%20%7B%0A%20%20%20%20node%20risk%3A%20Question%20%22How%20do%20we%20make%20Friday%20releases%20safer%3F%22%3B%0A%20%20%20%20node%20staging%3A%20Answer%20%22Add%20a%20staging%20week%22%3B%0A%20%20%20%20node%20who%3A%20Question%20%22Who%20runs%20the%20staging%20tests%3F%22%3B%0A%20%20%20%20edge%20risk%20-%3E%20staging%3B%0A%20%20%20%20edge%20staging%20-%3E%20who%3B%0A%7D" target="_blank" rel="noopener">See it flagged</a></li>
 </ul>
 <p>The checks every notation runs are listed on <a href="/notations/#checks-every-notation-runs">the notations overview</a>.</p>
 <h2 id="try-ibis-yourself">Try IBIS Yourself</h2>

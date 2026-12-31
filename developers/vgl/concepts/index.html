@@ -83,7 +83,7 @@ VGL Guide — Concepts</div>
                 <h1>VGL Guide — Concepts</h1>
                 <div class="reading-time-container">
                     <span class="fa fa-clock-o"></span>
-                    <p>Estimated reading time: 10 minutes.</p></div>
+                    <p>Estimated reading time: 11 minutes.</p></div>
                 <div class="content"><h1 id="concepts">Concepts</h1>
 <h3 id="the-document">The document</h3>
 <p>Every VGL document declares a notation, which fixes the node and edge types available:</p>
@@ -100,7 +100,7 @@ VGL Guide — Concepts</div>
 <h3 id="edges">Edges</h3>
 <pre><code>edge &lt;from_id&gt; -&gt; &lt;to_id&gt;: &lt;EdgeType&gt; "&lt;label&gt;" [&lt;attributes&gt;];
 </code></pre>
-<p>Both endpoints must be declared. <strong>Omit the edge type and VGL infers it</strong> from the node types, whenever that is unambiguous — which is most of the time, so most documents never name an edge type at all.</p>
+<p>Both endpoints must be declared. <strong>Omit the edge type and VGL infers it</strong> from the node types, whenever that is unambiguous — which is most of the time, so most documents never name an edge type at all. Where a <code>vnotation</code> and the notation it extends both have a type that fits, the <code>vnotation</code>'s is meant.</p>
 <pre><code class="language-vgl">edge q1 -&gt; a1: answered_by "Initial solution";
 edge a1 -&gt; pro1 [style: dashed];
 edge q2 -&gt; a2;                              // type inferred
@@ -125,7 +125,7 @@ edge q2 -&gt; a2;                              // type inferred
 <p><strong>Typed groups.</strong> A group can carry a type after its id, mirroring node typing —</p>
 <p><code>group &lt;id&gt;: &lt;GroupType&gt; "&lt;label&gt;" { … }</code>. The type selects its appearance: a C4 <code>Organisation</code> draws a dashed boundary when unfolded and a grey card when folded. See <a href="/developers/vgl/notation-reference/c4/">C4</a>.</p>
 <p><strong>Detailed nodes.</strong> When the type is a <em>node</em> type rather than a group type, the group is a detailed node: the node itself, with its details inside —</p>
-<p><code>group ibs: SoftwareSystem "Internet Banking System" { … }</code>. It takes the node's attributes (<code>url</code>, <code>tooltip</code>, <code>backgroundColor</code>, …) in its body and in views; a key that a node and a group share means the node's. It starts folded;</p>
+<p><code>group ibs: SoftwareSystem "Internet Banking System" { … }</code>. It takes the node's attributes (<code>url</code>, <code>description</code>, <code>backgroundColor</code>, …) in its body and in views; a key that a node and a group share means the node's. It starts folded;</p>
 <p><code>isFolded: false</code> in a view (or in its body) opens it, and the boundary it then draws comes from its node type. See ADR-0032.</p>
 <h3 id="views">Views</h3>
 <p>One file can show its model several ways. A <code>vview</code> after the <code>vgraph</code> block changes only how things are <em>shown</em> — fold state, layout direction, colours — never what is true, so quality checks read the same in every view.</p>
@@ -152,7 +152,21 @@ vview containers "Containers" [layoutDirection: leftToRight] {
 }
 </code></pre>
 <p>A node type also stands for its detailed nodes: `include node type: SoftwareSystem<code> shows them with their details, and </code>folded node type: SoftwareSystem<code> folds them. </code>group type:` picks plain groups only.</p>
-<p>The model itself is the default view. Pick another by name:</p>
+<p>A diagram opens as the full model unless it names a view to open with:</p>
+<pre><code class="language-vgl">vgraph bank: C4 "Internet Banking" {
+    defaultView: context;
+    node customer: Person "Customer";
+    node banking: SoftwareSystem "Internet Banking";
+    node mail: SoftwareSystem "E-mail System";
+    edge customer -&gt; banking "Views balances using";
+    edge banking -&gt; mail "Sends e-mail using";
+}
+
+vview context "Around the customer" {
+    include node customer downstream 1;
+}
+</code></pre>
+<p>A code block in a note, the editor and <code>vgraph-cli svg</code> all follow it. A name no <code>vview</code> has is an error. To see another view, name it:</p>
 <p><code>vgraph-cli svg --view context</code>.</p>
 <h3 id="attributes">Attributes</h3>
 <p>Inline in brackets, <code>[a: 1; b: 2]</code>, or as bare statements inside a graph or group body.</p>
@@ -166,7 +180,7 @@ vview containers "Containers" [layoutDirection: leftToRight] {
  <tbody>
   <tr>
    <td>Node</td>
-   <td><code>backgroundColor</code>, <code>fontColor</code>, <code>fontsize</code>, <code>shape</code>, <code>url</code>, <code>alignGroup</code> (nodes sharing a value are placed at the same rank)</td>
+   <td><code>position</code> (<code>"40,220"</code>: see <strong>Manual layout</strong>), <code>backgroundColor</code>, <code>fontColor</code>, <code>fontsize</code>, <code>shape</code>, <code>url</code>, <code>description</code> (more about the node than its label says: shown while the pointer rests on the node, and listed in the tables of a report), <code>alignGroup</code> (nodes sharing a value are placed at the same rank), <code>image</code> and <code>imageSize</code> (of an <code>Image</code> node: see <strong>Extensions</strong>)</td>
   </tr>
   <tr>
    <td>Edge</td>
@@ -178,13 +192,25 @@ vview containers "Containers" [layoutDirection: leftToRight] {
   </tr>
   <tr>
    <td>Graph</td>
-   <td><code>layoutDirection</code> (<code>topToBottom</code>/<code>leftToRight</code>/<code>bottomToTop</code>/<code>rightToLeft</code>/<code>bothSides</code>/<code>radial</code>), <code>fontColor</code>, <code>labeljust</code> (<code>l</code>/<code>r</code>/<code>c</code>), <code>loopMarkers</code> (<code>all</code>/<code>independent</code>/<code>none</code>, Causal Loop Diagrams: which loops get an R/B marker; <code>all</code>/<code>none</code>, CRT, FRT and TRT: whether loops are numbered and tinted), <code>watermark</code> (<code>true</code> by default; <code>false</code> leaves the Vithanco mark off the exported image)</td>
+   <td><code>layout</code> (<code>auto</code>/<code>manual</code>), <code>layoutDirection</code> (<code>topToBottom</code>/<code>leftToRight</code>/<code>bottomToTop</code>/<code>rightToLeft</code>/<code>bothSides</code>/<code>radial</code>), <code>fontColor</code>, <code>labeljust</code> (<code>l</code>/<code>r</code>/<code>c</code>), <code>loopMarkers</code> (<code>all</code>/<code>independent</code>/<code>none</code>, Causal Loop Diagrams: which loops get an R/B marker; <code>all</code>/<code>none</code>, CRT, FRT and TRT: whether loops are numbered and tinted), <code>defaultView</code> (the name of the <code>vview</code> to open with; without it, the full model), <code>watermark</code> (<code>true</code> by default; <code>false</code> leaves the Vithanco mark off the exported image)</td>
   </tr>
  </tbody>
 </table>
 <p><strong>Direction.</strong> <code>layoutDirection</code> is the same key in a document, in a view's header and in a <code>vnotation</code>.</p>
 <p>Two directions put the root in the middle, which suits trees: <code>bothSides</code> draws half of its branches to the left, <code>radial</code> spreads them all around. The root is a node of the type that nothing may lead into, such as a Mind Map's Topic. Without one, it is a node nothing leads into. If there are several, it is the one with the largest tree. With <code>bothSides</code>, lines without arrowheads or labels are drawn as even curves;</p>
 <p><code>radial</code> curves every line. Setting <code>splines</code>, as in <code>splines: "line";</code> for straight ones, turns either off.</p>
+<p><strong>Manual layout.</strong> Vithanco arranges a diagram anew after each edit. With</p>
+<p><code>layout: manual;</code> it does not: every node stays at its <code>position</code>, which is its top left corner in points, counted right and down.</p>
+<pre><code class="language-vgl">vgraph offsite: IBIS "Team offsite" {
+    layout: manual;
+    node where: Question "Where should we hold the offsite?" [position: "300,0"];
+    node hut: Answer "In the hut" [position: "200,130"];
+    node city: Answer "In the city";
+    edge where -&gt; hut;
+    edge where -&gt; city;
+}
+</code></pre>
+<p>A node without a position, like <code>city</code>, goes to a free spot near the node it hangs on. The editor writes that spot into the document with the next change you make. A group has no position: its frame follows its nodes. A view cannot move a node, but it can say <code>[layout: auto]</code> to bring scattered nodes together.</p>
 <p><strong>Given twice.</strong> Keys are read in any case, and a saved file spells them as this guide does. An attribute given twice to one element — in one statement, or again in a group declared a second time — keeps the later value, or the one spelled as here, and a quality warning names both.</p>
 <p><strong>Colouring one node.</strong> <code>backgroundColor</code> sets a node's fill, overriding whatever its type says. <code>fontColor</code> sets the text on it; leave it out and the text is set to black or white for contrast, but only where it would otherwise stop being legible.</p>
 <pre><code class="language-vgl">node epBackend: Container "Equipment Pooling Backend" [backgroundColor: "#b6e6bd"];
@@ -249,7 +275,7 @@ node onApp: Container "ON App" [backgroundColor: "#ffe08a"; fontColor: "#5c3d00"
 edge j -&gt; tired [reviewed: (if "I work long hours" and "I need rest", then "I am exhausted")];
 </code></pre>
 <p>A box lists its text and then every cause that leads into it, one <code>from</code> each. An AND within an OR goes in brackets: <code>if "A" or ("B" and "C")</code>. The order of causes and a full stop at the end make no difference.</p>
-<p><code>vgraph-cli report review --input tree.vgl</code> prints all of it as a Markdown report.</p>
+<p><code>vgraph-cli report review --input tree.vgl</code> prints all of it as a Markdown report. With <code>--output review.md</code> it also saves a picture of what is around each box and statement it comments on.</p>
 <h3 id="links">Links</h3>
 <p>Any node, edge or group may carry a <code>url</code> pointing at whatever the element stands for — a ticket, a repository, a wiki page:</p>
 <pre><code class="language-vgl">node q1: Question "Which datastore?" [url: "https://issues.example.com/ARCH-14"];

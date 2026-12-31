@@ -14,6 +14,29 @@ export type Exports = {
     editorRenderNow(): void;
     editorLongPressFired(): void;
     editorClipboardRead(text: string): void;
+    /**
+     * The bytes of an image, as a `Uint8Array`, for a name the editor asked
+     * `__vgraphImages` about. Answers the name to keep them under, which is empty when
+     * they are no image the editor can show.
+     */
+    editorImageArrived(name: string, bytes: any): string;
+    /**
+     * The same for one the host remembered, without drawing it.
+     */
+    editorImageRecalled(name: string, bytes: any): void;
+    editorImagesRecalled(): void;
+    /**
+     * There is no image at a web address, or not any more. `node` is as `load` was given it.
+     */
+    editorImageNotFound(url: string, node: string): void;
+    /**
+     * There is one, but the website does not let other pages have it.
+     */
+    editorImageRefused(url: string, node: string): void;
+    /**
+     * Nothing is known about the address: the browser has no connection.
+     */
+    editorImageOffline(): void;
     setEditorVGL(text: string): void;
     /**
      * Load a document the host fetched for `?src=`. `name` is the last
@@ -21,6 +44,10 @@ export type Exports = {
      * from — the same role a picked file's name plays.
      */
     openEditorDocument(text: string, name: string): boolean;
+    /**
+     * As `openEditorDocument`, for the bytes of a file, as a `Uint8Array`: a `.vglz` is no text.
+     */
+    openEditorFile(bytes: any, name: string): boolean;
     setEditorStatus(text: string): void;
     convertToDot(graph: string): string;
     /**
@@ -31,8 +58,9 @@ export type Exports = {
      */
     dotForLayout(graph: string): string;
     /**
-     * Render a graph to SVG. Graphviz layout runs in-process inside this wasm
-     * module (swiftGraphviz) — no host-computed layout JSON needed.
+     * Render a graph to SVG, in the view it names (`defaultView`). Graphviz layout
+     * runs in-process inside this wasm module (swiftGraphviz) — no host-computed
+     * layout JSON needed.
      */
     renderGraph(graph: string): string;
     /**
@@ -48,14 +76,18 @@ export type Exports = {
      * ("the shape JavaScript callers read") with no JavaScript caller.
      * `renderGraph` discards the report the editor already displays.
      *
-     * An empty `view` is the default view: the model, shown even in a document
-     * that declares views. An unknown name returns the error listing them.
+     * An empty `view` is the full model, even in a document that names a
+     * `defaultView`. An unknown name returns the error listing the views.
      */
     renderGraphWithQuality(graph: string, view: string): string;
     /**
      * `[{"name": …, "label": …}]` in document order; `[]` for a document without views.
      */
     listViews(graph: string): string;
+    /**
+     * `{"vgl": …}`, the document with `node` decomposed, or `{"error": …}`.
+     */
+    decompose(graph: string, node: string): string;
     /**
      * A notation's self-describing Markdown, or `Error: …`.
      *
@@ -67,10 +99,11 @@ export type Exports = {
     describeNotation(notation: string): string;
     /**
      * `{"text": …, "pictures": [{name, svg}]}` for the report called `name`
-     * (`review`, `findings`, `overview`, `details`), or `{"error": …}`. `nodeTypes`
-     * (`"Pro, Con"`) are for the last two and `reach` (`"upstream all"`) for the
-     * last. The pictures are named after `pictures`: `"plan"` gives `plan-1.svg`.
-     * `""` leaves any of the three out; without pictures nothing is laid out.
+     * (`standard`, `review`, `findings`, `overview`, `details`), or `{"error": …}`.
+     * `nodeTypes` (`"Pro, Con"`) are for `standard`, `overview` and `details`, `reach`
+     * (`"upstream all"`) for `standard` and `details`. The pictures are named after
+     * `pictures`: `"plan"` gives `plan-1.svg`. `""` leaves any of the three out;
+     * without pictures nothing is laid out.
      */
     report(name: string, graph: string, nodeTypes: string, reach: string, pictures: string): string;
     engineVersion(): string;
