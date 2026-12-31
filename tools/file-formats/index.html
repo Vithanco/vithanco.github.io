@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta property="og:site_name" content="Vithanco"/>
+        <link rel="canonical" href="https://vithanco.com/tools/file-formats"/>
+        <meta name="twitter:url" content="https://vithanco.com/tools/file-formats"/>
+        <meta property="og:url" content="https://vithanco.com/tools/file-formats"/>
+        <title>The File Formats of Vithanco | Vithanco</title>
+        <meta name="twitter:title" content="The File Formats of Vithanco | Vithanco"/>
+        <meta property="og:title" content="The File Formats of Vithanco | Vithanco"/>
+        <meta name="description" content="What .vgl, .vglz and .vithanco.svg files are, which one to use when, and what to do with files from the old Mac app."/>
+        <meta name="twitter:description" content="What .vgl, .vglz and .vithanco.svg files are, which one to use when, and what to do with files from the old Mac app."/>
+        <meta property="og:description" content="What .vgl, .vglz and .vithanco.svg files are, which one to use when, and what to do with files from the old Mac app."/>
+        <meta name="twitter:card" content="summary"/>
+        <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link rel="shortcut icon" href="/logo.png" type="image/png"/>
+        <link rel="alternate" href="/feed.rss" type="application/rss+xml" title="Subscribe to Vithanco"/>
+        <meta name="twitter:image" content="https://vithanco.com/logo.png"/>
+        <meta property="og:image" content="https://vithanco.com/logo.png"/>
+        <style>    #lightbox {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0,0,0,0.9);
+        justify-content: center;
+        align-items: center;
+    }
+    #lightbox img {
+        max-width: 90%;
+        max-height: 90%;
+        border-radius: 5px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }</style>
+        <script>    function openLightbox(img) {
+        var lightbox = document.getElementById('lightbox');
+        if (!lightbox) {
+            lightbox = document.createElement('div');
+            lightbox.id = 'lightbox';
+            lightbox.onclick = function() { lightbox.style.display = 'none'; };
+            document.body.appendChild(lightbox);
+        }
+        lightbox.innerHTML = '';
+        var newImg = document.createElement('img');
+        newImg.src = img.src;
+        lightbox.appendChild(newImg);
+        lightbox.style.display = 'flex';
+    }</script>
+        <script>    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('phc_5Cyj6ACFJq02Ews6GFYzP8ONYXNXoHcmY1k21kacuam',{api_host:'https://eu.posthog.com'})</script>
+    </head>
+    <body class="item-page">
+        <header>
+            <div class="header-wrapper">
+                <a href="/" class="site-name">
+                    <img src="/logo.png" height="20" width="20"/>
+                    <p>Vithanco</p></a>
+                <nav>
+                    <ul>
+                        <li>
+                            <a href="/methods">Methods</a></li>
+                        <li>
+                            <a href="/notations">Notations</a></li>
+                        <li>
+                            <a href="/editor">Editor</a></li>
+                        <li>
+                            <a href="/tools" class="selected">Use Vithanco</a></li>
+                        <li>
+                            <a href="/developers">Developers</a></li>
+                        <li>
+                            <a href="/services">Services</a></li></ul></nav></div></header>
+        <div class="item-wrapper">
+            <article>
+                <div class="breadcrumbs">                    <a href="/" class="breadcrumb-home">                        <img src="/logo.png" class="breadcrumb-icon"/>
+Home</a>
+                    <span class="breadcrumb-separator"> / </span>
+                    <a href="/tools">Tools for structured visual thinking</a>
+                    <span class="breadcrumb-separator"> / </span>
+The File Formats of Vithanco</div>
+                <h1>The File Formats of Vithanco</h1>
+                <div class="reading-time-container">
+                    <span class="fa fa-clock-o"></span>
+                    <p>Estimated reading time: 3 minutes.</p></div>
+                <div class="content"><p>Vithanco saves a diagram in one of three formats. The <a href="/editor/">editor</a> can open all of them again, but each is good for something else:</p>
+<table>
+ <thead>
+  <tr>
+   <th>File</th>
+   <th>What is in it</th>
+   <th>Use it to</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td><code>.vgl</code></td>
+   <td>The diagram as text</td>
+   <td>keep working on it</td>
+  </tr>
+  <tr>
+   <td><code>.vglz</code></td>
+   <td>The text and the images, in one file</td>
+   <td>keep or pass on a diagram with photos</td>
+  </tr>
+  <tr>
+   <td><code>.vithanco.svg</code></td>
+   <td>The finished diagram as an image</td>
+   <td>put it on a website, into a document or on a slide</td>
+  </tr>
+ </tbody>
+</table>
+<p>You find them in the File menu of the editor.</p>
+<h2 id="vgl-the-text">.vgl: the text</h2>
+<p>This is the main format. <a href="/developers/vgl/">VGL</a> is the language in which Vithanco diagrams are written, and a <code>.vgl</code> file is nothing more than that text:</p>
+<pre><code class="language-vgl">vgraph offsite: IBIS "Team offsite" {
+    node where: Question "Where should we hold the offsite?";
+    node hut: Answer "In the hut";
+    node quiet: Pro "Nobody disturbs us";
+    edge where -&gt; hut;
+    edge hut -&gt; quiet;
+}
+</code></pre>
+<p>You can read it without Vithanco and change it in any text editor. If you keep it in Git, you see which lines have changed. In <a href="/tools/integrations/obsidian/">Obsidian</a> and <a href="/tools/integrations/vscode/">VS Code</a> you don't even need a file: the same text goes into a <code>vgl</code> block in your note.</p>
+<p>A <code>.vgl</code> file doesn't contain images. If your diagram shows a photo, the text only says where to find it.</p>
+<h2 id="vglz-the-text-and-its-images">.vglz: the text and its images</h2>
+<p>Did you put photos or drawings into your diagram? Then choose <strong>Save VGL with images</strong>. The menu only offers it if there are images. You get one file with everything in it, and whoever opens it in the editor sees the images as well.</p>
+<p>If the editor doesn't have one of the images, it saves the file without it and tells you which one is missing.</p>
+<p>A <code>.vglz</code> is a normal zip file. Any zip program can unpack it, if need be after you rename it to <code>.zip</code>. You then have a folder with the <code>.vgl</code> file and the images. It works in the other direction too: zip a folder with one <code>.vgl</code> file and its images, change the ending from <code>.zip</code> to <code>.vglz</code>, and the editor opens it.</p>
+<h2 id="vithanco-svg-the-diagram">.vithanco.svg: the diagram</h2>
+<p>This is the diagram itself, the way you see it in the editor. <strong>Save SVG</strong> gives you a normal image file that every browser shows and that stays sharp at any size. Photos in your diagram are part of it.</p>
+<p>There is one extra: the diagram also carries its own VGL. Open it in the editor, and you can continue where you stopped. There are two things to know:</p>
+<ul>
+ <li>Whoever gets the diagram gets the text too, including the parts you can't see, such as the comments in your VGL. If that is a problem, send a screenshot.</li>
+ <li>The editor reads the text and not the drawing. If you move a box in a drawing program, the editor won't know about it.</li>
+</ul>
+<p>Only an SVG from Vithanco can be opened like this. Any other SVG is just an image, and the editor will tell you so.</p>
+<h2 id="no-file-at-all">No file at all</h2>
+<p><strong>Copy link</strong> in the same menu puts the whole diagram into a link. Nothing is uploaded, because the text is part of the link itself. Images from your computer are not included, so use a <code>.vglz</code> for those.</p>
+<h2 id="files-from-the-old-mac-app">Files from the old Mac app</h2>
+<p>Do you still have files that end in <code>.vithanco</code>, <code>.ibisVT</code>, <code>.tocVT</code> or <code>.cmapVT</code>? They come from the original Vithanco app for the Mac. The editor can't open them, but <a href="/tools/vithanco2vgl/">vithanco2vgl</a> turns them into <code>.vgl</code> files. Your old files stay as they are.</p>
+<h2 id="on-the-command-line">On the command line</h2>
+<p><code>vgraph-cli</code> reads <code>.vgl</code> and <code>.vglz</code> files. It writes both, and also SVG, DOT for Graphviz, and a report in Markdown. It is part of the <a href="/developers/swift-package/">Swift package</a>.</p></div></article>
+            <aside class="side-content">
+                <div class="relationships-section"></div>
+                <div class="preview__article-details">
+                    <p class="tag-list-title">Tagged with:</p>
+                    <ul class="preview__article-tags">
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/vgl">VGL</a></div></li>
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/tools">Tools</a></div></li>
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/svg">SVG</a></div></li></ul></div>
+                <div class="newsletter" height="350" width="250">
+                    <img src="/socialmedia-icons/SubstackWordmarkSmall.svg" alt="Newsletter Wordmark" width="250"/>
+                    <p>See how you can combine your brain power with structured visual and achieve better results.</p>
+                    <a href="https://newsletter.vithanco.com">Subscribe to my newsletter</a></div>
+                <div></div></aside></div>
+        <footer>
+            <div>
+                <p class="footer-title">                    <img src="/logo.png" width="16px" class="content_logo"/>
+Vithanco Home </p>
+                <nav>
+                    <p>Dr. Ing. Klaus Kneupner, MBA</p>
+                    <ul>
+                        <li>
+                            <a href="https://linkedIn.com/in/Kneupner">
+                                <img src="/socialmedia-icons/linkedin.svg" alt="LinkedIn"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://bsky.app/profile/vithanco.bsky.social">
+                                <img src="/socialmedia-icons/bluesky.svg" alt="Bluesky"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://mastodon.social/@vithanco">
+                                <img src="/socialmedia-icons/mastodon.svg" alt="Mastodon"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/feed.rss">
+                                <img src="/socialmedia-icons/rss.svg" alt="RSS"/>
+                            </a>
+                        </li>
+                    </ul>
+                    <p>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a>
+                    </p></nav></div></footer></body>
+</html>

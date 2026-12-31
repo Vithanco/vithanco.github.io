@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta property="og:site_name" content="Vithanco"/>
+        <link rel="canonical" href="https://vithanco.com/tools/compendium2vgl"/>
+        <meta name="twitter:url" content="https://vithanco.com/tools/compendium2vgl"/>
+        <meta property="og:url" content="https://vithanco.com/tools/compendium2vgl"/>
+        <title>Converting Compendium Maps to VGL | Vithanco</title>
+        <meta name="twitter:title" content="Converting Compendium Maps to VGL | Vithanco"/>
+        <meta property="og:title" content="Converting Compendium Maps to VGL | Vithanco"/>
+        <meta name="description" content="Turn a dialogue map from Compendium or CompendiumNG into a Vithanco diagram, in your browser. Every node keeps its position, and nothing is uploaded."/>
+        <meta name="twitter:description" content="Turn a dialogue map from Compendium or CompendiumNG into a Vithanco diagram, in your browser. Every node keeps its position, and nothing is uploaded."/>
+        <meta property="og:description" content="Turn a dialogue map from Compendium or CompendiumNG into a Vithanco diagram, in your browser. Every node keeps its position, and nothing is uploaded."/>
+        <meta name="twitter:card" content="summary"/>
+        <link rel="stylesheet" href="/CopenhagenTheme/bright.css" type="text/css"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link rel="shortcut icon" href="/logo.png" type="image/png"/>
+        <link rel="alternate" href="/feed.rss" type="application/rss+xml" title="Subscribe to Vithanco"/>
+        <meta name="twitter:image" content="https://vithanco.com/logo.png"/>
+        <meta property="og:image" content="https://vithanco.com/logo.png"/>
+        <style>    #lightbox {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0,0,0,0.9);
+        justify-content: center;
+        align-items: center;
+    }
+    #lightbox img {
+        max-width: 90%;
+        max-height: 90%;
+        border-radius: 5px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }</style>
+        <script>    function openLightbox(img) {
+        var lightbox = document.getElementById('lightbox');
+        if (!lightbox) {
+            lightbox = document.createElement('div');
+            lightbox.id = 'lightbox';
+            lightbox.onclick = function() { lightbox.style.display = 'none'; };
+            document.body.appendChild(lightbox);
+        }
+        lightbox.innerHTML = '';
+        var newImg = document.createElement('img');
+        newImg.src = img.src;
+        lightbox.appendChild(newImg);
+        lightbox.style.display = 'flex';
+    }</script>
+        <script>    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    posthog.init('phc_5Cyj6ACFJq02Ews6GFYzP8ONYXNXoHcmY1k21kacuam',{api_host:'https://eu.posthog.com'})</script>
+    </head>
+    <body class="item-page">
+        <header>
+            <div class="header-wrapper">
+                <a href="/" class="site-name">
+                    <img src="/logo.png" height="20" width="20"/>
+                    <p>Vithanco</p></a>
+                <nav>
+                    <ul>
+                        <li>
+                            <a href="/methods">Methods</a></li>
+                        <li>
+                            <a href="/notations">Notations</a></li>
+                        <li>
+                            <a href="/editor">Editor</a></li>
+                        <li>
+                            <a href="/tools" class="selected">Use Vithanco</a></li>
+                        <li>
+                            <a href="/developers">Developers</a></li>
+                        <li>
+                            <a href="/services">Services</a></li></ul></nav></div></header>
+        <div class="item-wrapper">
+            <article>
+                <div class="breadcrumbs">                    <a href="/" class="breadcrumb-home">                        <img src="/logo.png" class="breadcrumb-icon"/>
+Home</a>
+                    <span class="breadcrumb-separator"> / </span>
+                    <a href="/tools">Tools for structured visual thinking</a>
+                    <span class="breadcrumb-separator"> / </span>
+Converting Compendium Maps to VGL</div>
+                <h1>Converting Compendium Maps to VGL</h1>
+                <div class="reading-time-container">
+                    <span class="fa fa-clock-o"></span>
+                    <p>Estimated reading time: 1 minutes.</p></div>
+                <div class="content"><p>Do you have dialogue maps in Compendium or CompendiumNG? This page turns them into <a href="/developers/vgl/">VGL</a>, the text format of Vithanco. Every node stays where you put it.</p>
+<compendium-converter></compendium-converter>
+<script type="module" src="/tools/compendium2vgl/page.js"></script>
+<p>It all happens in your browser. Your map is not uploaded.</p>
+<h2 id="how-to-do-it">How to do it</h2>
+<ol>
+ <li>In Compendium, open the map and export it as XML. Include the maps inside it.</li>
+ <li>If you get a zip file, unpack it. You need the <code>.xml</code> file inside.</li>
+ <li>Drop that file above, and save the VGL.</li>
+ <li>Open the VGL in the <a href="/editor/">editor</a>.</li>
+</ol>
+<p>Does your map have images? Compendium keeps them in a folder called <code>Linked Files</code>. Put the VGL next to that folder and zip the two together. Then change the ending from <code>.zip</code> to <a href="/tools/file-formats/"><code>.vglz</code></a>, and the editor opens the map with its images.</p>
+<h2 id="what-you-get">What you get</h2>
+<p>An <a href="/notations/IBIS/index/">IBIS</a> diagram with your questions, answers, pros, cons and decisions. Arguments, notes and references keep their own type.</p>
+<ul>
+ <li><strong>Maps inside a map</strong> become folded groups. Unfold one to see what is inside.</li>
+ <li><strong>Images</strong> that you put on the map as a reference are shown, as large as they were in Compendium.</li>
+ <li><strong>Details</strong> of a node become its description, and web addresses become links.</li>
+ <li><strong>Distances</strong> can grow, because the boxes in Vithanco are larger. Each map is stretched evenly, so the arrangement stays the same.</li>
+</ul>
+<h2 id="what-is-different">What is different</h2>
+<p>The converter lists everything that it had to change. These are the main things:</p>
+<ul>
+ <li>A node that is in several maps is kept in one of them, and the list says where it is missing.</li>
+ <li>A link to a map goes to the first node inside that map.</li>
+ <li>An image that leads on to other nodes stays a reference, without the image.</li>
+ <li>Tags are left out, and so are the icons you gave to other nodes.</li>
+</ul></div></article>
+            <aside class="side-content">
+                <div class="relationships-section"></div>
+                <div class="preview__article-details">
+                    <p class="tag-list-title">Tagged with:</p>
+                    <ul class="preview__article-tags">
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/vgl">VGL</a></div></li>
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/tools">Tools</a></div></li>
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/ibis">IBIS</a></div></li>
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/compendium">Compendium</a></div></li>
+                        <li>
+                            <div class="tag-preview">
+                                <a href="/tags/dialogue-mapping">Dialogue Mapping</a></div></li></ul></div>
+                <div class="newsletter" height="350" width="250">
+                    <img src="/socialmedia-icons/SubstackWordmarkSmall.svg" alt="Newsletter Wordmark" width="250"/>
+                    <p>See how you can combine your brain power with structured visual and achieve better results.</p>
+                    <a href="https://newsletter.vithanco.com">Subscribe to my newsletter</a></div>
+                <div></div></aside></div>
+        <footer>
+            <div>
+                <p class="footer-title">                    <img src="/logo.png" width="16px" class="content_logo"/>
+Vithanco Home </p>
+                <nav>
+                    <p>Dr. Ing. Klaus Kneupner, MBA</p>
+                    <ul>
+                        <li>
+                            <a href="https://linkedIn.com/in/Kneupner">
+                                <img src="/socialmedia-icons/linkedin.svg" alt="LinkedIn"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://bsky.app/profile/vithanco.bsky.social">
+                                <img src="/socialmedia-icons/bluesky.svg" alt="Bluesky"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://mastodon.social/@vithanco">
+                                <img src="/socialmedia-icons/mastodon.svg" alt="Mastodon"/>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/feed.rss">
+                                <img src="/socialmedia-icons/rss.svg" alt="RSS"/>
+                            </a>
+                        </li>
+                    </ul>
+                    <p>
+                        <a href="https://newsletter.vithanco.com">Newsletter</a>
+                    </p></nav></div></footer></body>
+</html>

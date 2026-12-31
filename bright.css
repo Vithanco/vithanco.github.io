@@ -1205,7 +1205,7 @@ footer div nav ul li a {
 }
 
 /* Between a phone and a desktop the menu still fits beside the logo, only smaller. */
-@media only screen and (max-width: 1200px) {
+@media only screen and (max-width: 1300px) {
   .site-name p {
     font-size: 1.75rem;
   }
@@ -1227,7 +1227,7 @@ footer div nav ul li a {
 
 /* Below that the menu goes under the logo and may need two rows, so the header
    takes its own space instead of floating over the page. */
-@media only screen and (max-width: 920px) {
+@media only screen and (max-width: 1000px) {
   header {
     position: static;
     height: auto;
